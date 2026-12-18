@@ -1,0 +1,201 @@
+{
+  "main": {
+    "id": "0a3963ab193e8d24",
+    "type": "split",
+    "children": [
+      {
+        "id": "842344aa422ac081",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "105fa5b26a5e07df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Search Information/02 - Courses Offered.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02 - Courses Offered"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f856f9b5ac4489a7",
+    "type": "split",
+    "children": [
+      {
+        "id": "462866ee3fdc396c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8eac61491d3159cf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2e548777a1af526f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5a5e211a7072d4c3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2887dd4f30839609",
+    "type": "split",
+    "children": [
+      {
+        "id": "362e7f359f9f3253",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "00cafef90896bf0f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Search Information/02 - Courses Offered.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "501c9dfa2ab7937a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Search Information/02 - Courses Offered.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ec9be968c58bfd38",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "bca80b135df4772f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b2f61349a4b1bd81",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Search Information/02 - Courses Offered.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "105fa5b26a5e07df",
+  "lastOpenFiles": [
+    "Web backup file/abateinstitutions.com/abate-admin/uploads/news/681fa4260b397_1746904102.webp",
+    "Web backup file/abateinstitutions.com/abate-admin/uploads/news/68146ba4cf43d_1746168740.webp",
+    "Web backup file/abateinstitutions.com/abate-admin/uploads/news/6814664fd07cf_1746167375.webp",
+    "Web backup file/abateinstitutions.com/abate-admin/uploads/news",
+    "Web backup file/abateinstitutions.com/abate-admin/uploads",
+    "Web backup file/abateinstitutions.com/abate-admin",
+    "Search Information/01 - Overview and About.md"
+  ]
+}

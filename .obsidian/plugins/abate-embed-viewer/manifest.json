@@ -1,0 +1,9 @@
+{
+  "id": "abate-embed-viewer",
+  "name": "ABATE Embed Viewer",
+  "version": "1.2.0",
+  "minAppVersion": "0.15.0",
+  "description": "Renders untouched backup pages (Web backup file/<domain>/pages/) inside notes via srcdoc, rewriting css/js/images/fonts (and CDN mirrors under vendor/) to local app:// asset URLs, injecting highlight+auto-scroll in-memory only (#claim=<key>), styles link rows as button blocks, and adds a dashboard view for Search Information masters/notes and per-domain backups.",
+  "author": "ABATE Vault",
+  "isDesktopOnly": true
+}
