@@ -72,3 +72,6 @@ The live site **saiac.ch is behind a SiteGround image-CAPTCHA** for all automate
 3. Who holds the remaining ~55% of SAIA Educational Support Services WLL Bahrain?
 4. What exactly does the "Indian Embassy Attested -Switzerland" certificate wording on abateinstitutions.com attest?
 5. Full answer texts of the Quora thread on O.D. recognition (sign-in-walled).
+
+> [!tip] Evidence
+> The consolidated case file (both research PDFs + verification) lives in [[Evidence Master]] — start at [[00 - START HERE - The Case in Ten Points]].
