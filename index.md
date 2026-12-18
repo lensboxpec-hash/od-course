@@ -8,6 +8,28 @@ This is the **entry index** for the `od-course` repository. It renders on GitHub
 | :--- | :--- |
 | [Master/Master Web Backup.md](Master/Master%20Web%20Backup.md) | Master web-backup index — curated tables A–C (pages 01–40), per-domain inventory tables, claim-block map |
 | [Master/Search Info Master.md](Master/Search%20Info%20Master.md) | Master index of all 16 Search Information notes |
+| [Master/SAIA Search Info Master.md](Master/SAIA%20Search%20Info%20Master.md) | Master index of the SAIA / saiac.ch research collection (8 notes + web backup) |
+
+## 1b · SAIA / saiac.ch research notes (companion collection)
+
+| # | Note |
+| :--- | :--- |
+| 01 | [SAIA Overview and About](Search%20Information/saiac/SAIA%2001%20-%20Overview%20and%20About.md) |
+| 02 | [SAIA Optometry and Eye Care Programs](Search%20Information/saiac/SAIA%2002%20-%20Optometry%20and%20Eye%20Care%20Programs.md) |
+| 03 | [SAIA Software Engineering and Portfolio](Search%20Information/saiac/SAIA%2003%20-%20Software%20Engineering%20and%20Portfolio.md) |
+| 04 | [SAIA Activity Channels and Social Media](Search%20Information/saiac/SAIA%2004%20-%20Activity%20Channels%20and%20Social%20Media.md) |
+| 05 | [SAIA Third Party Profiles and Reputation](Search%20Information/saiac/SAIA%2005%20-%20Third%20Party%20Profiles%20and%20Reputation.md) |
+| 06 | [SAIA Recognition and Credibility](Search%20Information/saiac/SAIA%2006%20-%20Recognition%20and%20Credibility.md) |
+| 07 | [SAIA Linked Domains and Partners](Search%20Information/saiac/SAIA%2007%20-%20Linked%20Domains%20and%20Partners.md) |
+| 08 | [SAIA and ABATE Connection](Search%20Information/saiac/SAIA%2008%20-%20SAIA%20and%20ABATE%20Connection.md) |
+| 09 | [SAIA People Directory](Search%20Information/saiac/SAIA%2009%20-%20People%20Directory.md) |
+
+## 1c · Cross-group OSINT notes
+
+| # | Note |
+| :--- | :--- |
+| 17 | [People Directory (OSINT)](Search%20Information/17%20-%20People%20Directory%20%28OSINT%29.md) |
+| 18 | [Registration and Legal Entities Map](Search%20Information/18%20-%20Registration%20and%20Legal%20Entities%20Map.md) |
 
 ## 2 · Search Information (research notes 01–16)
 

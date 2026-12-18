@@ -10,7 +10,8 @@ Backed up on **2026-12-18**. Every backed-up page records: page title → origin
 | :--- | :--- |
 | Read the research | Start at [index.md](index.md) → the 16 notes in `Search Information/` (GitHub renders them; every note links its source pages) |
 | Browse the vault properly | Open this folder in **Obsidian** — wiki-links `[[…]]`, the graph view and the *Abate Embed Viewer* plugin all work there |
-| Browse all files as a tree | Open [Folder UI.html](Folder%20UI.html) — searchable tree of every file (works served, e.g. GitHub Pages, or from disk) |
+| Browse all files as a tree | Open [Folder UI.html](Folder%20UI.html) — desktop-style vault UI: searchable tree, rendered markdown viewer, backlinks panel and an Obsidian-style **graph view** (works served, e.g. GitHub Pages, or from disk) |
+| Research SAIA (saiac.ch) | Start at [Master/SAIA Search Info Master.md](Master/SAIA%20Search%20Info%20Master.md) — 8 notes from a 10-agent sweep; live site is CAPTCHA-blocked, backup + evidence in `Web backup file/saiac.ch/` |
 | Check a specific saved page | [Master/Master Web Backup.md](Master/Master%20Web%20Backup.md) tables A–C: page → original link → local code file |
 | Set up a custom domain / DNS | [DOMAIN-SETUP.md](DOMAIN-SETUP.md) — registrar + IP + exact DNS records for GitHub Pages |
 

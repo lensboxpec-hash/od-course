@@ -22,6 +22,12 @@ type: master
 >
 > **New searches:** add a new numbered note (next number after 15), link it here, and log it in [[15 - Search Sources and Updates]].
 
+> [!tip] Related organisation — SAIA (saiac.ch)
+> The **Swiss American International Academy (SAIA, saiac.ch)** — Geneva professional body issuing the Doctor of Optometry certificate advertised on ABATE's Chennai/Coimbatore pages, and now an **associate company of Abate AS Industries Ltd** — has its own research collection: start at [[SAIA Search Info Master]].
+
+> [!tip] New cross-group OSINT sections (added 2026-12-18)
+> [[17 - People Directory (OSINT)]] — every person extracted from the 448 backed-up pages + registry verification (DINs, boards, doctors, faculty) · [[18 - Registration and Legal Entities Map]] — where every SAIA/ABATE entity is registered (Swiss UID, Bahrain CR, Indian CIN/LLPIN, domains).
+
 ## Quick Info
 
 | Item | Details |

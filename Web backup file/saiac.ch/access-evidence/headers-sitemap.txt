@@ -1,0 +1,13 @@
+HTTP/2 202 
+server: nginx
+date: Fri, 18 Dec 2026 10:47:29 GMT
+content-type: text/html
+content-length: 179
+sg-captcha: challenge
+x-robots-tag: noindex
+set-cookie: nevercache-b39818=Y;Max-Age=-1
+expires: Thu, 01 Jan 1970 00:00:01 GMT
+cache-control: no-store,no-cache,max-age=0
+host-header: 8441280b0c35cbc1147f8ba998a563a7
+x-proxy-cache-info: DT:1
+

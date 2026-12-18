@@ -1,0 +1,15 @@
+# Wayback Machine CDX re-check — saiac.ch — 2026-12-18 (UTC)
+
+Command attempted:
+  curl -s --max-time 30 "https://web.archive.org/cdx/search/cdx?url=saiac.ch&matchType=domain&fl=timestamp,original,statuscode&limit=50" -o wayback-cdx-saiac-ch.txt
+
+Attempt 1 (10:47:44 UTC, --max-time 30): curl exit 28 (connection timed out). No output file created.
+Attempt 2 (retry, --max-time 90): curl exit 28 (connection timed out). No output file created.
+Connectivity sanity check: curl -s --max-time 60 -o /dev/null "https://web.archive.org/"
+  -> HTTP 000 in 60.002427s (connect timeout to web.archive.org root).
+Attempt 3 (WebFetch tool, different network path, 10s timeout): Connect Timeout Error (443, timeout 10000ms).
+
+INTERPRETATION: web.archive.org was unreachable from this sandbox on 2026-12-18.
+This transcript is evidence of an UNREACHABLE API, NOT of an empty (zero-snapshot) result.
+The zero-Wayback-snapshot claim for saiac.ch therefore rests on the earlier 2026-12-18 check
+recorded by the project; it could not be independently re-verified here.
