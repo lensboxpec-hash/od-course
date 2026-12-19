@@ -24,11 +24,6 @@ From the official branch FAQs (Perinthalmanna, Calicut, Kannur pages):
 > [!important] KUHS page also exists
 > The sitemap/web-backup crawl found a separate page — **“B.Sc. Optometry KUHS at Abate, Perinthalmanna”** (backup `abateinstitutions.com/pages/04-bsc-optometry-kuhs.html` in [[Master Web Backup]]). KUHS = Kerala University of Health Sciences. That KUHS page shows different eligibility — **80% marks in Physics, Chemistry, Biology** and **LBS merit interviews** — unlike the 55% page. This is a different affiliation route from the Alagappa claim above — confirm which university will actually award your degree.
 
-> [!warning] Verify yourself
-> These claims come from the institute's own website. Before admission, confirm in writing:
-> - Is the degree issued directly by Alagappa University or through a distance/partner mode?
-> - Is your specific branch (Perinthalmanna / Calicut / Kannur) covered?
-> - Get the university recognition / affiliation letter copy from admissions.
 
 ## Duration — Different Pages Say Different Things
 

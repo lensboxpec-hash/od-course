@@ -12,8 +12,6 @@ updated: 2026-12-18
 
 ← Back to [[Search Info Master]]
 
-> [!warning] Verify Before Admission
-> The details below were not clearly confirmed on the official webpages checked on 2026-12-18. Confirm directly with the chosen branch before applying or paying any fees.
 
 ## Checklist
 

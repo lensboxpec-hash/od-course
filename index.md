@@ -35,7 +35,7 @@ This is the **entry index** for the `od-course` repository. It renders on GitHub
 
 ## 1d · Evidence (vault root)
 
-The case file: two research PDFs ingested verbatim + independent verification. Start at [Evidence Master](Evidence/Evidence%20Master.md) → [START HERE](Evidence/00%20-%20START%20HERE%20-%20The%20Case%20in%20Ten%20Points.md). Analysis notes 00–11, 35 technical-dossier chunks, 8 story chapters, diagrams in `Evidence/_assets/`.
+The case file: three research PDFs ingested verbatim + independent verification. Start at [Evidence Master](Evidence/Evidence%20Master.md) → [START HERE](Evidence/00%20-%20START%20HERE%20-%20The%20Case%20in%20Ten%20Points.md). Analysis notes 00–11, 35 technical-dossier chunks, 8 story chapters, diagrams in `Evidence/_assets/`.
 
 ## 2 · Search Information (parent folder)
 

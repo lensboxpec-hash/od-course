@@ -9,7 +9,7 @@ updated: 2026-12-18
 
 ← Back to [[index]] · Sibling masters: [[Search Info Master]] (ABATE) · [[SAIA Search Info Master]]
 
-The Evidence folder consolidates two uploaded research PDFs (ingested **verbatim**, nothing deleted) and this project's independent verification into one interlinked case file. Every claim in the notes below carries a source; strength labels: **[A]** directly captured / registry-page verified · **[B]** corroborated snippets or multiple sources · **[C]** single snippet or PDF-verbatim, unverified.
+The Evidence folder consolidates three uploaded research PDFs (ingested **verbatim**, nothing deleted) and this project's independent verification into one interlinked case file. Every claim in the notes below carries a source; strength labels: **[A]** directly captured / registry-page verified · **[B]** corroborated snippets or multiple sources · **[C]** single snippet or PDF-verbatim, unverified.
 
 ## Analysis notes (our verification, cross-checked against the PDFs)
 
@@ -35,6 +35,32 @@ Chunks of `SAIAAbateODReportFormatted.pdf`: [[PDF-A-01 - Cover-Executive-Frame]]
 ## Verbatim PDF chunks — story edition (9 pp)
 
 Chunks of `BehindTheDrTitleSAIAAbateStoryReport.pdf`: [[PDF-B-01 - Front-Matter-Prologue]] · [[PDF-B-02 - Chapter-1-The-Promise-Two-Pathways-One-Dr-Ti]] · [[PDF-B-03 - Chapter-2-The-Swiss-Academy-That-Is-One-Pers]] · [[PDF-B-04 - Chapter-3-Following-the-Trail-to-Kerala-Tami]] · [[PDF-B-05 - Chapter-4-One-Shared-Inbox-How-Everything-Co]] · [[PDF-B-06 - Chapter-5-Frozen-Websites-Dead-End-Exam-Resu]] · [[PDF-B-07 - Chapter-6-Claims-vs-Reality-Key-Timeline-201]] · [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]]
+
+## Verbatim PDF chunks — The Huge Abate OD Files (40 pp, special edition)
+
+Chunks of `TheHugeAbateODFilesJanarthanVeeramani (2) (1).pdf` — 48 claims audited, 30 critical questions, the money trail, student impact, and the self-verification appendix:
+
+| Chunk | Note | Contents |
+| --- | --- | --- |
+| PDF-C-01 | [[PDF-C-01 - Front-Matter-Cover-Stats-Reader-s-Guide]] | Front Matter — Cover, Stats & Reader's Guide |
+| PDF-C-02 | [[PDF-C-02 - OPENINGHOOK-THEAB-AT-EODFILES]] | OPENINGHOOK • THEAB AT EODFILES |
+| PDF-C-03 | [[PDF-C-03 - CHAPTER-I-THE-CONTRADICTION]] | CHAPTER I • THE CONTRADICTION |
+| PDF-C-04 | [[PDF-C-04 - CHAPTER-II-SWITZERLANDON-PA-PER]] | CHAPTER II • SWITZERLANDON PA PER |
+| PDF-C-05 | [[PDF-C-05 - CHAPTER-III-THE-KERALA-CONNECTION]] | CHAPTER III • THE KERALA CONNECTION |
+| PDF-C-06 | [[PDF-C-06 - CHAPTER-IV-THE-HUMAN-NETWORK]] | CHAPTER IV • THE HUMAN NETWORK |
+| PDF-C-07 | [[PDF-C-07 - CHAPTER-V-SHARED-PLUMBING]] | CHAPTER V • SHARED PLUMBING |
+| PDF-C-08 | [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] | CHAPTER VI • FOLLOW THE MONEY |
+| PDF-C-09 | [[PDF-C-09 - CHAPTER-VII-REWRITINGHIS-TO-RY]] | CHAPTER VII • REWRITINGHIS TO RY |
+| PDF-C-10 | [[PDF-C-10 - CHAPTER-VIII-TECHNICAL-FORENSICS]] | CHAPTER VIII • TECHNICAL FORENSICS |
+| PDF-C-11 | [[PDF-C-11 - CHAPTER-IX-THE-PSYCHOLOGY]] | CHAPTER IX • THE PSYCHOLOGY |
+| PDF-C-12 | [[PDF-C-12 - CHAPTER-X-INFRASTRUCTURE-FORENSICS]] | CHAPTER X • INFRASTRUCTURE FORENSICS |
+| PDF-C-13 | [[PDF-C-13 - CHAPTER-XI-HUMANIM-PA-CT]] | CHAPTER XI • HUMANIM PA CT |
+| PDF-C-14 | [[PDF-C-14 - CHAPTER-XII-THE-REPORTER-RSQUO-S-NOTEBOOK]] | CHAPTER XII • THE REPORTER&RSQUO;S NOTEBOOK |
+| PDF-C-15 | [[PDF-C-15 - CHAPTER-XIII-AUDIT-I-MDASH-SAIA]] | CHAPTER XIII • AUDIT I &MDASH; SAIA |
+| PDF-C-16 | [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] | CHAPTER XIV • AUDITII & MDASH ; AB AT E |
+| PDF-C-17 | [[PDF-C-17 - CHAPTER-XV-ACCOUN-TA-BILITY]] | CHAPTER XV • ACCOUN TA BILITY |
+| PDF-C-18 | [[PDF-C-18 - CHAPTER-XVI-S-TA-NDARDS-AMP-LIMITS]] | CHAPTER XVI • S TA NDARDS & AMP ; LIMITS |
+| PDF-C-19 | [[PDF-C-19 - CHAPTER-XVII-FINAL-REALITY-CHECK]] | CHAPTER XVII • FINAL REALITY CHECK |
 
 ## Assets
 Figures extracted from the PDFs and generated diagrams live in `_assets/` (embedded in the notes above).

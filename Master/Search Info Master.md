@@ -26,7 +26,7 @@ type: master
 > The **Swiss American International Academy (SAIA, saiac.ch)** — Geneva professional body issuing the Doctor of Optometry certificate advertised on ABATE's Chennai/Coimbatore pages, and now an **associate company of Abate AS Industries Ltd** — has its own research collection: start at [[SAIA Search Info Master]].
 
 > [!info] Folder layout (2026-12-18)
-> `Search Information/` is now a **parent folder**: notes 01–18 live in `Search Information/abate/`, SAIA notes in `Search Information/saiac/`. New evidence files live in the vault-root [[Evidence Master]] — which now holds analysis notes 00–11, the verbatim chunks of both research PDFs, diagrams, and [[Search Information/abate/19 - Forms Widgets and Tracker Fingerprints]] / [[Search Information/abate/20 - Web Backup Rendering Audit]].
+> `Search Information/` is now a **parent folder**: notes 01–18 live in `Search Information/abate/`, SAIA notes in `Search Information/saiac/`. New evidence files live in the vault-root [[Evidence Master]] — which now holds analysis notes 00–11, the verbatim chunks of all three research PDFs, diagrams, and [[Search Information/abate/19 - Forms Widgets and Tracker Fingerprints]] / [[Search Information/abate/20 - Web Backup Rendering Audit]].
 
 > [!tip] New cross-group OSINT sections (added 2026-12-18)
 > [[17 - People Directory (OSINT)]] — every person extracted from the 448 backed-up pages + registry verification (DINs, boards, doctors, faculty) · [[18 - Registration and Legal Entities Map]] — where every SAIA/ABATE entity is registered (Swiss UID, Bahrain CR, Indian CIN/LLPIN, domains).

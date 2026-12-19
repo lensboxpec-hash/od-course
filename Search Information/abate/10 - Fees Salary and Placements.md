@@ -16,10 +16,6 @@ updated: 2026-12-18
 
 ## Fees
 
-> [!warning] Fees Not Published Online
-> As of the search on **2026-12-18**, the exact B.Sc. Optometry fees, hostel fees, and scholarship amounts are **not published on abateinstitutions.com** (home, optometry, B.Sc., branch, and brochure pages checked).
->
-> Do not assume a fee from other colleges. Get the branch-wise fee structure in writing from admissions: +91 9072 555 222 / edu@abateas.com
 
 What to ask for:
 - [ ] Admission / application fee

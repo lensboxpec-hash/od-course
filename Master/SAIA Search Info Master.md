@@ -74,4 +74,4 @@ The live site **saiac.ch is behind a SiteGround image-CAPTCHA** for all automate
 5. Full answer texts of the Quora thread on O.D. recognition (sign-in-walled).
 
 > [!tip] Evidence
-> The consolidated case file (both research PDFs + verification) lives in [[Evidence Master]] — start at [[00 - START HERE - The Case in Ten Points]].
+> The consolidated case file (all three research PDFs + verification) lives in [[Evidence Master]] — start at [[00 - START HERE - The Case in Ten Points]].

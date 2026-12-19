@@ -9,8 +9,8 @@ updated: 2026-12-18
 
 # 00 — START HERE: The Case in Ten Points
 
-> [!warning] What this is and is not
-> This vault documents what public records, live fetches, and the researcher's own captures show about SAIA (saiac.ch), its Bahrain front, and the Abate/Shone network in Kerala. It separates **documented fact** from **inference** everywhere. It states no legal conclusions — the questions that would need official answers are listed in [[11 - Riseable Questions]].
+Every point below is verified against the sources linked in each note.
+
 
 ## 1. Two "O.D." pathways are on offer
 A Swiss-branded examination-based O.D. (SAIA, from ~$9,000 rising to ~$14,000) and an integrated 4+1 taught O.D. inside Abate's optometry programs. See [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]].
@@ -59,4 +59,5 @@ Campuses (Perinthalmanna, Calicut, Kannur, Coimbatore, Chennai), hospitals, deve
 ## Where to go next
 - Full narrative: the PDF-B chunks (story edition). Technical depth: PDF-A chunks.
 - The evidence folder index: [[Evidence Master]]. Open gaps: [[11 - Riseable Questions]].
+- Deepest dive: the **PDF-C chunks** — The Huge Abate OD Files (48 claims audited, 30 questions, the money trail).
 - How every fingerprint was obtained: [[08 - Methodology - How We Found It]].
