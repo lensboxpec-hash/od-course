@@ -77,6 +77,17 @@ No other linked domains surfaced in searches for "saiaedu.co", "SAIA Educational
 4. Whether "SAIA-approved" BSc/MSc Optometry prerequisites refer to Al Salama College of Optometry specifically (Quora claim, plus copy-paste evidence) remains to be confirmed on an official Al Salama page.
 5. The OD $14,000 fee is charged by a Bahrain WLL banking with SBI OBU — worth checking who processes card payments (payment gateway not visible in static HTML).
 
+
+### Zoho live-verification addendum — 19 December 2026
+
+Probes run live from the research sandbox (curl + DNS):
+
+- www.saiaedu.co resolves to **zhs.zohosites.com → 136.143.189.12** — the Zoho Sites hosting is re-confirmed live, straight from DNS.
+- The saiaservices **DoctorofOptometry formperma form is LIVE** (HTTP 200, 261 KB): the page script declares `ZFLive.portalName = "saiaservices"` and `ZFLive.formLinkName = "DoctorofOptometry"`, and the programme dropdown offers "Doctor of Optometry" and "Integrated Doctor of Optometry". No fee amounts are printed on the form itself.
+- Tested virtualoffice10636 formpermias (GetOptometryCourseDetails1, AGIApplicationForm) return **HTTP 404** — the account that carried Abate's course forms and saiac.ch's od-apply / apply-now has pulled or unpublished them since the 18 December capture; Zoho's 404 page still echoes the form names ("Get Optometry Course Details", "Online Application Forms").
+- The account map above therefore stands as the last observed state: 7944 od-apply + 7604 apply-now under virtualoffice10636, 8044 project-revaluation under saiaservices, 7443 / 7831 under shoneimportexportpvtlimited. [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]]
+- Full probe log: [[PDF-A-32 - 12-Verification-Ledger-Corrections-Dead-Ends]] (Zoho section).
+
 ## Connections — detective pass
 
 - [[10 - Infrastructure and Domain Fingerprints]] — same hostname map: saiac.ch A 35.213.184.30 SiteGround; saiaedu.co AWS A records + GoDaddy NS on Zoho Sites 2.0; examresults.app NXDOMAIN.

@@ -54,6 +54,17 @@ Meta author in 27 backup files; Abate's own article 407 credits verbatim: "Mente
 ## §7 · What this proves — and what it does not
 Proves: shared intake plumbing (`virtualoffice10636`), shared chat org across Abate sites, developer identity markers, mailbox sharing across brands. Does not prove: Zoho account ownership (Zoho publishes none), saiac.ch's client-side stack beyond the researcher's captures (site is challenge-walled; its backup holds only CAPTCHA evidence, see `Web backup file/saiac.ch/`). Search-API 429 transport failures during the session are recorded in the agents' logs, never treated as zero-results.
 
+
+## §4 · Zoho live-verification addendum — 19 December 2026
+
+Every formperma URL in §1 was re-probed live from the research sandbox:
+
+- **All tested virtualoffice10636 permias now return HTTP 404** (GetOptometryCourseDetails1, AGIApplicationForm; the remaining four were not re-probed individually). At capture time these forms sat on 81 pages across abateinstitutions.com and abatehospital.com — the intake widgetry has been pulled or unpublished since 18 December 2026. Zoho's 404 pages still echo the form titles ("Get Optometry Course Details", "Online Application Forms"), which preserves the form names as evidence.
+- The Abate-side homepage (abateas.com, live HTTP 200 on Cloudflare) carries **no Zoho markers at all today** — the embeds were in inner pages, and those embeds are gone live.
+- The same-account story from the SAIA side stays intact and is partly live: saiac.ch's od-apply / apply-now used virtualoffice10636 (last observed state, [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]]), saiaedu.co still resolves to zhs.zohosites.com, and the saiaservices DoctorofOptometry form is live with `portalName = "saiaservices"` declared in its script.
+- www.abatehospital.com and www.abateinstitutions.com resolve to `*.cdn.hstgr.net` (Hostinger CDN, 77.37.x / 191.101.x) but HTTPS fetches from the sandbox fail (curl exit 000) — DNS-level confirmation only. [[10 - Infrastructure and Domain Fingerprints]]
+- Cross-reference: [[SAIA 07 - Linked Domains and Partners]] (Zoho addendum) and [[PDF-A-32 - 12-Verification-Ledger-Corrections-Dead-Ends]].
+
 ## Connections — detective pass
 
 - [[19 - JavaScript Forms and Tracker Analysis]] — the sibling Note 19 carrying the full formperma strings, per-form page counts (96 occurrences on 81 pages) and the same org-prefix analysis
