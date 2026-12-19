@@ -71,6 +71,14 @@ updated: 2026-12-18
 5. MS Ophthalmology: awarding university, duration and fees unknown ("Contact Us" on saiaedu.co; not found on saiac.ch).
 6. Whether ABATE's "4 Years B.Sc + 1 Year O.D." route meets saiaedu.co's stated O.D. prerequisites (BSc/MSc + 4 years experience or residency) — the two structures do not visibly match.
 
+
+### Verification addendum — 19 December 2026 (live probes)
+
+- Live fetch of saiac.ch/doctor-of-optometry returns HTTP 202 with a SiteGround sgcaptcha challenge — the CAPTCHA block above is re-confirmed. The fee-on-saiac.ch question remains snippet-level only: a Google index snippet shows "$14000 USD" for this URL; live inspection is impossible from the sandbox, and web.archive.org is unreachable from it.
+- result.saiac.ch: HTTP 202 + sgcaptcha served from 35.213.184.30 (same SiteGround IP as saiac.ch). examresults.app: DNS failure (curl exit 6) re-confirmed live. saiac.ch/?p=8072: 202 + sgcaptcha.
+- Full log: [[PDF-A-32 - 12-Verification-Ledger-Corrections-Dead-Ends]] (second-sweep section).
+
+
 ## Connections — detective pass
 
 - [[SAIA Search Info Master]] — master fee row carries the same figures: OD $14,000 exam fee, BEM $5,000, BSM $5,000, all via saiaedu.co.

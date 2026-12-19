@@ -61,6 +61,20 @@ This chunk matches and extends our independent checks:
 | Bahrain front form | (PDF: saiaedu.co = same copy/fees) | **New**: saiaedu.co/doctor-of-optometry (fetched live) embeds `forms.zohopublic.com/saiaservices/form/DoctorofOptometry/formperma/bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE` — the Bahrain front runs its **own** `saiaservices` account for the OD page |
 | Zoho SalesIQ chat | — | Abate institutions + hospital share one SalesIQ org (identical widgetcode prefix `b53d029d0c6cc8b326208ae8ec29e156`); saiaedu.co uses a different widgetcode (`3673a6cd…`) |
 
+
+## Verification pass — 19 December 2026 (second sweep)
+
+Probes run live from the research sandbox (curl, raw HTTP):
+
+- examresults.app — **could not resolve host** (curl exit 6, DNS failure). The NXDOMAIN verdict is re-confirmed live.
+- result.saiac.ch — HTTP **202** with a SiteGround CAPTCHA challenge (`/.well-known/sgcaptcha/` meta-refresh) served from **35.213.184.30**, the same SiteGround IP as saiac.ch. The results host is alive but entirely CAPTCHA-walled; no public results content observed in 2026.
+- saiac.ch/?p=8072 (the results placeholder created 2025-03-11) — HTTP **202**, same sgcaptcha wall. Its content cannot be inspected from here; by last fetched copy it remains an unfilled placeholder.
+- saiac.ch/doctor-of-optometry — HTTP **202**, same challenge (187 bytes, empty). A Google index snippet for this URL reads "The fee for the OD examination is $14000 USD … awarded by Swiss American International Academy (SAIA- Switzerland)". The snippet is index-level evidence only; the live page cannot be inspected, and no archived copy is reachable (web.archive.org blocked by the sandbox egress filter; Memento and archive.ph time out). The fee-on-saiac.ch question stays **snippet-level, unconfirmed** — see [[SAIA 02 - Optometry and Eye Care Programs]].
+- Swiss registry — Zefix serves a JavaScript-only search ("0 of 0" results without JS); uid.admin.ch returns "Error Page (Permission denied)" for both CHE-395.785.140 and CHE-203.529.203. The registration dates remain unverifiable from this sandbox; the ledger keeps them source-tagged, not confirmed.
+
+Net effect: the dead-end verdict on the exam-results pipeline is **strengthened** (three independent live probes — walled or unresolvable); the fee-display question is **narrowed** (saiac.ch is CAPTCHA-walled, so "not found" must not be upgraded to "never shown"); the Swiss registration dates stay **open**.
+
+
 ## Connections — detective pass
 
 - [[PDF-A-08 - 7-Technical-Fingerprint-saiac-ch]] — source of the corrected rows: WP 5.6 CVE-2021-29447 (fixed 5.7.1), WPBakery CVE-2024-5709, /results 17 + /result 14 links (rid 0–16 minus 3), Zoho pages 7443/7831, plugin WAF 403s
