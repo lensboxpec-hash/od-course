@@ -173,3 +173,24 @@ Exact claimed sections are embedded in the section notes as rendered section blo
 ---
 
 **Notes folder (sibling):** `Search Information` · **Master page:** [[Search Info Master]] · **Search log:** [[15 - Search Sources and Updates]]
+
+## Connections — detective pass
+
+- [[01 - Same Operator - Cross-Domain Evidence]] — grep of these backup files shows institutions `16-contact.html` and hospital `202-about.html` share one SalesIQ chat org, 36-char prefix `b53d029d0c6cc8b326208ae8ec29e156`
+- [[19 - Forms Widgets and Tracker Fingerprints]] — machine-extracted from this 448-page crawl: 9 Zoho Forms under account `virtualoffice10636` on 78 institutions + 3 hospital pages, GetOptometryCourseDetails1 ×24
+- [[19 - JavaScript Forms and Tracker Analysis]] — full formperma inventory from the same corpus, plus GA4 `G-DSFTVWCW5B` vs `G-C49FMFWT28` and the three Facebook pixel IDs
+- [[08 - Methodology - How We Found It]] — its §2 grep ran over this exact `Web backup file` tree and counted 81 pages embedding `virtualoffice10636`
+- [[07 - Cross Mentions and Public Endorsements]] — backup pages 405/497/521 carry the identical Gataby keynote sentence; `11-coimbatore.html` and `12-chennai.html` carry the "Indian Embassy Attested -Switzerland" HTML comment
+- [[SAIA 08 - SAIA and ABATE Connection]] — page 405 (convocation 2026, Khayaal Palace Mankada, 200+ graduates incl. OD stream) is the keynote evidence: "Dr. Fauz Gataby, Director of the Swiss American International Academy"
+- [[06 - The Middlemen - Shone and Mentegoz]] — backup page 434 quotes Abate founder Samsudeen (DIN 01812828) as partner in Shone Softech LLP; meta author `ashique@mentegoz.in` sits in 27 backed-up files
+- [[17 - People Directory (OSINT)]] — its people were extracted from these 448 pages by `extract_people.py` (91 people)
+- [[10 - Infrastructure and Domain Fingerprints]] — its tracker table rests on this capture: 180/146/122 pages per site; abateas.com frozen `WordPress 7.1.5 / Elementor 4.4.1` meta with no static GA/pixel IDs
+- [[PDF-A-09 - 8-Technical-Fingerprint-abateinstitutions-co]] — the Hostinger side of the backup: origin 147.93.99.216 (hcdn), PHP 8.2.36/LiteSpeed, own admin at `/abate-admin/`
+- [[Evidence Master]] — the three chunked research PDFs (PDF-A/PDF-B/PDF-C) were cross-checked page-by-page against this backup
+- [[11 - Affiliation and Certification]] — its rendered claim blocks come from backup pages `08-perinthalmanna.html` (Alagappa), `04-bsc-optometry-kuhs.html` (KUHS, 80% PCB + LBS interviews), `12-chennai.html` (Swiss certificate)
+- [[02 - Courses Offered]] — the Chennai integrated 4+1 claim and the GetIntegratedOptometryCourseDetailsChennai formperma (×2 pages) tie this backup to SAIA's OD funnel
+- [[16 - Web Backup and Sources]] — the index of rendered claim blocks embedded from these code files
+- [[20 - Web Backup Rendering Audit]] — why some backed-up pages render broken and how the viewer fixes it (injected `<base href>`, sandboxed iframe)
+- [[SAIA Search Info Master]] — the sibling `saiac.ch` folder in this backup tree produced zero code files (HTTP 202 `sg-captcha` on every URL); [[Asset Report - saiac.ch]] and [[Web Index - saiac.ch]] document the 17 URLs instead
+- [[Domain Index - abateinstitutions.com]] · [[Domain Index - abatehospital.com]] · [[Domain Index - abateas.com]] — the 186/146/122-row inventories behind section D
+- [[00 - START HERE - The Case in Ten Points]] — point 6 counts 78 captured Abate pages under one Zoho account; point 10 names the five branch cities in tables A and C

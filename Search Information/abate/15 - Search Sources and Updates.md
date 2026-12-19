@@ -63,3 +63,20 @@ Proper code backup index: [[Master Web Backup]] (complete backup: 448 HTML pages
 **Next section:** [[16 - Web Backup and Sources]]  
 **Previous section:** [[14 - Branch Comparison]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[16 - Web Backup and Sources]] — extends this log: the complete 448-page, ≈43.2 MB backup (180/146/122 pages across three domains) replaced screenshots on 2026-12-18
+- [[20 - Web Backup Rendering Audit]] — explains why some of those 448 backed-up pages render broken (887 missing relative asset refs on abateinstitutions.com) and how the viewer fixes it
+- [[Master Web Backup]] — per-page index matching the searched URLs: row 04 KUHS page, row 08 perinthalmanna FAQ, row 27 govt-jobs article
+- [[Domain Index - abateinstitutions.com]] — the 186-row inventory behind the sitemap search, incl. the KUHS page (148,269 bytes) and the "Abate Student Bags Top Rank in KUHS university" news page 106
+- [[11 - Affiliation and Certification]] — resolves this log's gap items on Alagappa/KUHS/Swiss affiliation and the duration conflicts
+- [[10 - Fees Salary and Placements]] — confirms the fees-not-published gap across the whole backup; the ₹15k–35k Coimbatore salary claim logged here
+- [[09 - Questions to Confirm Before Applying]] — the applicant checklist (affiliation, fees, hostel, 2026–2027 seats) turns the gaps recorded in this log into questions for the branch
+- [[17 - People Directory (OSINT)]] — the abateas.com founder row (Dr. Adv. A. Samsudeen) grew into the full board/DIN OSINT pass
+- [[18 - Registration and Legal Entities Map]] — registry follow-up to the group-sites search row: BSE 531658, CIN L65990TZ1991PLC029162, Swiss UIDs, Bahrain CR 143046-1
+- [[19 - Forms Widgets and Tracker Fingerprints]] — added after this log as Note 19: the Zoho/tracker layer of the same 448-page crawl
+- [[19 - JavaScript Forms and Tracker Analysis]] — the second Note 19 file: per-site widget/form/GA/pixel table plus the saiaedu.co live fetch
+- [[PDF-A-24 - 13-Why-does-Abate-s-brochure-say-ODs-may-pre]] — questions the doctor-of-optometry-course-brochure-2026.pdf listed here ("ODs may prescribe medicines within their scope")
+- [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] — audits 25 claims from the same pages searched here, incl. the Alagappa vs KUHS rows 7–9
+- [[08 - Methodology - How We Found It]] — documents the scripts behind the same session's sweep (js_analysis.py, extract_people.py, build_folder_ui_v3.py)

@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER VIII • TECHNICAL FORENSICS"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-10 - CHAPTER-VIII-TECHNICAL-FORENSICS — CHAPTER VIII • TECHNICAL FORENSICS
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER VIII           •   TECHNICAL FORENSICS
 
@@ -74,3 +72,10 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
 ## Cross-check with our live verification (2026-12-18)
 
 Our RDAP/dig probes match: saiac.ch reg 2018-04-30 via GoDaddy, SiteGround NS on 35.213.184.30; Abate trio on Hostinger (2023-05-26); saiaedu.co on GoDaddy NS / Zoho Sites. And the honest negative stands: no shared server — "the familiarity is in names, forms, directors, and people." See [[10 - Infrastructure and Domain Fingerprints]] and [[Search Information/abate/20 - Web Backup Rendering Audit]].
+
+## Connections — detective pass
+
+- [[PDF-A-08 - 7-Technical-Fingerprint-saiac-ch]] — the same saiac.ch stack findings.
+- [[PDF-A-28 - 17-Why-has-saiac-ch-been-frozen-on-WP-5-6-Wo]] — WP 5.6 freeze and the demo-shop remnant.
+- [[10 - Infrastructure and Domain Fingerprints]] — SiteGround 35.213.184.30 and friends.
+- [[06 - The Middlemen - Shone and Mentegoz]] — the Mentegoz WP 7.1.5 header spoof.

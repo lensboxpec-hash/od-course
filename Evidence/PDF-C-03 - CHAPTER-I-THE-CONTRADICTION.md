@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER I • THE CONTRADICTION"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-03 - CHAPTER-I-THE-CONTRADICTION — CHAPTER I • THE CONTRADICTION
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER I          •   THE CONTRADICTION
 
@@ -71,3 +69,8 @@ Independent Optometry Investigation · Public Records & Primary Captures (Dec 20
 
 T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I O N    JANARTHAN VEERAMANI
 
+## Connections — detective pass
+
+- [[PDF-A-24 - 13-Why-does-Abate-s-brochure-say-ODs-may-pre]] — WP page 7443 (18 Mar 2020) vs the 11 May 2026 brochure on prescribing.
+- [[PDF-A-26 - 15-Why-does-SAIA-s-FAQ-list-25-countries-whe]] — SAIA's FAQ says ODs do not prescribe.
+- [[05 - Career Opportunities]] — the Abate-side brochure language on prescribing.

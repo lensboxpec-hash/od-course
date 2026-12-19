@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER VII • REWRITINGHIS TO RY"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-09 - CHAPTER-VII-REWRITINGHIS-TO-RY — CHAPTER VII • REWRITINGHIS TO RY
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER VII            •   R E W R I T I N G H I S TO RY
 
@@ -53,7 +51,7 @@ Bahrain disclosures, and technical timestamps across all four jurisdictions.
     inaugurated (2004); Al Salama Eye Hospital Ltd ( U85110KL2001PLC015029 ).
 
     2005 (DUP. 2006) · [Abate Institutions] “Started first Optometry college of Kerala in 2005.” (Abate’s live About
-    page repeats this identical line verbatim under 2006 as well.)
+    page repeats this identical line in full under 2006 as well.)
 
     11 FEB 2010 · [Shone] Shone Import & Exports Pvt Ltd ( U51900KL2010PTC025488 ) incorporated at
     Palakkad Road, Perinthalmanna; directors Samsudeen, Mohammed Kutty & Mini Samsudeen.
@@ -176,3 +174,10 @@ People bridge independently confirmed in our notes: [[02 - Founder Location and 
 ## Cross-check with our live verification (2026-12-18)
 
 Our RDAP/dig probes match: saiac.ch reg 2018-04-30 via GoDaddy, SiteGround NS on 35.213.184.30; Abate trio on Hostinger (2023-05-26); saiaedu.co on GoDaddy NS / Zoho Sites. And the honest negative stands: no shared server — "the familiarity is in names, forms, directors, and people." See [[10 - Infrastructure and Domain Fingerprints]] and [[Search Information/abate/20 - Web Backup Rendering Audit]].
+
+## Connections — detective pass
+
+- [[04 - Self Accreditation - The Council That Owns Itself]] — CHE-203.529.203, the same-owner council.
+- [[SAIA 08 - SAIA and ABATE Connection]] — the 7,37,87,128-share swap.
+- [[20 - Web Backup Rendering Audit]] — page 7443 fee-rewrite evidence.
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — the 2018→2020 scrub story.

@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER XII • THE REPORTER&RSQUO;S NOTEBOOK"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-14 - CHAPTER-XII-THE-REPORTER-RSQUO-S-NOTEBOOK — CHAPTER XII • THE REPORTER&RSQUO;S NOTEBOOK
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER XII           •   THE REPORTER&RSQUO;S NOTEBOOK
 
@@ -86,3 +84,10 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
 ## Cross-check with our live verification (2026-12-18)
 
 Our independent extraction matches this chapter: 78 pages of abateinstitutions.com + 3 of abatehospital.com embed `forms.zohopublic.com/virtualoffice10636/...` (9 distinct forms incl. `AlSalamaInstituteofArchitectureOnlineApplicationFo`); saiac.ch `od-apply` + `apply-now` use the same `virtualoffice10636` account (researcher's inspect + [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] §5.1); saiaedu.co/doctor-of-optometry embeds `saiaservices` (`formperma/bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE`); the old OD form ran on `shoneimportexportpvtlimited` (now 404). Full inventory: [[Search Information/abate/19 - Forms Widgets and Tracker Fingerprints]].
+
+## Connections — detective pass
+
+- [[PDF-C-04 - CHAPTER-II-SWITZERLANDON-PA-PER]] — the CHE-395.785.140 / Gataby / Cofidest trail.
+- [[PDF-A-15 - 4-Why-does-one-Zoho-Forms-account-virtualoff]] — the 96-embeds / 81-pages counting.
+- [[03 - The Address That Does Not Exist]] — the Geneva mailbox.
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — 2018 pages 7654/7652 at $9,000.

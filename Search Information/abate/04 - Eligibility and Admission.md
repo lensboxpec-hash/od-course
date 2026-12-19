@@ -69,3 +69,13 @@ See full addresses in [[06 - Branches and Contact]]:
 **Next section:** [[05 - Career Opportunities]]  
 **Previous section:** [[03 - BSc Optometry Course Structure]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[11 - Affiliation and Certification]] — Alagappa claim vs the KUHS page's 80% PCB + LBS route; the exact degree-awarding university stays open.
+- [[12 - Government Jobs and Higher Studies]] — source of the no-NEET answer (Coimbatore FAQ, admission on 12th Science marks).
+- [[14 - Branch Comparison]] — all five branches share +91 9072 555 222 / edu@abateas.com and 2026–2027 admission start (searched 2026-12-18).
+- [[01 - Same Operator - Cross-Domain Evidence]] — branch pages advertise "Swiss American International Academy (Indian Embassy Attested -Switzerland)" certification, incl. HTML comments on 11-coimbatore.html and 12-chennai.html.
+- [[PDF-A-23 - 12-What-does-Indian-Embassy-Attested-Certifi]] — examines what that embassy attestation actually attests; no Swiss registry record mentions it.
+- [[PDF-A-16 - 5-Why-does-SAIA-s-OD-application-offer-Abate]] — SAIA's OD application form lists Abate's campuses as placement options (field list of 295 options captured).
+- [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] — audit grades the 55% vs 80% PCB conflict a live contradiction on the same website.

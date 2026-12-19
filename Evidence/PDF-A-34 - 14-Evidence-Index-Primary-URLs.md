@@ -1,8 +1,8 @@
 ---
 title: "14. Evidence Index & Primary URLs"
 source: "SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate]
 created: 2026-12-18
 updated: 2026-12-18
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-18
 
 # PDF-A-34 - 14-Evidence-Index-Primary-URLs — 14. Evidence Index & Primary URLs
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)**, uploaded by the researcher on 2026-12-18. Preserved as-is — nothing deleted or reworded (page headers/footers stripped). ≈ PDF pages 21–22.
 
 14. Evidence Index & Primary URLs
 All artifacts saved under work/ (the saiac/ research directory) unless noted; filenames match the
@@ -95,3 +93,19 @@ This chunk matches and extends our independent checks:
 ## Cross-check with our live verification (2026-12-18)
 
 The live Swiss UID register (uid.admin.ch, checked 2026-12-18) confirms the PDF's FOSC record: sole proprietorship "Swiss American International Academy, F. Gataby", UID CHE-395.785.140, active, c/o Cofidest SA, rue de l'Athénée 24, 1206 Genève, no VAT. Our registry sweep adds two more Gataby ventures: "Ecole Hôtelière Helvétique F. Gataby" (UID CHE-315.025.246, rue Marignac 6) and "Swiss Education Council - F. Gataby" (CHE-203.529.203, Villars-sur-Glâne, registered 30.07.2025) — see [[Evidence/04 - Self Accreditation - The Council That Owns Itself]].
+
+## Connections — detective pass
+
+- [[03 - The Address That Does Not Exist]] — helpch_cof.html: Cofidest SA (CHE-112.235.852), the fiduciary behind rue de l'Athénée 24
+- [[04 - Self Accreditation - The Council That Owns Itself]] — help.ch record CHE-203.529.203 (Swiss Education Council, Villars-sur-Glâne, 30.07.2025) and the appended uid.admin.ch cross-check
+- [[Search Information/saiac/SAIA 09 - People Directory]] — the registry sweep adds Ecole Hôtelière Helvétique F. Gataby (CHE-315.025.246, rue Marignac 6)
+- [[06 - The Middlemen - Shone and Mentegoz]] — economictimes/zaubacorp MCA records for CIN U51900KL2010PTC025488 (Shone → Salamath)
+- [[Search Information/abate/18 - Registration and Legal Entities Map]] — the same CIN mapped across the legal-entities tree
+- [[PDF-A-30 - 19-Why-does-the-Shone-form-return-404-while]] — artifact z_shoneimportexportpvtlimited_CourseApplicationForm.html is the dead Shone form ("Page not found")
+- [[PDF-A-29 - 18-Why-are-2026-OD-BEM-degrees-conferred-at]] — abate_conv.html + abateas_4074.json are the dumps behind the 2026 convocation finding
+- [[PDF-A-27 - 16-Why-has-the-exam-results-pipeline-never-w]] — cs_exam.json: certspotter CT for examresults.app returns []
+- [[PDF-A-08 - 7-Technical-Fingerprint-saiac-ch]] — pages_full.json (25 WP rows: Zoho mapping, fee history, 2018 text) and the 13-form virtualoffice10636 dumps feed its fingerprint
+- [[PDF-A-09 - 8-Technical-Fingerprint-abateinstitutions-co]] — rdap_abate3.json: Hostinger NS and the abateas.com REST post 4074
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — saiaedu.co/doctor-of-optometry (plus /contact, /about-us) is the Bahrain-front primary URL set
+- [[09 - Sources and Archive URLs]] — companion archive list: wb_saiac.txt / wb_home_* CDX dumps and the 2022-02-09 home snapshot text-match
+- [[PDF-A-35 - 15-Appendix-Reproduction-Commands]] — the commands that generated every artifact indexed in this section

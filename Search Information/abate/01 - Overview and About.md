@@ -80,3 +80,14 @@ To provide student-centred education that builds innovative skills and knowledge
 
 **Next section:** [[02 - Courses Offered]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[07 - History Timeline]] — same site's "Our Journey" table gives the 2001–2021 milestones behind the "20+ years legacy" claim (2005 first optometry college, 2021 Abate AS listing).
+- [[08 - Abate Eye Hospital and Group]] — same founder Dr. Adv. A. Samsudeen credited with Kerala's first approved BSc Optometry programme in 2005 and expansion to Bahrain retail.
+- [[17 - People Directory (OSINT)]] — the Chairman appears as Dr. Adv Arikuzhiyan Samsudeen, DIN 01812828, of Abate AS Industries Ltd (BSE 531658).
+- [[18 - Registration and Legal Entities Map]] — the group's listed entity is Abate AS Industries Ltd, CIN L65990TZ1991PLC029162, renamed from Trijal Industries on 22 Oct 2021.
+- [[SAIA 08 - SAIA and ABATE Connection]] — the 2005 founder claim is repeated by ICICIdirect; SAIA Educational Support Services W.L.L (Bahrain) is a ~45% associate of the group.
+- [[PDF-C-09 - CHAPTER-VII-REWRITINGHIS-TO-RY]] — chapter logs the 2005 "first Optometry college of Kerala" claim as "(DUP. 2006)" in the record.
+- [[00 - START HERE - The Case in Ten Points]] — lists the five campuses (Perinthalmanna, Calicut, Kannur, Coimbatore, Chennai) inside the SAIA×Abate case frame.
+- [[PDF-A-25 - 14-Why-are-all-operational-anchors-in-Kerala]] — all operational anchors sit in Kerala/Tamil Nadu while the "Swiss" side is a Geneva fiduciary address (c/o Cofidest SA).

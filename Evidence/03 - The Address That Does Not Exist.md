@@ -17,13 +17,13 @@ type: evidence
 
 ← Back to [[Evidence Master]]
 
-> Research date 2026-12-18. saiac.ch is CAPTCHA-blocked and was never fetched (standing project rule). Registry wording is quoted verbatim from the researcher's dossier chunk [[Evidence/PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record|PDF-A-04 §3.2]] (mirror-cross-checked: help.ch, moneyhouse, locaris, swissyp, onlineinfo) and re-verified live on help.ch this session. Legend: **Page-verified** = fetched in full this session; **Snippet** = read only in a search-result snippet; **Vault** = verified in an earlier session recorded in [[Search Information/saiac/SAIA 01 - Overview and About|SAIA 01]] / [[Search Information/saiac/SAIA 05 - Third Party Profiles and Reputation|SAIA 05]]. Absences are reported as absences, not as proof of anything.
+> Research date 2026-12-18. saiac.ch is CAPTCHA-blocked and was never fetched (standing project rule). Registry wording is quoted in full from the researcher's dossier chunk [[Evidence/PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record|PDF-A-04 §3.2]] (mirror-cross-checked: help.ch, moneyhouse, locaris, swissyp, onlineinfo) and re-verified live on help.ch this session. Legend: **Page-verified** = fetched in full this session; **Snippet** = read only in a search-result snippet; **Vault** = verified in an earlier session recorded in [[Search Information/saiac/SAIA 01 - Overview and About|SAIA 01]] / [[Search Information/saiac/SAIA 05 - Third Party Profiles and Reputation|SAIA 05]]. Absences are reported as absences, not as proof of anything.
 
 ## 1. Three registered addresses, in order
 
 The Swiss commercial register (FOSC/SHAB) record for SAIA, UID CHE-395.785.140, sole proprietorship ("entreprise individuelle"), register ref CH-660.3.297.014-9, owner "Gataby Fauz, d'Aarwangen, à Dubaï, ARE" — the same person-line carried on every Gataby venture (see [[Evidence/02 - Founder Location and Identity|Evidence 02]]).
 
-| # | Date | Register event | Verbatim FOSC wording | Source |
+| # | Date | Register event | in full FOSC wording | Source |
 |---|---|---|---|---|
 | 1 | 03.12.2014 | Neueintragung (Meyrin) | "Swiss American International Academy, F. Gataby, à Meyrin, chemin des Papillons 4, 1216 Cointrin… Nouvelle entreprise individuelle. Titulaire: Gataby Fauz, d'Aarwangen, à Dubaï, ARE." | PDF-A-04 §3.2 |
 | 2 | 08.12.2014 | Seat moved into Geneva | "Nouveau siège: Genève, rue Marignac 9, c/o Cofidest SA, 1206 Genève." (FOSC 08.12.2014, p. 0/1865415) | PDF-A-04 §3.2 |
@@ -41,7 +41,7 @@ The building is the business address of **Cofidest SA**, a Geneva fiduciary comp
 | Fact | Detail | Source |
 |---|---|---|
 | Cofidest SA identity | UID CHE-112.235.852, HR CH-660.0.368.005-2, Aktiengesellschaft, capital CHF 100,000 (fully paid), registered 17.02.2005, active, seat rue de l'Athénée 24, 1206 Genève | Page-verified 2026-12-18 via help.ch/firma/CHE-112.235.852/cofidest-sa-geneve |
-| What it does (verbatim purpose) | "exécution de tous mandats et de toutes opérations entrant dans la sphère d'activités d'une société fiduciaire" — execution of all mandates within the sphere of activity of a fiduciary company | Page-verified 2026-12-18 via help.ch (purpose clause) |
+| What it does (in full purpose) | "exécution de tous mandats et de toutes opérations entrant dans la sphère d'activités d'une société fiduciaire" — execution of all mandates within the sphere of activity of a fiduciary company | Page-verified 2026-12-18 via help.ch (purpose clause) |
 | How it presents itself | "Cofidest SA - Fiduciaire", Rue de l'Athénée 24, 1206 Genève, on its own contacts page (cofidest.ch/contacts) | Vault SAIA 01 §About (page-verified in earlier session) |
 | Shared mailbox evidence | Several unrelated companies registered at the identical "c/o Cofidest SA, rue de l'Athénée 24": Young Empire Sàrl (CHE-346.517.226), Global Capital Network SA (CHE-378.543.392), BTS Sàrl (CHE-372.204.394), MAP Patrimoine Sàrl, French company SPINERGY (bylaws), and Gataby's own Lincoln School of Management (CHE-156.700.742) | Vault SAIA 05 §addresses (registry snippets); MAP Patrimoine via map-patrimoine-sarl.com/a-propos |
 | Business-directory framing | Kompass lists SAIA as "Rue de l'Athénée 24- c/o Cofidest SA - 1206 Genève" under category "Universities, Genève" — a directory categorization, not a registry fact | Vault SAIA 05 (Kompass snippet, listing CH429925) |
@@ -87,3 +87,17 @@ Counter-anchor check, deliberately run the same way: **Ecole Hôtelière Helvét
 6. Web page fetch attempt: swissuniversities.ch accreditation page — timeout this session; Swiss-frame sources carried from SAIA 06 §2 (verified earlier) — see [[Evidence/04 - Self Accreditation - The Council That Owns Itself|Evidence 04]].
 
 *Honesty note: where a query failed at the transport level it is not counted as an absence finding; the §4 absence table cites only sources actually read (page fetches above and vault-verified earlier reads).*
+
+## Connections — detective pass
+
+- [[00 - START HERE - The Case in Ten Points]] — point 3 "The Geneva address is a fiduciary mailbox" restates rue de l'Athénée 24 c/o Cofidest SA since 2016.
+- [[PDF-C-04 - CHAPTER-II-SWITZERLANDON-PA-PER]] — chapter's domicile-transfer table: 08.12.2014 rue Marignac 9 and 20.06.2016 rue de l'Athénée 24, both c/o Cofidest SA.
+- [[Search Information/abate/18 - Registration and Legal Entities Map]] — rows for SAIA (CHE-395.785.140, c/o Cofidest SA) and for Cofidest SA itself (CHE-112.235.852, capital CHF 100,000).
+- [[Search Information/saiac/SAIA 01 - Overview and About]] — address row "Rue de l'Athénée 24, c/o Cofidest SA, 1206 Genève (domicile of a fiduciary, Cofidest SA)".
+- [[Search Information/saiac/SAIA 05 - Third Party Profiles and Reputation]] — uid.admin.ch register quote c/o Cofidest SA, rue de l'Athénée 24, plus the Kompass "Universities, Genève" listing CH429925.
+- [[07 - Cross Mentions and Public Endorsements]] — bottom line cites "sole proprietorship 'SAIA, F. Gataby', UID CHE-395.785.140, c/o Cofidest SA, rue de l'Athénée 24".
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — timeline rows 2014-12-08 Marignac 9 and 2016-06-20 Athénée 24, both c/o Cofidest SA.
+- [[11 - Riseable Questions - Connected Dots]] — question 3: why two Gataby sole proprietorships share one fiduciary door (Cofidest client list / lease records).
+- [[PDF-B-03 - Chapter-2-The-Swiss-Academy-That-Is-One-Pers]] — story chapter titled "Geneva mailbox, Dubai owner & Bahrain front".
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — the story-edition questions chapter repeats the c/o Cofidest SA, rue de l'Athénée 24 address chain.
+- [[PDF-A-31 - 11-Claim-vs-Record-Matrix]] — claim-vs-record matrix carries the same rue de l'Athénée 24 / Cofidest registry lines.

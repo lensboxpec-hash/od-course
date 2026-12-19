@@ -79,3 +79,15 @@ Royapettah, Chennai, Tamil Nadu – 600014
 **Next section:** [[07 - History Timeline]]  
 **Previous section:** [[05 - Career Opportunities]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]] — SAIA's OD brochure contact block reuses the Chennai branch address: 19, Peter's Rd, near Mir Sahibpet, Royapettah, Chennai 600014.
+- [[14 - Branch Comparison]] — branch-by-branch comparison of these five campuses (contact +91 9072 555 222, edu@abateas.com, 2026–2027 intake).
+- [[18 - Registration and Legal Entities Map]] — Abate AS Industries Ltd registered office is SF No. 348/1, Ettimadai Village, KG Chavady, Coimbatore 641105 — same Ettimadai site as the Coimbatore campus (SF-348/1, PIN 641112).
+- [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] — audit notes the listed company's registered office is Ettimadai, Coimbatore, Tamil Nadu while pages say Perinthalmanna, Kerala.
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shone Import & Exports Pvt Ltd (CIN U51900KL2010PTC025488) is registered at Building No. IV/37/1, Palakkad Road, Perinthalmanna 679322 — the institutions' own PIN.
+- [[10 - Infrastructure and Domain Fingerprints]] — all mail funnels through @abateas.com (edu@, hospital@, pmna/clt/knr hospital@); abateinstitutions.com and abatehospital.com share Hostinger origin 147.93.99.216, both registered 2023-05-26.
+- [[PDF-A-09 - 8-Technical-Fingerprint-abateinstitutions-co]] — abateas.com (WordPress, REST post 4074 readable) supplies edu@abateas.com.
+- [[PDF-A-16 - 5-Why-does-SAIA-s-OD-application-offer-Abate]] — SAIA's OD application offers these Abate campuses as study/placement options.
+- [[PDF-A-25 - 14-Why-are-all-operational-anchors-in-Kerala]] — every operational anchor of the complex is in Kerala/Tamil Nadu; the Swiss side is a fiduciary address.

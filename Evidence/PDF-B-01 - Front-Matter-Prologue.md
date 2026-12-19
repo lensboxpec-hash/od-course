@@ -1,8 +1,8 @@
 ---
 title: "Front Matter & Prologue"
 source: "Behind the 'Dr.' Title — The SAIA-Abate Story · Story Edition (plain-language PDF, 9 pp)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate]
 created: 2026-12-18
 updated: 2026-12-18
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-18
 
 # PDF-B-01 - Front-Matter-Prologue — Front Matter & Prologue
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **Behind the 'Dr.' Title — The SAIA-Abate Story · Story Edition (plain-language PDF, 9 pp)**, uploaded by the researcher on 2026-12-18. Preserved as-is — nothing deleted or reworded (page headers/footers stripped). ≈ PDF pages 1–2.
 
 
 
@@ -54,3 +52,10 @@ Indian eye-hospital group built a $14,000 “Doctor of Optometry” pipeline.
 
 Contents
 
+## Connections — detective pass
+
+- [[PDF-A-02 - 1-Executive-Summary]] — the same four headline facts: $14,000 fee, Dubai owner, one shared Zoho Forms account, records checked to 18 Dec 2026.
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — the $9,000 → $14,000 fee story matches the 18.03.2020 rewrite trail.
+- [[PDF-A-13 - 2-Why-is-the-owner-s-civil-domicile-Dubai-wh]] — the one person behind the Swiss academy living in Dubai.
+- [[PDF-A-15 - 4-Why-does-one-Zoho-Forms-account-virtualoff]] — that one shared Zoho account is virtualoffice10636.
+- [[PDF-A-26 - 15-Why-does-SAIA-s-FAQ-list-25-countries-whe]] — the 25-nations claim restated in the prologue.

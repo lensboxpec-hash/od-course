@@ -91,3 +91,21 @@ Loaders: `https://salesiq.zohopublic.com/widget` (Abate) vs `https://salesiq.zoh
 - **User-reported (first-person, 2026-12-18, recorded as such):** while inspecting https://saiac.ch/doctor-of-optometry in browser devtools, the vault owner saw the string "virtual office" in the page code and reports the Apply Now form looks the same as Abate institutions' apply forms. Technical corroboration is pending because saiac.ch is CAPTCHA-gated from this sandbox; note the Abate org slug is exactly "virtualoffice10636" (§2). Neither string could be confirmed or refuted by fetch, and saiaedu.co contains no such string (§4).
 - Zoho org *account-level* metadata (owner e-mail, display name, region) is never in HTML — it would need a live chat session or Zoho-side records.
 - Live re-checks of abateinstitutions.com / abatehospital.com were not run this session; all Abate facts here are from the static backups (exact frozen versions, e.g. jQuery 3.6.1 vs 3.7.1, are a strength of static capture).
+
+## Connections — detective pass
+
+- [[19 - Forms Widgets and Tracker Fingerprints]] — the machine-extracted sibling Note 19 carrying the widgetcode table, GA/FB pixel IDs and the same nine-form inventory
+- [[01 - Same Operator - Cross-Domain Evidence]] — built on this note's table (E1–E5, E14–E17), incl. the user-reported "virtual office" string on saiac.ch matching Abate's org `virtualoffice10636`
+- [[18 - Registration and Legal Entities Map]] — CR 143046-1 (Office 235, Building 479, Road 329, Block 302, Manama), saiaedu.co's GoDaddy NS row, Shone Softech LLP AAC-0797
+- [[17 - People Directory (OSINT)]] — the Shone Softech partner network (Samsudeen + Asharaf) and the Kozhikode vendor cluster behind the `ashique@mentegoz.in` fingerprint
+- [[06 - The Middlemen - Shone and Mentegoz]] — §3 details the 27-file mentegoz count, the 521 author archive and the "zero Mentegoz markers" negative this note repeats
+- [[08 - Methodology - How We Found It]] — scripts/js_analysis.py → work/js_analysis.json is the pipeline these counts come from
+- [[10 - Infrastructure and Domain Fingerprints]] — merges this note with RDAP/DNS probes: GTM TSZKLC92, the jQuery 3.6.1 vs 3.7.1 build drift, the tracker-inventory table
+- [[07 - Cross Mentions and Public Endorsements]] — the same sweep counted `virtualoffice10636` ×96 in 81 files and found zero Mentegoz markers on abatehospital.com
+- [[SAIA 08 - SAIA and ABATE Connection]] — the `saiaservices` org slug matches SAIA Educational Support Services W.L.L (CR 143046-1), the ~45% associate of BSE-listed Abate AS
+- [[SAIA 07 - Linked Domains and Partners]] — saiaedu.co DNS: www CNAME zhs.zohosites.com, AWS Global Accelerator IPs, no MX record, and zero outbound links to saiac.ch
+- [[05 - OD Degree - Who Actually Awards It]] — the $14,000 OD examination collects through this note's iframe `forms.zohopublic.com/saiaservices/form/DoctorofOptometry/formperma/bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE…`
+- [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] — §5.1 places saiac.ch `od-apply`/`apply-now` under `virtualoffice10636`, the researcher-side counterpart of §8's user report
+- [[PDF-A-15 - 4-Why-does-one-Zoho-Forms-account-virtualoff]] — cross-check table rows for the SalesIQ widgetcode prefixes and the two Forms orgs
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — §3.1 row "Second SAIA front (saiaedu.co), same OD/BEM copy & fees" and §3.7 the Zoho accounts/key-people map
+- [[20 - Web Backup Rendering Audit]] — quantifies the 122/146/180-page capture set this note analysed, incl. the missing-asset counts per site

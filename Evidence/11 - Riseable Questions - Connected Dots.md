@@ -9,7 +9,7 @@ updated: 2026-12-18
 
 # 11 — Riseable Questions: Connected Dots
 
-The dossier's 19 "Why" questions (verbatim in [[PDF-A-12]] … [[PDF-A-30]]), the story edition's seven (in [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]]), and ours — merged, deduplicated, and pointed at the evidence. Each row: what would settle it.
+The dossier's 19 "Why" questions (in full in [[PDF-A-12]] … [[PDF-A-30]]), the story edition's seven (in [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]]), and ours — merged, deduplicated, and pointed at the evidence. Each row: what would settle it.
 
 | # | Question | Evidence pointers | What would settle it |
 | --- | --- | --- | --- |
@@ -40,3 +40,16 @@ The dossier's 19 "Why" questions (verbatim in [[PDF-A-12]] … [[PDF-A-30]]), th
 
 > [!tip] Add your own
 > New questions go at the bottom with a pointer; when one is answered, move it to the answer note and leave the row with its answer link.
+
+## Connections — detective pass
+
+- [[PDF-C-17 - CHAPTER-XV-ACCOUN-TA-BILITY]] — thirty more unanswered questions on the same threads.
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — the earlier question list this board merged.
+- [[PDF-A-11 - 10-What-the-Evidence-Raises-Open-Questions-R]] — the register these rows came from.
+- [[PDF-A-31 - 11-Claim-vs-Record-Matrix]] — each row's claim-vs-record verdict.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — the self-accreditation rows.
+- [[05 - OD Degree - Who Actually Awards It]] — the awarder-conflict rows.
+- [[02 - Founder Location and Identity]] — the owner-domicile rows.
+- [[06 - The Middlemen - Shone and Mentegoz]] — the middleman rows.
+- [[10 - Infrastructure and Domain Fingerprints]] — the infrastructure rows.
+- [[PDF-A-15 - 4-Why-does-one-Zoho-Forms-account-virtualoff]] — the Zoho rows.

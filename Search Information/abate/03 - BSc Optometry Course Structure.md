@@ -106,3 +106,13 @@ updated: 2026-12-18
 **Next section:** [[04 - Eligibility and Admission]]  
 **Previous section:** [[02 - Courses Offered]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[02 - Courses Offered]] — this 4-year B.Sc. is ABATE's flagship course, with Fellowship and Chennai Integrated Optometry alongside.
+- [[11 - Affiliation and Certification]] — a second backup page "B.Sc. Optometry KUHS at Abate, Perinthalmanna" shows 80% PCB + LBS merit interviews instead of this syllabus's 55% PCB route.
+- [[14 - Branch Comparison]] — Kannur FAQ says 3yr B.Sc. + 1yr internship, differing from this 8-semester/4-year structure.
+- [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] — audit flags the dual university routes (Alagappa vs KUHS) as a contradiction/unresolved against this page.
+- [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]] — the 2026 Chennai brochure sells a 4+1 integrated OD layered on the B.Sc. (fee path $9,000 → $14,000).
+- [[05 - OD Degree - Who Actually Awards It]] — on top of Indian B.Sc./M.Sc. degrees the OD paper is awarded by SAIA itself; no university is named.
+- [[16 - Web Backup and Sources]] — both the syllabus page (03-bsc-optometry.html) and the KUHS variant (04-bsc-optometry-kuhs.html) are in the backup.

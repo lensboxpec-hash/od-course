@@ -26,7 +26,7 @@ Machine-extracted from the 448-page crawl backup (`work/js_analysis.json`, 2026-
 > …/BookAnAppointment/formperma/Iwg8Y-NhdwoCkT094piJwZcFiApD8O                                                              ×1
 > …/AlSalamaInstituteofArchitectureOnlineApplicationFo/formperma/U9rdhtjgBvq3Kn12QeT72yQXrc_n5d                             ×1
 > ```
-> **What it means:** 78 pages of abateinstitutions.com + 3 of abatehospital.com, nine forms, ONE Zoho account — and per the dossier ([[​PDF-A-06 chunk]] §5.1) the same account serves saiac.ch `od-apply` + `apply-now`. `saiaservices` (saiaedu.co OD page + saiac.ch project-revaluation) and `shoneimportexportpvtlimited` (saiac.ch doctor-of-optometry form, now 404) complete the map.
+> **What it means:** 78 pages of abateinstitutions.com + 3 of abatehospital.com, nine forms, ONE Zoho account — and per the dossier ([[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] §5.1) the same account serves saiac.ch `od-apply` + `apply-now`. `saiaservices` (saiaedu.co OD page + saiac.ch project-revaluation) and `shoneimportexportpvtlimited` (saiac.ch doctor-of-optometry form, now 404) complete the map.
 
 ## §2 · Zoho SalesIQ chat widgetcodes
 
@@ -53,3 +53,19 @@ Meta author in 27 backup files; Abate's own article 407 credits verbatim: "Mente
 
 ## §7 · What this proves — and what it does not
 Proves: shared intake plumbing (`virtualoffice10636`), shared chat org across Abate sites, developer identity markers, mailbox sharing across brands. Does not prove: Zoho account ownership (Zoho publishes none), saiac.ch's client-side stack beyond the researcher's captures (site is challenge-walled; its backup holds only CAPTCHA evidence, see `Web backup file/saiac.ch/`). Search-API 429 transport failures during the session are recorded in the agents' logs, never treated as zero-results.
+
+## Connections — detective pass
+
+- [[19 - JavaScript Forms and Tracker Analysis]] — the sibling Note 19 carrying the full formperma strings, per-form page counts (96 occurrences on 81 pages) and the same org-prefix analysis
+- [[01 - Same Operator - Cross-Domain Evidence]] — reuses these fingerprints as E1 (SalesIQ prefix `b53d029d0c6cc8b326208ae8ec29e156`), E2/E3 (nine forms) and E17 (zero indexed results for the formpermas and org names)
+- [[06 - The Middlemen - Shone and Mentegoz]] — the `shoneimportexportpvtlimited` account belongs to Shone Import & Exports Pvt Ltd (CIN U51900KL2010PTC025488, now Salamath, Perinthalmanna); this note's 27-file `ashique@mentegoz.in` count is §3 there
+- [[08 - Methodology - How We Found It]] — scripts/js_analysis.py produced work/js_analysis.json, the dataset this note is extracted from; §2 documents the SalesIQ widgetcode grep
+- [[10 - Infrastructure and Domain Fingerprints]] — §3 "Zoho surface" merges this note's three-forms-account map with the dossier: saiac.ch pages 7944/7604 (`od-apply`, `apply-now`) under virtualoffice10636
+- [[07 - Cross Mentions and Public Endorsements]] — an independent sweep counted the same 96 hits in 81 files, found the nav relative-URL bug (`https://abateinstitutions.com/https://forms.zohopublic.com/…`) and flagged AlSalamaInstituteofArchitectureOnlineApplicationFo inside Abate's form infrastructure
+- [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] — §5.1 account map: saiac.ch `od-apply` (OnlineApplicationFormOD) and `apply-now` (SAIAApplicationForm) under virtualoffice10636; §5.2 parses 295-option SAIAApplicationForm
+- [[PDF-A-17 - 6-Why-does-Abate-s-AGIApplicationForm-2-837]] — the AGIApplicationForm counted ×7 here is the researcher's 2,837-option form spanning years 2020–2026 and centres Perinthalmanna–Chennai
+- [[PDF-A-15 - 4-Why-does-one-Zoho-Forms-account-virtualoff]] — the open question "who registered the account", which this note's §7 also lists as unprovable from HTML
+- [[PDF-A-30 - 19-Why-does-the-Shone-form-return-404-while]] — the 404 CourseApplicationForm on saiac.ch pages 7443/7831 while the Shone-collaboration page 7753 stays live
+- [[18 - Registration and Legal Entities Map]] — `saiaservices` matches SAIA Educational Support Services W.L.L (CR 143046-1); Shone Softech LLP is LLPIN AAC-0797
+- [[05 - OD Degree - Who Actually Awards It]] — the saiaservices DoctorofOptometry iframe (formperma `bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE…`) is the enrollment route for the $14,000 OD examination
+- [[Master Web Backup]] — the 448-page crawl over which every count in this note was computed

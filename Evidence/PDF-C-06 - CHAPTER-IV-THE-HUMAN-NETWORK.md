@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER IV • THE HUMAN NETWORK"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-06 - CHAPTER-IV-THE-HUMAN-NETWORK — CHAPTER IV • THE HUMAN NETWORK
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER IV           •   THE HUMAN NETWORK
 
@@ -94,7 +92,7 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
 The 2026 Convocation Stage & Abate Leadership
 On 9 May 2026 (covering the 11–12 May convocation at Khayaal Palace, Mankada, for 200+ graduates and 1,500
 attendees), Abate’s own corporate site ( abateas.com , post 4074 ) published the final public confirmation. The
-keynote speaker was introduced verbatim as: “Dr. Fauz Gataby, Director of the Swiss American International
+keynote speaker was introduced in full as: “Dr. Fauz Gataby, Director of the Swiss American International
 Academy, delivered the keynote address.”
 
 Sharing the stage and leadership roster were Dr. Adv. Samsudheen (Chairman & MD, Abate Group), Er.
@@ -131,3 +129,10 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
 ## Cross-check with our live verification (2026-12-18)
 
 People bridge independently confirmed in our notes: [[02 - Founder Location and Identity]] (Gataby, Dubai domicile), [[06 - The Middlemen - Shone and Mentegoz]] (Shone Softech LLP AAC-0797, partners Samsudeen DIN 01812828 + Asharaf DIN 02770432; Shibili = WP user 14, author of all 25 saiac.ch pages; Mentegoz credited in Abate's own article 407), [[07 - Cross Mentions and Public Endorsements]] (convocation officers incl. Muhammed Kunhi K).
+
+## Connections — detective pass
+
+- [[PDF-A-21 - 10-Why-is-SAIA-s-sole-WP-author-mohammed-shi]] — Shibili = WP user 14, sole author.
+- [[17 - People Directory (OSINT)]] — DINs 01812828 (Samsudeen) and 02770432 (Asharaf).
+- [[07 - Cross Mentions and Public Endorsements]] — the Gataby keynote at Abate's convocation.
+- [[06 - The Middlemen - Shone and Mentegoz]] — the shared-people bridge.

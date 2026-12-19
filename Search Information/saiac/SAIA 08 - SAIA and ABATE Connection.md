@@ -71,3 +71,19 @@ SAIA Bahrain = associate (~45%) of listed Abate AS Industries; Abate institution
 3. Is SAIA Bahrain's equity held by Gataby before the swap? Who swapped shares into Abate?
 4. Legal relation between SAIA Geneva (saiac.ch) and SAIA Educational Support Services WLL (CR 143046-1) — registry documents.
 5. Who attests the "Indian Embassy Attested - Switzerland" certificates — Bahrain or Switzerland apostille path?
+
+## Connections — detective pass
+
+- [[00 - START HERE - The Case in Ten Points]] — point 5: Bahrain front CR 143046-1 has been the vehicle through which SAIA holds ~45% of BSE-listed Abate AS since Feb 2025.
+- [[01 - Same Operator - Cross-Domain Evidence]] — E6 share swap (EGM 5 Feb 2025, allotment 25 Feb 2025, 73,787,128 shares), E7 keynote ("Gataby" ×3 on abateas.com), E8 certificate line.
+- [[07 - Cross Mentions and Public Endorsements]] — upgrades 45% from snippet to BSE filing text ("SAIA … 45% … Sky … 70%") and quotes the keynote verbatim at 405:784.
+- [[18 - Registration and Legal Entities Map]] — same ownership-edge map (45% associate, 70% Sky, subsidiaries Salamath/Prudential) and the share-swap date resolved to Feb 2025.
+- [[17 - People Directory (OSINT)]] — Heena Kausar Mohd Amin Rangari signs the filings naming SAIA as associate; Samsudeen DIN 01812828 chairs; Mini Samsudeen co-directs Salamath.
+- [[SAIA 09 - People Directory]] — the same people: Samsudeen, Muhammad Kutty (Co-Chairman, convocation presidential address), Shahid Nihal (Sky + SAIA BEM), Santanu Samanta (ABATE AS).
+- [[SAIA 02 - Optometry and Eye Care Programs]] — same convocation 2026 keynote and Apr 2024 BSE associate filing items.
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — entity map rows (Bahrain WLL as "Second SAIA front", §3.7 convocation officers naming Fauz Gataby as SAIA's Director).
+- [[PDF-A-29 - 18-Why-are-2026-OD-BEM-degrees-conferred-at]] — OD/BEM degrees conferred at Abate's convocation with SAIA's "Director" present yet no SAIA-side graduate list.
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — money chapter: SBI OBU account 02701857920001 under CR 143046-1 and the 45% associate disclosure.
+- [[PDF-A-31 - 11-Claim-vs-Record-Matrix]] — matrix rows pair the $14,000/$9,000 claims and saiaedu.co's OD/BEM fees with the Bahrain WLL CR 143046-1 record.
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shone Softech LLP is the "Services Received" related party in the same BSE filings; Salamath = renamed Shone Import & Exports (CIN U51900KL2010PTC025488).
+- [[Evidence Master]] — evidence note 02's venture-map row carries "SAIA Bahrain 45% associate (SAIA 08)" as a Gataby operating-evidence pointer.

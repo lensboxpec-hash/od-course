@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER VI • FOLLOW THE MONEY"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY — CHAPTER VI • FOLLOW THE MONEY
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER VI           •   FOLLOW THE MONEY
 
@@ -89,3 +87,10 @@ Independent Optometry Investigation · Public Records & Primary Captures (Dec 20
 
 T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I O N     JANARTHAN VEERAMANI
 
+## Connections — detective pass
+
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — CR 143046-1, the ~45% associate.
+- [[18 - Registration and Legal Entities Map]] — SBI OBU account 02701857920001 on the entity map.
+- [[SAIA 08 - SAIA and ABATE Connection]] — the Feb 2025 share swap that created the stake.
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — the $9,000 → $14,000 (+55.6%) fee history.
+- [[10 - Fees Salary and Placements]] — Abate-side fee notes.

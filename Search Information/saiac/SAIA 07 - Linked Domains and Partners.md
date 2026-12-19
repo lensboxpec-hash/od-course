@@ -76,3 +76,20 @@ No other linked domains surfaced in searches for "saiaedu.co", "SAIA Educational
 3. No website found for Shone Global / Shone Softech LLP / Ecole Hôtelière Helvétique / Lincoln School of Management — domains may not exist (social-only).
 4. Whether "SAIA-approved" BSc/MSc Optometry prerequisites refer to Al Salama College of Optometry specifically (Quora claim, plus copy-paste evidence) remains to be confirmed on an official Al Salama page.
 5. The OD $14,000 fee is charged by a Bahrain WLL banking with SBI OBU — worth checking who processes card payments (payment gateway not visible in static HTML).
+
+## Connections — detective pass
+
+- [[10 - Infrastructure and Domain Fingerprints]] — same hostname map: saiac.ch A 35.213.184.30 SiteGround; saiaedu.co AWS A records + GoDaddy NS on Zoho Sites 2.0; examresults.app NXDOMAIN.
+- [[Domain Index - saiac.ch]] — live probes match: A 35.213.184.30, ns1/ns2.siteground.net, Google Workspace MX, SPF include:secureserver.net, result.saiac.ch from CT logs.
+- [[01 - Same Operator - Cross-Domain Evidence]] — E4 `saiaservices` OD iframe on saiaedu.co, E6 45% associate via the 73,787,128-share swap, E16 CR 143046-1 contact block.
+- [[08 - Methodology - How We Found It]] — grep + RDAP/dig method that mapped the three Zoho accounts: `virtualoffice10636`, `saiaservices`, `shoneimportexportpvtlimited`.
+- [[19 - Forms Widgets and Tracker Fingerprints]] — §1 completes the Zoho map: `saiaservices` (saiaedu.co OD page + saiac.ch 8044) and `shoneimportexportpvtlimited` (saiac.ch 7443/7831, now 404).
+- [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] — page-level account map: 7443/7831 Shone form, 7944 od-apply + 7604 apply-now under `virtualoffice10636`, 8044 project-revaluation under `saiaservices`.
+- [[06 - The Middlemen - Shone and Mentegoz]] — shoneglobal.com/shonesoftech.com non-resolving; `shoneimportexportpvtlimited` = Shone Import & Exports, renamed Salamath on the same CIN U51900KL2010PTC025488.
+- [[18 - Registration and Legal Entities Map]] — Bahrain table (CR 143046-1, Sky International ₹1,234.50M revenue, SBI OBU) and Indian table (Abate AS CIN L65990TZ1991PLC029162, Shone Softech LLPIN AAC-0797).
+- [[05 - OD Degree - Who Actually Awards It]] — same $14,000 fee collected by SAIA EDUCATIONAL SUPPORT SERVICES W.L.L into SBI OBU Bahrain acct 02701857920001, SWIFT SBINBHBMFCB.
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — the Manama front carries the identical OD/BEM copy and fees as saiac.ch.
+- [[SAIA 08 - SAIA and ABATE Connection]] — same 45%/share-swap associate chain, Sky International 70% subsidiary and Feb 2025 allotment.
+- [[SAIA 09 - People Directory]] — Shibili's Shone→SAIA CV; Bahrain section shows the SAIA WLL names nobody while sister Sky's staff are named.
+- [[17 - People Directory (OSINT)]] — Heena Kausar Mohd Amin Rangari signs the BSE filings naming SAIA as 45% associate; SAIA-credentialed staff work across Abate.
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — money chapter carries the same SBI OBU account/SWIFT and the 45% associate disclosure.

@@ -60,3 +60,15 @@ Under his guidance, the group expanded from eye hospitals and optometry colleges
 **Next section:** [[09 - Questions to Confirm Before Applying]]  
 **Previous section:** [[07 - History Timeline]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[17 - People Directory (OSINT)]] — Dr. Adv Arikuzhiyan Samsudeen is Chairman (DIN 01812828); Dr. Muhemmed Swadique (DIN 02933064) directs Al Salama Eye Hospital Ltd; 16-director BSE board listed.
+- [[18 - Registration and Legal Entities Map]] — the group's listed entity: Abate AS Industries Ltd, BSE scrip 531658, CIN L65990TZ1991PLC029162, registered office SF No. 348/1 Ettimadai, Coimbatore 641105.
+- [[SAIA 08 - SAIA and ABATE Connection]] — SAIA Educational Support Services W.L.L (Bahrain, CR 143046-1) became a ~45% associate via the Feb 2025 share swap (7.38 crore shares at ₹22.28); Gataby keynoted the 2026 convocation.
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — the money chapter: share swap on 25 Feb 2025 issuing 7,37,87,128 equity shares into BSE-listed Abate AS; one associate at 45%.
+- [[01 - Same Operator - Cross-Domain Evidence]] — the hospital site repeats the founder's "Shone easymart… 3 branches in Manama" sentence (202-about.html line 1663); "shone" ×5 on abateas.com.
+- [[06 - The Middlemen - Shone and Mentegoz]] — Mentegoz Technologies (Kozhikode) is abateas.com's developer (meta author ashique@mentegoz.in).
+- [[10 - Infrastructure and Domain Fingerprints]] — hospital mail is hospital@abateas.com; abatehospital.com registered 2023-05-26 on Hostinger origin 147.93.99.216, sharing the SalesIQ chat tenant with abateinstitutions.com.
+- [[Asset Report - abatehospital.com]] — 2026-12-18 fetch: hosting IPs 77.37.48.69 / 179.61.189.52 (Hostinger ranges) never completed the TCP handshake; misses recorded after ~25 min.
+- [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] — audit contrasts the claimed Perinthalmanna base with Abate AS Industries' registered office in Ettimadai, Coimbatore.

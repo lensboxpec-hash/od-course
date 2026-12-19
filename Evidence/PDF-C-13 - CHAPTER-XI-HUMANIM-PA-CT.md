@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER XI • HUMANIM PA CT"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-13 - CHAPTER-XI-HUMANIM-PA-CT — CHAPTER XI • HUMANIM PA CT
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER XI           •   H U M A N I M PA C T
 
@@ -94,3 +92,9 @@ Independent Optometry Investigation · Public Records & Primary Captures (Dec 20
 
 T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I O N   JANARTHAN VEERAMANI
 
+## Connections — detective pass
+
+- [[07 - Cross Mentions and Public Endorsements]] — Shahid Nihal → Sky International Trading W.L.L.
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — Bahrain account 02701857920001.
+- [[17 - People Directory (OSINT)]] — the people behind the student-facing story.
+- [[11 - Affiliation and Certification]] — what the affiliation claims mean for students.

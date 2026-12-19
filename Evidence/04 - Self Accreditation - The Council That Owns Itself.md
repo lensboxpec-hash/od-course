@@ -16,11 +16,11 @@ type: evidence
 
 ← Back to [[Evidence Master]]
 
-> Research date 2026-12-18. saiac.ch is CAPTCHA-blocked and was never fetched; its claim wording is quoted from search snippets and from the story-edition chunk [[Evidence/PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source|PDF-B-08]] (which preserves the FAQ text verbatim). Registry records re-fetched live this session from the help.ch mirror. Legend: **Page-verified** = full page fetched 2026-12-18; **Snippet** = search-result snippet only; **Vault** = verified in an earlier session (source file named). This file reports documented facts and labeled inferences only; it does not make legal allegations.
+> Research date 2026-12-18. saiac.ch is CAPTCHA-blocked and was never fetched; its claim wording is quoted from search snippets and from the story-edition chunk [[Evidence/PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source|PDF-B-08]] (which preserves the FAQ text in full). Registry records re-fetched live this session from the help.ch mirror. Legend: **Page-verified** = full page fetched 2026-12-18; **Snippet** = search-result snippet only; **Vault** = verified in an earlier session (source file named). This file reports documented facts and labeled inferences only; it does not make legal allegations.
 
 ## 1. The claim under examination
 
-SAIA markets itself as a regulator, not a school. Its FAQ claim: International Academy (SAIA) is an autonomous body in Geneva, Switzerland, approved by the government of Switzerland to confer the O.D. degree to candidates it deems qualified. The certificate from SAIA is internationally attested and universally valid." — SAIA FAQ, quoted verbatim in [[Evidence/PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source|PDF-B-08]] Ch. 2 (marked "publicly live as of December 2026"); same claim in snippet form via saiac.ch/about and saiac.ch/doctor-of-optometry (Vault [[Search Information/saiac/SAIA 06 - Recognition and Credibility|SAIA 06]] §1, [[Search Information/saiac/SAIA 01 - Overview and About|SAIA 01]] §1).
+SAIA markets itself as a regulator, not a school. Its FAQ claim: International Academy (SAIA) is an autonomous body in Geneva, Switzerland, approved by the government of Switzerland to confer the O.D. degree to candidates it deems qualified. The certificate from SAIA is internationally attested and universally valid." — SAIA FAQ, quoted in full in [[Evidence/PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source|PDF-B-08]] Ch. 2 (marked "publicly live as of December 2026"); same claim in snippet form via saiac.ch/about and saiac.ch/doctor-of-optometry (Vault [[Search Information/saiac/SAIA 06 - Recognition and Credibility|SAIA 06]] §1, [[Search Information/saiac/SAIA 01 - Overview and About|SAIA 01]] §1).
 - SAIA's registry purpose clause itself contains the words "accréditation et attribution de la qualification, organisme certificateur" — [[Evidence/PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record|PDF-A-04]] §3.2. **Documented fact:** in a Swiss registration, this wording is the *owner's own declared business purpose*, a self-declaration, not a government act.
 
 ## 2. The second "council" — registry record (Page-verified 2026-12-18, help.ch mirror)
@@ -32,7 +32,7 @@ SAIA markets itself as a regulator, not a school. Its FAQ claim: International A
 | Registered / published | **30.07.2025**, SHAB Neueintragung 05.08.2025 |
 | Seat | Route de Villamont 5b, **c/o Edgar Cotting**, 1752 Villars-sur-Glâne, canton Fribourg — the co-signatory's home address |
 | Persons | "Gataby Fauz, d'Aarwangen, à Dubaï (AE), titulaire, signature individuelle" · "Cotting Edgar, de Brünisried, à Villars-sur-Glâne, signature individuelle" |
-| Purpose (verbatim fragments) | "conseiller et accompagner les étudiants internationaux souhaitant s'inscrire dans des écoles supérieures… et des universités en Suisse… Nous facilitons également le développement, l'accréditation et la certification de programmes de formation académique et de développement des compétences professionnelles ainsi que le contrôle de la qualité et de la performance des établissements d'enseignement." |
+| Purpose (in full fragments) | "conseiller et accompagner les étudiants internationaux souhaitant s'inscrire dans des écoles supérieures… et des universités en Suisse… Nous facilitons également le développement, l'accréditation et la certification de programmes de formation académique et de développement des compétences professionnelles ainsi que le contrôle de la qualité et de la performance des établissements d'enseignement." |
 
 Public face: swissec.com self-describes as a "non-profit, advisory entity" bridging Middle-East students to Swiss schools (Page-verified in an earlier session, [[Search Information/saiac/SAIA 09 - People Directory|SAIA 09]] §3) — yet the registry form is a one-person *commercial* proprietorship with a second individual as co-signatory/host.
 
@@ -96,3 +96,15 @@ Fauz Gataby — one person, resident Dubai (per every registry line, "d'Aarwange
 
 1. Page fetches (Page-verified): help.ch records for CHE-203.529.203 (SEC), CHE-395.785.140 (SAIA), CHE-112.235.852 (Cofidest) — §2, §3, [[Evidence/03 - The Address That Does Not Exist|Evidence 03]] §2; plus a full read of the Wikipedia HEdA not-accredited list (§5).
 2. Searches attempted this session — Swiss Accreditation Council/HEdA; "Swiss Education Council" Gataby; EHH KHDA Dubai — all **rate-limited (429) at transport level** after repeated backoffs; direct fetches swissuniversities.ch (timeout) and sbfi.admin.ch (404) also failed. Their subject matter is carried into §5/§4 from page-verified sources of earlier sessions (SAIA 06 §2, SAIA 09 §3, Evidence 02 §2). Honesty note: transport failures are recorded as failures, not zero-result findings; every claim here rests on a source actually read.*
+
+## Connections — detective pass
+
+- [[00 - START HERE - The Case in Ten Points]] — point 8 "Swiss Education Council - F. Gataby (CHE-203.529.203, registered 30.07.2025)… Accditor and accredited in one name".
+- [[05 - OD Degree - Who Actually Awards It]] — negative grep §1: the council never appears on the five live saiaedu.co pages and no snippet shows it approving the O.D.
+- [[PDF-A-12 - 1-Why-is-a-regulatory-body-a-one-person-sole]] — the dossier's own question: why is a "regulatory body" a one-person sole proprietorship.
+- [[PDF-A-26 - 15-Why-does-SAIA-s-FAQ-list-25-countries-whe]] — the FAQ's 25-country "recognized and regulated" claim behind §1's government-approval wording.
+- [[PDF-C-04 - CHAPTER-II-SWITZERLANDON-PA-PER]] — Switzerland-on-paper chapter carries CHE-203.529.203 alongside CHE-395.785.140.
+- [[PDF-A-02 - 1-Executive-Summary]] — summary finding 3: second sole proprietorship CHE-203.529.203, Route de Villamont 5b, c/o Edgar Cotting, HR entry 30.07.2025.
+- [[PDF-A-05 - 4-The-Relationship-The-Evidence-in-Layers]] — layers diagram places CHE-203.529.203 (FR) beside saiaedu.co (CR 143046-1).
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — master timeline carries CHE-203.529.203 alongside the 2014 SAIA registry entries.
+- [[PDF-C-17 - CHAPTER-XV-ACCOUN-TA-BILITY]] — accountability audit asks whether Swiss Education Council – F. Gataby (CHE-203.529.203, registered July 2025) ever accredited SAIA.

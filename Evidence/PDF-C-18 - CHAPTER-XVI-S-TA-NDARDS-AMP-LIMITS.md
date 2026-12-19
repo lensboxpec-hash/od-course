@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER XVI • S TA NDARDS & AMP ; LIMITS"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-18 - CHAPTER-XVI-S-TA-NDARDS-AMP-LIMITS — CHAPTER XVI • S TA NDARDS & AMP ; LIMITS
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER XVI            •   S TA N D A R D S & A M P ; L I M I T S
 
@@ -67,3 +65,10 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
 ## Cross-check with our live verification (2026-12-18)
 
 Our independent extraction matches this chapter: 78 pages of abateinstitutions.com + 3 of abatehospital.com embed `forms.zohopublic.com/virtualoffice10636/...` (9 distinct forms incl. `AlSalamaInstituteofArchitectureOnlineApplicationFo`); saiac.ch `od-apply` + `apply-now` use the same `virtualoffice10636` account (researcher's inspect + [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] §5.1); saiaedu.co/doctor-of-optometry embeds `saiaservices` (`formperma/bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE`); the old OD form ran on `shoneimportexportpvtlimited` (now 404). Full inventory: [[Search Information/abate/19 - Forms Widgets and Tracker Fingerprints]].
+
+## Connections — detective pass
+
+- [[PDF-A-32 - 12-Verification-Ledger-Corrections-Dead-Ends]] — the corrections ledger incl. the discarded CHE-001.203.537.
+- [[08 - Methodology - How We Found It]] — our methodology mirror.
+- [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] — the form evidence behind [B] grades.
+- [[19 - Forms Widgets and Tracker Fingerprints]] — the snippet-based [C] grades.

@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER XIV • AUDITII & MDASH ; AB AT E"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E — CHAPTER XIV • AUDITII & MDASH ; AB AT E
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER XIV            •   A U D I T I I & M D A S H ; A B AT E
 
@@ -130,7 +128,7 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
                                               since 1996); renamed 2021.
 
  23    Duplicate 2005/2006 line confirmed     Same defect independently verified on live        Duplicate /        A
-       verbatim in own About capture          server response.                                  uncited
+       in full in own About capture          server response.                                  uncited
 
  24    Governance: 16 directors + CFO +       Listed on Abate AS investor relations page;       Disclosed          A/C
        Company Secretary                      several DINs independently corroborated           governance
@@ -163,3 +161,11 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
 ## Cross-check
 
 Our verification independently corroborates the audited claims: fee path and identical OD copy in [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]]; the claim-vs-record matrix in [[PDF-A-31 - 11-Claim-vs-Record-Matrix]]; award-body analysis in [[05 - OD Degree - Who Actually Awards It]].
+
+## Connections — detective pass
+
+- [[PDF-A-24 - 13-Why-does-Abate-s-brochure-say-ODs-may-pre]] — claim 5 vs the SAIA FAQ prescribing contradiction.
+- [[PDF-A-23 - 12-What-does-Indian-Embassy-Attested-Certifi]] — the attestation claim audited here.
+- [[18 - Registration and Legal Entities Map]] — the Abate legal-entity claims.
+- [[11 - Affiliation and Certification]] — affiliation claims vs records.
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — timeline claims.

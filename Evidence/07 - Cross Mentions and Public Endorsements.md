@@ -20,7 +20,7 @@ type: evidence
 
 Sweep terms: `gataby`, `swiss american`, `saiac`, `saiaservices`, `virtualoffice10636` (plus `shone` for the partner cluster). `saiaservices`: **0 hits anywhere** (the Bahrain entity is always written "SAIA Educational Support Services", never "saiaservices"). `saiac`: **92 hits, all inside `Web backup file/saiac.ch/`** (the vault's own reports/access evidence) — zero on any Abate page. `gataby`: 5 hits in 4 files; `swiss american`: 10 hits in 7 files (3 of them our own saiac.ch vault notes). The Abate-side clusters:
 
-**(a) abateas.com — the Gataby keynote sentence, verbatim identical on three pages:**
+**(a) abateas.com — the Gataby keynote sentence, in full identical on three pages:**
 
 > `Web backup file/abateas.com/pages/405-abate-group-of-institutions-annual-convocation-2026.html:784` (same text at `497-news.html:972` and `521-ashiquementegoz-in.html:973`):
 > "Dr. Fauz Gataby, Director of the Swiss American International Academy, delivered the keynote address, sharing perspectives on the evolving global landscape for healthcare and design professionals."
@@ -85,7 +85,7 @@ Sweep terms: `gataby`, `swiss american`, `saiac`, `saiaservices`, `virtualoffice
 
 Two independent parties each name the other's brand in their own published words: Abate's sites name "Swiss American International Academy" (certificate issuer + keynote speaker) and the "Shone" firms; SAIA's site names "Shone Global"; and Abate's BSE filings name "SAIA Educational Support Services WLL" as a 45% Bahrain associate alongside its 70% Sky International Trading WLL subsidiary. Locally, Abate's college and hospital sites run their admission and booking forms through one Zoho account (`virtualoffice10636`) that also hosts the Al Salama Institute of Architecture application form — one lead-capture back-office behind the Abate/Al Salama web. The public-endorsement pattern itself: a Geneva-on-paper "academy" (sole proprietorship "SAIA, F. Gataby", UID CHE-395.785.140, c/o Cofidest SA, rue de l'Athénée 24; zero Wayback history, CAPTCHA-gated site) supplies the "Director" who keynotes the convocation of a BSE-listed Kerala group and is named as the certificate-issuer on its course pages — each side borrows the other's prestige (Swiss for Abate, an Indian institution base for SAIA), and neither endorsement is picked up by any third party. What it supports: a real, mutually advertised Abate–SAIA relationship (keynote, certificates, Bahrain associate, shared Shone branding, shared staff). What it does not: the missing link stays the same as in [[SAIA 08 - SAIA and ABATE Connection]] — no fetched document ties SAIA Geneva (saiac.ch) to SAIA Bahrain; the legal identity behind the "Swiss" endorsement is unverified, saiac.ch never publicly mentions Abate, and the Mid-Day "recognition" is, on inspection, an advertorial that does not name Abate in its visible text.
 
-## Cross-links to the verbatim PDF chunks
+## Cross-links to the in full PDF chunks
 
 - §1a / §5 row 1 (Gataby keynote) ↔ [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] §3.5/§3.7 — the report's convocation record (9 May 2026, 200+ graduates, "Dr. Fauz Gataby keynote") and its officers list naming "Fauz Gataby ('Director of the Swiss American International Academy')" match the vault's page-405 capture line for line.
 - §1d (`virtualoffice10636` back-office) ↔ [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] §5.1–5.2 — the same five Abate form names under that account; the report's account map additionally places saiac.ch `/od-apply` and `/apply-now` under the same account (researcher-reported, not independently captured here), so §1d's caveat that SAIA's side is untestable from local data stands.
@@ -94,3 +94,21 @@ Two independent parties each name the other's brand in their own published words
 - §1b/§5 row 2 ("Indian Embassy Attested" certificate line) ↔ [[PDF-A-23 - 12-What-does-Indian-Embassy-Attested-Certifi]] — the same brochure line carried as an open attestation question ("settled by: inspecting the attestation itself; no Swiss registry record mentions it").
 - §3 (convocation article) ↔ [[PDF-A-29 - 18-Why-are-2026-OD-BEM-degrees-conferred-at]] — OD/BEM degrees conferred at Abate's convocation with SAIA's "Director" present, yet no SAIA-side mention or graduate list; and [[PDF-B-04 - Chapter-3-Following-the-Trail-to-Kerala-Tami]], the story-edition chapter on the Kerala/Tamil Nadu trail and the "Shone Global" bridge.
 - §4 (45% associate BSE filings) ↔ [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] §3.1 — the report's entity map lists the Bahrain WLL as the "Second SAIA front (saiaedu.co)" with "same OD/BEM copy & fees", consistent with the associate disclosures §4 quotes.
+
+## Connections — detective pass
+
+- [[00 - START HERE - The Case in Ten Points]] — point 10 "Everything operational anchors back to Kerala" cites this note for the convocation stage.
+- [[01 - Same Operator - Cross-Domain Evidence]] — E7/E8 mirror the keynote and certificate-issuer findings; E2's 96-embed virtualoffice10636 count matches §1d.
+- [[06 - The Middlemen - Shone and Mentegoz]] — the Shone entity table (LLPIN AAC-0797, CIN U51900KL2010PTC025488, Shone easymart Bahrain 2017) behind §1c.
+- [[10 - Infrastructure and Domain Fingerprints]] — inventories the same virtualoffice10636, saiaservices and shoneimportexportpvtlimited Zoho account map.
+- [[11 - Riseable Questions - Connected Dots]] — question 12: what does "Indian Embassy Attested Certificate" actually attest.
+- [[Search Information/abate/18 - Registration and Legal Entities Map]] — SAIA Educational Support Services W.L.L, CR 143046-1, listed as Abate AS associate in the FY26 report.
+- [[Search Information/saiac/SAIA 09 - People Directory]] — Shahid Nihal row: BEM holder and Business Head, Sky International Trading W.L.L (Bahrain).
+- [[Search Information/abate/11 - Affiliation and Certification]] — "Certificate claimed: Swiss American International Academy (Indian Embassy attested – Switzerland)".
+- [[Search Information/saiac/SAIA 02 - Optometry and Eye Care Programs]] — same Abate line "Duration: 4 Years B.Sc + 1 Year Doctor of Optometry. Certificate: Swiss American International Academy (Indian Embassy Attested -Switzerland)".
+- [[PDF-A-16 - 5-Why-does-SAIA-s-OD-application-offer-Abate]] — SAIA's own OD application offering Abate's campuses and non-optometry courses (Interior Design, B.Arch).
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — 2018 OD pages named Al Salama at $9,000 before the 2020 rewrite dropped the name and raised the fee.
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — Manama CR 143046-1 second front is the saiaedu.co operator named in §4's filings.
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — money chapter lists Sky International Trading WLL (₹1,234.50M revenue) among subsidiaries alongside the 45% associate.
+- [[PDF-C-06 - CHAPTER-IV-THE-HUMAN-NETWORK]] — Shahid Nihal (BEM) Business Head at Sky International crossover in the human-network chapter.
+- [[PDF-A-31 - 11-Claim-vs-Record-Matrix]] — matrix rows for the 2026 convocation "Dr. Fauz Gataby" and the shared virtualoffice10636 account.

@@ -1,8 +1,8 @@
 ---
 title: "Front Matter — Cover, Stats & Reader's Guide"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-01 - Front-Matter-Cover-Stats-Reader-s-Guide — Front Matter — Cover, Stats & Reader's Guide
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 S P E C I A L I N V E S T I G AT I V E E D I T I O N ·   SWITZERLAND · BAHRAIN ·
 LONGFORM REPORT                                          K E R A L A · TA M I L N A D U
@@ -71,7 +69,7 @@ APPENDIX            The 5-Minute Self-Verification Guide & Public Records Index 
 
 
    A NOTE ON THIS EDITION & HOW TO READ IT
-   Every figure, company identification number, director DIN, Zoho form identifier, bank account, and verbatim quote
+   Every figure, company identification number, director DIN, Zoho form identifier, bank account, and in full quote
    in this edition is anchored to saved public server responses, official Swiss and Indian corporate registries, and live
    brochure files captured up to 18 December 2026. Where a claim rests on search snippets rather than primary
    registry extracts, it is explicitly marked [C].
@@ -110,4 +108,11 @@ Our verification independently corroborates the audited claims: fee path and ide
 
 ## Cross-check
 
-These 30 questions overlap and extend [[11 - Riseable Questions - Connected Dots]] (24 rows) — the merged view lives there; the full verbatim list is preserved in this chunk.
+These 30 questions overlap and extend [[11 - Riseable Questions - Connected Dots]] (24 rows) — the merged view lives there; the full in full list is preserved in this chunk.
+
+## Connections — detective pass
+
+- [[PDF-A-01 - Cover-Executive-Frame]] — the $14,000 / 0 / 96 / 48 stat band restates the technical dossier's cover.
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — CHE-395.785.140 entity map.
+- [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] — the 96 shared Zoho embeds vs our 81 pages (instances vs unique pages).
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — the +55.6% fee jump (2018→2020).

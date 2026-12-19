@@ -61,3 +61,19 @@ Campuses (Perinthalmanna, Calicut, Kannur, Coimbatore, Chennai), hospitals, deve
 - The evidence folder index: [[Evidence Master]]. Open gaps: [[11 - Riseable Questions]].
 - Deepest dive: the **PDF-C chunks** — The Huge Abate OD Files (48 claims audited, 30 questions, the money trail).
 - How every fingerprint was obtained: [[08 - Methodology - How We Found It]].
+
+## Connections — detective pass
+
+- [[05 - OD Degree - Who Actually Awards It]] — the $14,000 OD examination fee is collected by SAIA Educational Support Services W.L.L into SBI OBU Bahrain account 02701857920001 (SWIFT SBINBHBMFCB).
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — money-trail chapter traces the same $14,000 paper trail (earlier $9,000) and the Bahrain SBI account 02701857920001 / SWIFT SBINBHBMFCB.
+- [[Search Information/saiac/SAIA 02 - Optometry and Eye Care Programs]] — carries the same fee table: OD examination $14,000 + $100 application, 3 attempts, $200 re-registration, under the Bahrain footer CR 143046-1.
+- [[Search Information/abate/18 - Registration and Legal Entities Map]] — entity map rows SAIA Educational Support Services W.L.L, CR 143046-1, listed as Abate AS associate (45%).
+- [[Search Information/saiac/SAIA 08 - SAIA and ABATE Connection]] — records the 11-12 May 2026 Abate convocation keynote by "Dr. Fauz Gataby, Director of the Swiss American International Academy" and the 45% associate claim.
+- [[Search Information/abate/17 - People Directory (OSINT)]] — Gataby keynote at Abate Group Annual Convocation 2026 (Khayaal Palace, Mankada, 200+ graduates incl. OD) plus Shahid Nihal, SAIA BEM holder and Sky International Business Head.
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — the Manama front CR 143046-1 carrying identical OD/BEM copy and fees is the Bahrain entity named in point 5.
+- [[PDF-A-27 - 16-Why-has-the-exam-results-pipeline-never-w]] — documents examresults.app NXDOMAIN, the result.saiac.ch TEST file and the page-8072 placeholder named in point 9.
+- [[PDF-A-28 - 17-Why-has-saiac-ch-been-frozen-on-WP-5-6-Wo]] — the WP 5.6 freeze question behind point 9's "frozen websites" finding.
+- [[Search Information/abate/19 - JavaScript Forms and Tracker Analysis]] — twin Note 19 with the 96-embed inventory of 9 Zoho Forms under virtualoffice10636.
+- [[Search Information/saiac/SAIA 09 - People Directory]] — carries the registry lines "Titulaire: Gataby Fauz, d'Aarwangen, à Dubai, ARE" for all four Gataby ventures behind points 2 and 4.
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — master timeline rows: Shone Import & Exports incorporated 2010-02-11 and SAIA Neueintragung 2014-12-03 (owner Gataby Fauz, Dubai).
+- [[PDF-A-16 - 5-Why-does-SAIA-s-OD-application-offer-Abate]] — SAIA's own OD application offering Abate's campuses and non-optometry courses (Interior Design, B.Arch).

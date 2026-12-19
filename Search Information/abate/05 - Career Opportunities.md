@@ -56,3 +56,14 @@ An optometrist examines eyes for visual problems and eye conditions, prescribes 
 **Next section:** [[06 - Branches and Contact]]  
 **Previous section:** [[04 - Eligibility and Admission]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[12 - Government Jobs and Higher Studies]] — Kerala PSC Optometrist Grade II (Health Services) route; Cat. 217/2018 wording and the Kerala High Court B.Sc. ruling.
+- [[13 - Student Life Alumni and Reviews]] — full testimonial list: Sujith (Saudi Arabia), Krishna (government job), Reeja (Dubai), Filba Banu (Mauritius), Priyadarshini (Abu Dhabi), Qatar alumni chapter.
+- [[10 - Fees Salary and Placements]] — same placement-assistance claims with the ₹15,000–₹35,000 fresher salary range (Coimbatore FAQ).
+- [[SAIA 02 - Optometry and Eye Care Programs]] — SAIA-OD holders on LinkedIn: Dr. Santanu Samanta ("ABATE AS alsalama eye research center, Malappuram") and Dr. Fathima Sahla (DOH-licensed UAE).
+- [[05 - OD Degree - Who Actually Awards It]] — the OD title marketed to graduates is awarded by SAIA itself, $14,000 examination, no university named.
+- [[PDF-A-24 - 13-Why-does-Abate-s-brochure-say-ODs-may-pre]] — Abate's brochure says ODs may "prescribe medicines within their scope" while SAIA's FAQ says ODs "do not prescribe medicine".
+- [[PDF-A-26 - 15-Why-does-SAIA-s-FAQ-list-25-countries-whe]] — SAIA's FAQ lists 25 countries where the OD "is recognized and regulated" with zero citation.
+- [[PDF-C-13 - CHAPTER-XI-HUMANIM-PA-CT]] — separates what graduates actually earned from what the $14,000 certificate carries; 4+1 students enter at Chennai, Coimbatore, Calicut, Kannur, Perinthalmanna.

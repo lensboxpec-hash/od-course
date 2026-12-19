@@ -1,8 +1,8 @@
 ---
 title: "11. Claim vs. Record Matrix"
 source: "SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate]
 created: 2026-12-18
 updated: 2026-12-18
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-18
 
 # PDF-A-31 - 11-Claim-vs-Record-Matrix — 11. Claim vs. Record Matrix
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)**, uploaded by the researcher on 2026-12-18. Preserved as-is — nothing deleted or reworded (page headers/footers stripped). ≈ PDF pages 18–19.
 
 11. Claim vs. Record Matrix
  # Claim (Where Made)                        What the Public Record Shows                    Grade
@@ -67,3 +65,25 @@ This chunk matches and extends our independent checks:
 | saiac.ch `od-apply` / `apply-now` | `virtualoffice10636` (OnlineApplicationFormOD, SAIAApplicationForm) | Matches the researcher's own browser-inspect observation — same Zoho account as Abate's forms |
 | Bahrain front form | (PDF: saiaedu.co = same copy/fees) | **New**: saiaedu.co/doctor-of-optometry (fetched live) embeds `forms.zohopublic.com/saiaservices/form/DoctorofOptometry/formperma/bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE` — the Bahrain front runs its **own** `saiaservices` account for the OD page |
 | Zoho SalesIQ chat | — | Abate institutions + hospital share one SalesIQ org (identical widgetcode prefix `b53d029d0c6cc8b326208ae8ec29e156`); saiaedu.co uses a different widgetcode (`3673a6cd…`) |
+
+## Connections — detective pass
+
+- [[PDF-A-12 - 1-Why-is-a-regulatory-body-a-one-person-sole]] — row 1: the "autonomous regulatory body based in Geneva" claim vs the FOSC Einzelunternehmen owned by Gataby Fauz (Dubai)
+- [[03 - The Address That Does Not Exist]] — row 2: rue de l'Athénée 24 is c/o Cofidest SA, a fiduciary mail-domicile, with no real Geneva footprint
+- [[02 - Founder Location and Identity]] — the owner's civil domicile Dubai behind the Geneva claims of rows 1–2
+- [[04 - Self Accreditation - The Council That Owns Itself]] — rows 1/5: no SERI/SBFI/EHAA record; the owner's second firm Swiss Education Council (CHE-203.529.203, 30.07.2025) carries accreditation wording
+- [[PDF-A-26 - 15-Why-does-SAIA-s-FAQ-list-25-countries-whe]] — row 4: the 25-country recognition claim with zero citation
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — row 6: 2018 Al Salama pages at $9,000, rewritten 2020 to $14,000
+- [[PDF-A-18 - 7-Why-was-SAIA-s-named-collaborator-Shone-Gl]] — row 7: the live "collaborated with Shone Global" page 7753 vs the dead shoneimportexportpvtlimited Zoho account
+- [[PDF-A-15 - 4-Why-does-one-Zoho-Forms-account-virtualoff]] — row 8: Abate's admission forms share the virtualoffice10636 account with SAIA's OD form
+- [[PDF-A-17 - 6-Why-does-Abate-s-AGIApplicationForm-2-837]] — row 8: AGIApplicationForm's 2,837-option list offering "Integrated Optometry (BSc + OD)"
+- [[PDF-A-23 - 12-What-does-Indian-Embassy-Attested-Certifi]] — row 9: 2026 brochure "Indian Embassy Attested Certificate" with no Swiss record
+- [[PDF-A-24 - 13-Why-does-Abate-s-brochure-say-ODs-may-pre]] — row 10: brochure "eligible to prescribe medicines" vs SAIA FAQ "do not prescribe medicine"
+- [[PDF-A-29 - 18-Why-are-2026-OD-BEM-degrees-conferred-at]] — row 11: convocation "Dr. Fauz Gataby, Director of SAIA" matches the FOSC owner name on Abate's site
+- [[PDF-A-27 - 16-Why-has-the-exam-results-pipeline-never-w]] — row 12: /results, /result and examresults.app NXDOMAIN; TEST placeholder since 2024
+- [[PDF-A-28 - 17-Why-has-saiac-ch-been-frozen-on-WP-5-6-Wo]] — row 13: WP 5.6 / Woo 4.8.0 / Eduma 3.5.2 frozen since 2020 with live demo content
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — row 14: saiaedu.co OD $14,000 / BEM $5,000 on Bahrain WLL CR 143046-1 "education consulting firm"
+- [[05 - OD Degree - Who Actually Awards It]] — row 15: the $14,000 OD examination fee charged by the sole proprietorship that also awards the degree
+- [[Search Information/saiac/SAIA 07 - Linked Domains and Partners]] — saiaedu.co fee schedule: OD exam $14,000 + $100 application; BEM $5,000
+- [[PDF-B-07 - Chapter-6-Claims-vs-Reality-Key-Timeline-201]] — the story edition's parallel claims-vs-reality table (prescribe contradiction, 25 countries)
+- [[01 - Same Operator - Cross-Domain Evidence]] — the same-operator evidence (shared virtualoffice10636/saiaservices accounts, CR 143046-1 as 45% associate) beneath rows 7/8/14

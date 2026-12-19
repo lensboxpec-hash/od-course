@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER X • INFRASTRUCTURE FORENSICS"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-12 - CHAPTER-X-INFRASTRUCTURE-FORENSICS — CHAPTER X • INFRASTRUCTURE FORENSICS
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER X           •   INFRASTRUCTURE FORENSICS
 
@@ -112,3 +110,10 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
 ## Cross-check with our live verification (2026-12-18)
 
 Our RDAP/dig probes match: saiac.ch reg 2018-04-30 via GoDaddy, SiteGround NS on 35.213.184.30; Abate trio on Hostinger (2023-05-26); saiaedu.co on GoDaddy NS / Zoho Sites. And the honest negative stands: no shared server — "the familiarity is in names, forms, directors, and people." See [[10 - Infrastructure and Domain Fingerprints]] and [[Search Information/abate/20 - Web Backup Rendering Audit]].
+
+## Connections — detective pass
+
+- [[PDF-A-27 - 16-Why-has-the-exam-results-pipeline-never-w]] — result.saiac.ch 4-byte TEST page (Nov 2020) and the never-working pipeline.
+- [[PDF-B-06 - Chapter-5-Frozen-Websites-Dead-End-Exam-Resu]] — the same dead-end story.
+- [[SAIA 07 - Linked Domains and Partners]] — saiaedu.co, the Bahrain-front domain.
+- [[10 - Infrastructure and Domain Fingerprints]] — reg 2018-04-30, SiteGround 35.213.184.30, Abate on Hostinger 2023-05-26.

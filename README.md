@@ -1,4 +1,4 @@
-# OD COURSE — Optometry research vault + full ABATE website code backup
+# ABATE OD FILES — Optometry research vault + full ABATE website code backup
 
 An **Obsidian vault** researching the **B.Sc Optometry course at ABATE Group of Institutions** (Perinthalmanna, Kerala), paired with a **complete code backup of the three ABATE websites** — 448 HTML pages with their referenced assets — cross-linked from the research notes so every claim can be checked against the saved page code.
 
@@ -9,7 +9,7 @@ Backed up on **2026-12-18**. Every backed-up page records: page title → origin
 | You want to… | Do this |
 | :--- | :--- |
 | Read the research | Start at [index.md](index.md) → the 16 notes in `Search Information/` (GitHub renders them; every note links its source pages) |
-| Browse the vault properly | Open this folder in **Obsidian** — wiki-links `[[…]]`, the graph view and the *Abate Embed Viewer* plugin all work there |
+| Browse the vault properly | Open this folder in **Obsidian** — wiki-links `…`, the graph view and the *Abate Embed Viewer* plugin all work there |
 | Browse all files as a tree | Open [Folder UI.html](Folder%20UI.html) — desktop-style vault UI: searchable tree, rendered markdown viewer, backlinks panel and an Obsidian-style **graph view** (works served, e.g. GitHub Pages, or from disk) |
 | Research SAIA (saiac.ch) | Start at [Master/SAIA Search Info Master.md](Master/SAIA%20Search%20Info%20Master.md) — 8 notes from a 10-agent sweep; live site is CAPTCHA-blocked, backup + evidence in `Web backup file/saiac.ch/` |
 | Check a specific saved page | [Master/Master Web Backup.md](Master/Master%20Web%20Backup.md) tables A–C: page → original link → local code file |
@@ -18,7 +18,7 @@ Backed up on **2026-12-18**. Every backed-up page records: page title → origin
 ## Repository map
 
 ```
-OD COURSE/
+ABATE OD FILES/
 ├── .obsidian/                     ← vault config + community plugin (Abate Embed Viewer)
 ├── Master/
 │   ├── Search Info Master.md      ← master index of the 16 research notes
@@ -54,5 +54,5 @@ Assets downloaded next to the pages (CSS / JS / fonts / images, organized like t
 ## Notices
 
 - The HTML backups and images belong to their respective owners (Abate Group sites); they are archived here **unchanged for research/verification purposes** alongside the student's own notes.
-- Wiki-links (`[[…]]`) inside notes resolve in **Obsidian only**; on GitHub, use [index.md](index.md) and the master files, whose cross-links are standard markdown.
+- Wiki-links (`…`) inside notes resolve in **Obsidian only**; on GitHub, use [index.md](index.md) and the master files, whose cross-links are standard markdown.
 - This repository has **no license** — reuse beyond personal research is not granted by its presence here.

@@ -74,3 +74,16 @@ From the Abate Coimbatore FAQ: NEET is **not mandatory** for admission to most o
 **Next section:** [[13 - Student Life Alumni and Reviews]]  
 **Previous section:** [[11 - Affiliation and Certification]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[11 - Affiliation and Certification]] — government-job eligibility hinges on which body awards the degree: Alagappa vs KUHS vs the Swiss-certificate route are left unconfirmed there
+- [[13 - Student Life Alumni and Reviews]] — the abroad list is the same testimonial set: Sujith (Saudi Arabia), Reeja (Dubai), Filba Banu (Mauritius), Priyadarshini (Abu Dhabi), ABATE AS Alumni Qatar Chapter
+- [[05 - Career Opportunities]] — cites the same govt-jobs article and the Kerala PSC official site as the main route for Kerala students
+- [[10 - Fees Salary and Placements]] — carries the same ABATE AS Alumni Qatar Chapter meet-up news and the 100% placement-assistance claim
+- [[14 - Branch Comparison]] — the Coimbatore row repeats the no-NEET claim and warns that the integrated Swiss route needs recognition verification for Indian govt jobs
+- [[15 - Search Sources and Updates]] — lists the govt-jobs-after-bsc-optometry article among pages searched 2026-12-18 (Kerala PSC, RRB, AIIMS, Delhi govt routes)
+- [[05 - OD Degree - Who Actually Awards It]] — regulator angle: UAE DHA PQR (April 2025) wants an OD of minimum three years' duration and Qatar MoPH an O.D. "from an accredited Institution"; no regulator document accepts a SAIA-conferred OD
+- [[PDF-A-24 - 13-Why-does-Abate-s-brochure-say-ODs-may-pre]] — Abate's brochure "prescribe medicines within their scope" vs SAIA's FAQ "do not prescribe medicine" — the scope question behind registration and employment
+- [[16 - Web Backup and Sources]] — the Kerala PSC Grade II + No NEET claim block is backed up as `pages/27-govt-jobs-after-bsc.html` + `pages/11-coimbatore.html`
+- [[Master Web Backup]] — row 27 indexes the govt-jobs-after-bsc-optometry backup page used by this note

@@ -91,3 +91,18 @@ Geographic spread of holders: India (Kerala/Tamil Nadu/Assam/West Bengal dominan
 5. Legal tie between SAIA Geneva (saiac.ch) and SAIA Bahrain — still undocumented (as in SAIA 07/08).
 6. Identity of Shone Softech LLP's other partners beyond Samsudeen/Asharaf (LLPIN AAC-0797, incorporated 12 Feb 2014, ₹25 lakh capital, Perinthalmanna, Kerala — snippets via filesure.in, thecompanycheck.com, tofler.in).
 7. "Asraf Meethal / Noushad Abdulla / O Jashid" (Sky) — no cross-check to Abate/SAIA boards beyond the abc-gcc directory snippet.
+
+## Connections — detective pass
+
+- [[02 - Founder Location and Identity]] — explicitly builds on this note: "d'Aarwangen, à Dubai, ARE" on all four proprietorships, Biel Travel Bureau CHE-113.047.448 inactive since 26.04.2021, KHDA phone 97144385548.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — "Swiss Education Council - F. Gataby" CHE-203.529.203 (c/o Edgar Cotting, 30.07.2025) answers this note's open question 4.
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shibili (WP user 14, all 25 saiac.ch pages), Samsudeen DIN 01812828 and Asharaf DIN 02770432 as Shone Softech LLP partners.
+- [[01 - Same Operator - Cross-Domain Evidence]] — E9/E10 cite this note for the Shone–SAIA personnel bridge (Shibili IT Consultant 2018–2024).
+- [[17 - People Directory (OSINT)]] — the same names on the Abate side: Samsudeen (chairman, DIN 01812828), Muhammad Kutty (co-chairman), Mini Samsudeen (Salamath), Heena Kausar (signing CS).
+- [[07 - Cross Mentions and Public Endorsements]] — Shahid Nihal (Sky Business Head + SAIA BEM) and the Shibili LinkedIn/RocketReach corroboration reused from this note.
+- [[SAIA 08 - SAIA and ABATE Connection]] — same graduates table (Santanu Samanta, Abhijith SN, Ashna Rose, Shahid Nihal) and the Sky International overlap.
+- [[SAIA 07 - Linked Domains and Partners]] — Shone Softech LLP profile (Kozhikode; Shone Education Cente FZ LLC UAE) and the Bahrain Sky directory names.
+- [[PDF-A-21 - 10-Why-is-SAIA-s-sole-WP-author-mohammed-shi]] — cites this note's "IT Consultant @ Swiss American International Academy 2018-2024" record for the WP-user-14 identity match.
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — §3.7 convocation officers list naming Fauz Gataby ("Director of the Swiss American International Academy").
+- [[18 - Registration and Legal Entities Map]] — the registry IDs behind this note's ventures map: EHH CHE-315.025.246, Lincoln CHE-156.700.742, Cofidest CHE-112.235.852.
+- [[00 - START HERE - The Case in Ten Points]] — point 10: the convocation stage in Kerala where Fauz Gataby appeared as "Director of the Swiss American International Academy".

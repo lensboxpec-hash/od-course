@@ -89,3 +89,22 @@ See full details in [[02 - Courses Offered]]:
 **Next section:** [[12 - Government Jobs and Higher Studies]]  
 **Previous section:** [[10 - Fees Salary and Placements]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[14 - Branch Comparison]] — the same Alagappa claims (Perinthalmanna/Calicut/Kannur) and the Swiss American International Academy 4+1 claim (Coimbatore/Chennai) are tabulated branch-by-branch, with the 3+1 Kannur duration conflict repeated
+- [[04 - Eligibility and Admission]] — the B.Sc. page's 55% PCB eligibility is the exact contrast to the KUHS page's 80% PCB + LBS merit-interview route flagged in this note
+- [[15 - Search Sources and Updates]] — logs the same gap: KUHS page `bsc-optometry-kuhs.php` (backup No. 04) found in the sitemap as a route different from the Alagappa claim, both affiliation claims flagged as institute-stated
+- [[16 - Web Backup and Sources]] — maps the claim blocks used here: Alagappa from `pages/08-perinthalmanna.html`, KUHS 80% eligibility from `pages/04-bsc-optometry-kuhs.html`, Swiss certificate from `pages/12-chennai.html`
+- [[Master Web Backup]] — row 04 "B.Sc. Optometry KUHS at Abate, Perinthalmanna" and row 08 perinthalmanna FAQ carry this note's backup files (KUHS row flagged: 80% PCB, LBS merit interviews)
+- [[05 - OD Degree - Who Actually Awards It]] — SAIA names itself the OD awarding body on saiaedu.co ($14,000 examination fee) and the "Indian Embassy Attested" line certifies authenticity, not recognition; no sample certificate sighted
+- [[SAIA 08 - SAIA and ABATE Connection]] — quotes Abate's own campus pages: "4 Years B.Sc + 1 Year Doctor of Optometry. Certificate: Swiss American International Academy (Indian Embassy Attested -Switzerland)"
+- [[SAIA 02 - Optometry and Eye Care Programs]] — SAIA's own OD is an examination-based "additional professional qualification" with no campus listed, versus the taught 4+1 programme Abate's Chennai/Coimbatore pages sell with the SAIA certificate
+- [[07 - Cross Mentions and Public Endorsements]] — a Quora thread on Alagappa accreditation calls Al Salama "the only institution to offer OD in India in partnership with Swiss American International Academy"
+- [[00 - START HERE - The Case in Ten Points]] — frames the two award routes: "a Swiss-branded examination-based O.D. (SAIA, from ~$9,000 rising to ~$14,000) and an integrated 4+1 taught O.D. inside Abate's optometry programs"
+- [[PDF-A-23 - 12-What-does-Indian-Embassy-Attested-Certifi]] — open question on the 2026 Chennai-brochure "Indian Embassy Attested Certificate from Switzerland": no Swiss registry record mentions it
+- [[PDF-A-24 - 13-Why-does-Abate-s-brochure-say-ODs-may-pre]] — Abate's brochure says ODs may "prescribe medicines within their scope" while SAIA's FAQ says ODs "do not prescribe medicine"
+- [[PDF-B-02 - Chapter-1-The-Promise-Two-Pathways-One-Dr-Ti]] — "The Promise: Two Pathways, One 'Dr.' Title" chapter covers exactly the dual-route split this note documents
+- [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] — audit of 25 Abate claims: Alagappa is a real state university (claim 7), no Alagappa document naming Abate/optometry located (claim 8), KUHS-vs-55% dual routes logged as contradiction (claim 9)
+- [[PDF-C-13 - CHAPTER-XI-HUMANIM-PA-CT]] — advises students to "Call or email the Registrar of Alagappa University or KUHS with your exact roll number and campus code" to confirm the base B.Sc. degree
+- [[PDF-C-17 - CHAPTER-XV-ACCOUN-TA-BILITY]] — asks what formal university charter or affiliation order connects Abate Institute of Optometry to Alagappa University

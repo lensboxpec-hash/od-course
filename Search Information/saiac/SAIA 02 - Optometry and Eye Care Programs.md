@@ -70,3 +70,18 @@ updated: 2026-12-18
 4. "Swiss American International Academy" full name appears nowhere on saiaedu.co — the legal link between the Bahrain entity, saiac.ch (Geneva?) and SAIA the "academy" is only asserted indirectly (same acronym, director keynote, BSE "Associate" filing).
 5. MS Ophthalmology: awarding university, duration and fees unknown ("Contact Us" on saiaedu.co; not found on saiac.ch).
 6. Whether ABATE's "4 Years B.Sc + 1 Year O.D." route meets saiaedu.co's stated O.D. prerequisites (BSc/MSc + 4 years experience or residency) — the two structures do not visibly match.
+
+## Connections — detective pass
+
+- [[SAIA Search Info Master]] — master fee row carries the same figures: OD $14,000 exam fee, BEM $5,000, BSM $5,000, all via saiaedu.co.
+- [[05 - OD Degree - Who Actually Awards It]] — live saiaedu.co fetch repeats this note's fees ($14,000 OD exam, $100 attempts, $200 re-registration) and shows they land in SBI OBU Bahrain account 02701857920001, SWIFT SBINBHBMFCB.
+- [[SAIA 07 - Linked Domains and Partners]] — same saiaedu.co deep dive: CR 143046-1, phone +973 3773 3916, OD $14,000/BEM $5,000/BSM $5,000 fee pages.
+- [[SAIA 08 - SAIA and ABATE Connection]] — same Apr 1 2024 BSE associate filing and the 11–12 May 2026 convocation with Gataby's keynote.
+- [[01 - Same Operator - Cross-Domain Evidence]] — E4: the saiaedu.co OD page embeds Zoho org `saiaservices` (formperma bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE…) whose slug matches CR 143046-1.
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — the Manama front CR 143046-1 carries the identical OD/BEM copy and fees.
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — fee table "$9,000 USD / $14,000 USD / '4+1' Model" and the FAQ "internationally attested and universally valid" claim.
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — earlier price history: 2018 OD pages named Al Salama at $9,000 before the rewrite raised the fee to $14,000.
+- [[PDF-A-29 - 18-Why-are-2026-OD-BEM-degrees-conferred-at]] — 2026 OD/BEM degrees conferred at Abate's convocation while no SAIA-side graduate list exists.
+- [[11 - Affiliation and Certification]] — ABATE note records the same certificate claim "Swiss American International Academy (Indian Embassy attested – Switzerland)".
+- [[14 - Branch Comparison]] — Chennai/Coimbatore Integrated Optometry (B.Sc. + Doctor of Optometry, 4+1) with the same SAIA certificate claim.
+- [[SAIA 09 - People Directory]] — the same LinkedIn holders with cohort years (Santanu Samanta, Abhijith SN, Fathima Sahla, Silsilathul Amal's 2019-2022 ABATE AS BEM).

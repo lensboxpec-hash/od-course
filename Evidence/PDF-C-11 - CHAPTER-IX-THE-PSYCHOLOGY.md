@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER IX • THE PSYCHOLOGY"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-11 - CHAPTER-IX-THE-PSYCHOLOGY — CHAPTER IX • THE PSYCHOLOGY
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER IX            •   THE PSYCHOLOGY
 
@@ -60,3 +58,9 @@ Independent Optometry Investigation · Public Records & Primary Captures (Dec 20
 
 T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I O N    JANARTHAN VEERAMANI
 
+## Connections — detective pass
+
+- [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]] — the Dr-without-MBBS pitch.
+- [[05 - OD Degree - Who Actually Awards It]] — who actually confers the degree.
+- [[12 - Government Jobs and Higher Studies]] — the DHA/DOH regulator reality for graduates.
+- [[PDF-C-12 - CHAPTER-X-INFRASTRUCTURE-FORENSICS]] — the dead result portals feeding the psychology.

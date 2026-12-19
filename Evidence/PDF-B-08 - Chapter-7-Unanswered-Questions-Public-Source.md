@@ -1,8 +1,8 @@
 ---
 title: "Chapter 7 — Unanswered Questions & Public Sources What would settle the record 8"
 source: "Behind the 'Dr.' Title — The SAIA-Abate Story · Story Edition (plain-language PDF, 9 pp)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate]
 created: 2026-12-18
 updated: 2026-12-18
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-18
 
 # PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source — Chapter 7 — Unanswered Questions & Public Sources What would settle the record 8
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **Behind the 'Dr.' Title — The SAIA-Abate Story · Story Edition (plain-language PDF, 9 pp)**, uploaded by the researcher on 2026-12-18. Preserved as-is — nothing deleted or reworded (page headers/footers stripped). ≈ PDF pages 2–10.
 
 Chapter 7 — Unanswered Questions & Public Sources What would settle the record                                         8
 
@@ -456,7 +454,7 @@ Primary Public Records Referenced
 
 
   Editorial & Methodology Note: This story edition condenses the 23-page consolidated dossier compiled on
-  December 18, 2026, retaining every verified public fact, verbatim quote, corporate registration, and
+  December 18, 2026, retaining every verified public fact, in full quote, corporate registration, and
   contradiction while removing technical server diagnostics, code commands, and unverified dead-end entries
   for general readability. It does not allege guilt or make legal conclusions; it documents what the public record
   shows and highlights questions that remain open.
@@ -493,3 +491,9 @@ The live Swiss UID register (uid.admin.ch, checked 2026-12-18) confirms the PDF'
 ## Cross-check with our live verification (2026-12-18)
 
 Shone Softech LLP: LLPIN **AAC-0797**, incorporated 12 Feb 2014, Perinthalmanna (Malappuram, Kerala); partners per registry snippets + Abate's own bio page: Dr Adv. Arikuzhiyan Samsudeen (Abate founder) and Kizhisseri Mohamed Asharaf (also director of Al Salama Eye Hospital). The `shoneimportexportpvtlimited` Zoho form account named in this PDF is consistent with that ownership — see [[Evidence/06 - The Middlemen - Shone and Mentegoz]].
+
+## Connections — detective pass
+
+- [[11 - Riseable Questions - Connected Dots]] — the merged question board.
+- [[PDF-A-11 - 10-What-the-Evidence-Raises-Open-Questions-R]] — the open-questions register.
+- [[PDF-C-17 - CHAPTER-XV-ACCOUN-TA-BILITY]] — thirty more unanswered questions.

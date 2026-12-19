@@ -1,8 +1,8 @@
 ---
 title: "1. Executive Summary"
 source: "SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate]
 created: 2026-12-18
 updated: 2026-12-18
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-18
 
 # PDF-A-02 - 1-Executive-Summary — 1. Executive Summary
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)**, uploaded by the researcher on 2026-12-18. Preserved as-is — nothing deleted or reworded (page headers/footers stripped). ≈ PDF pages 2–4.
 
 1. Executive Summary
  1 Two different products carry the same initials. SAIA sells a Doctor of Optometry “additional
@@ -124,3 +122,23 @@ The live Swiss UID register (uid.admin.ch, checked 2026-12-18) confirms the PDF'
 ## Cross-check with our live verification (2026-12-18)
 
 Shone Softech LLP: LLPIN **AAC-0797**, incorporated 12 Feb 2014, Perinthalmanna (Malappuram, Kerala); partners per registry snippets + Abate's own bio page: Dr Adv. Arikuzhiyan Samsudeen (Abate founder) and Kizhisseri Mohamed Asharaf (also director of Al Salama Eye Hospital). The `shoneimportexportpvtlimited` Zoho form account named in this PDF is consistent with that ownership — see [[Evidence/06 - The Middlemen - Shone and Mentegoz]].
+
+## Connections — detective pass
+
+- [[00 - START HERE - The Case in Ten Points]] — point 6 documents saiac.ch od-apply/apply-now under virtualoffice10636, the same account serving Abate's 78 captured pages; point 7 names the Shone bridge.
+- [[02 - Founder Location and Identity]] — Gataby's registry line "d'Aarwangen, à Dubai, ARE" repeats across four proprietorships (2014, 2016, 2021, 2025), incl. École Hôtelière Helvétique CHE-315.025.246.
+- [[03 - The Address That Does Not Exist]] — rue de l'Athénée 24 is Cofidest SA's own address (CHE-112.235.852, reg. 17.02.2005); SAIA has never registered at a self-held seat since 08.12.2014.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — Swiss Education Council - F. Gataby CHE-203.529.203, HR 30.07.2025, SHAB 05.08.2025, c/o co-signatory Edgar Cotting, Villars-sur-Glâne.
+- [[05 - OD Degree - Who Actually Awards It]] — the $14,000 enrollment lands in SBI OBU Bahrain account 02701857920001, SWIFT SBINBHBMFCB, in the SAIA Educational Support Services W.L.L name.
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shone Softech LLP AAC-0797 inc. 12 Feb 2014 with partners Samsudeen and Kizhisseri Mohamed Asharaf; Shibili Gravatar d42ad8ac74dbe514c9761ad82442df4f.
+- [[07 - Cross Mentions and Public Endorsements]] — the Gataby keynote sentence on abateas.com pages 405/497/521 and the 45% SAIA-Bahrain associate stake in BSE filings (Apr 2024, Feb 2026, Mar 2026).
+- [[SAIA 08 - SAIA and ABATE Connection]] — Abate AS Industries (BSE 531658) discloses SAIA Educational Support Services WLL Bahrain as sole associate; preferential share swap executed 25 Feb 2025.
+- [[SAIA 09 - People Directory]] — Shibili as "IT Consultant @ Swiss American International Academy 2018-2024" after Shone Softech (2015-2024), now Digital Marketing Head at Al Salama Group.
+- [[SAIA 07 - Linked Domains and Partners]] — saiaedu.co footer CR 143046-1, Office 235, Building 479, Road 329, Block 302, Manama, phone +973 3773 3916.
+- [[18 - Registration and Legal Entities Map]] — registry rows for CR 143046-1 (45% associate per FY26), École Hôtelière CHE-315.025.246 at rue Marignac 6, saiac.ch RDAP 2018-04-30.
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — timeline rows spanning 03.12.2014 registration, the 2018 OD pages, the 25 Feb 2025 share swap and the 09.05.2026 convocation.
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — expands point 8: pages 7654/7652 named Al Salama at $9,000; the 18.03.2020 rewrite went to $14,000.
+- [[PDF-A-21 - 10-Why-is-SAIA-s-sole-WP-author-mohammed-shi]] — the WP user 14 / all-25-pages Shibili authorship behind point 4.
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — the Manama CR 143046-1 front carrying identical OD/BEM copy and fees.
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — prints the same identifiers: saiaedu.co CR 143046-1 at $14,000, CIN U51900KL2010PTC025488 (now Salamath), CHE-203.529.203.
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — money chapter traces the same $9,000 → $14,000 paper trail to the Bahrain SBI OBU account.

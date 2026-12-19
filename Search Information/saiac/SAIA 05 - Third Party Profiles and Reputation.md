@@ -70,3 +70,16 @@ updated: 2026-12-18
 3. ZoomInfo revenue/traffic and Kompass founding-year page confirmation — both sites bot-blocked.
 4. Content of the Quora answers on O.D. recognition — sign-in-walled.
 5. Whether SAIA has any Swiss federal/cantonal higher-education recognition: no third-party source found that says it does; the register shows only a sole proprietorship in the "schools" sector, not a licensed institution — but absence of evidence in this search is not proof.
+
+## Connections — detective pass
+
+- [[SAIA 01 - Overview and About]] — same registry core sourced snippet-level there: CHE-395.785.140, CH-660.3.297.014-9, FOSC 08.12.2014 Meyrin, c/o Cofidest SA seat, Kompass founding 2014.
+- [[03 - The Address That Does Not Exist]] — this note's same-address companies (Young Empire Sàrl, Global Capital Network SA, BTS Sàrl) are the shared-mailbox evidence; Cofidest SA CHE-112.235.852.
+- [[02 - Founder Location and Identity]] — the business-monitor person page "Fauz Gataby, Dubai, ARE" and the "d'Aarwangen, à Dubai" registry convention on every venture.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — the §5 gap-list rows reuse SAIA 05's swissuniversities/SERI absence findings for CHE-395.785.140.
+- [[SAIA 09 - People Directory]] — ventures map carries the same pappers.ch/graph.swiss/aili.ch registry snippets for all four proprietorships.
+- [[18 - Registration and Legal Entities Map]] — the same Swiss table: SAIA CHE-395.785.140, EHH CHE-315.025.246 (rue Marignac 6), Lincoln CHE-156.700.742, Cofidest CHE-112.235.852.
+- [[00 - START HERE - The Case in Ten Points]] — point 3 "The Geneva address is a fiduciary mailbox" rests on this note's shared-domicile evidence.
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — FOSC record verbatim plus Cofidest SA detail (CHE-112.235.852, +41 22 700 42 12, registered 17.02.2005).
+- [[SAIA 06 - Recognition and Credibility]] — the same page-verified Quora question on Swiss-government recognition with answers unreadable.
+- [[SAIA 04 - Activity Channels and Social Media]] — the same Facebook "Not yet rated (0 reviews)" and Kompass/ZoomInfo rows (11-50 employees vs ranQ's 1-10).

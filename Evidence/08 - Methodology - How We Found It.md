@@ -29,7 +29,7 @@ search snippets → registry lookups (Swiss UID, Bahrain CR, India MCA/BSE) → 
 > curl -sL https://www.saiaedu.co/doctor-of-optometry | grep -oE "forms\.zohopublic[^\"]*"
 > # → https://forms.zohopublic.com/saiaservices/form/DoctorofOptometry/formperma/bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE
 > ```
-> **What it means:** the Bahrain front uses its own `saiaservices` account for the OD page — while the Swiss main site's apply pages use `virtualoffice10636` (per the dossier's live captures, [[PDF-A-06 chunk]]). Three accounts now map the intake plumbing: `virtualoffice10636`, `saiaservices`, `shoneimportexportpvtlimited`.
+> **What it means:** the Bahrain front uses its own `saiaservices` account for the OD page — while the Swiss main site's apply pages use `virtualoffice10636` (per the dossier's live captures, [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]]). Three accounts now map the intake plumbing: `virtualoffice10636`, `saiaservices`, `shoneimportexportpvtlimited`.
 
 ## 3. Chat-widget fingerprints
 
@@ -56,7 +56,7 @@ Swiss UID register (uid.admin.ch) for CHE-395.785.140 / CHE-315.025.246 / CHE-20
 
 ## 6. The corpus
 - Crawl backups: `Web backup file/` — 448 HTML pages across abateas.com, abateinstitutions.com, abatehospital.com (+ 69 vendor JS files), plus per-site asset/domain index notes.
-- Researcher PDFs: `upload/SAIAAbateODReportFormatted.pdf` (23 pp, technical) and `upload/BehindTheDrTitleSAIAAbateStoryReport.pdf` (9 pp, story) — ingested verbatim into this folder by `scripts/chunk_pdfs.py` (pdftotext → chunk per section, nothing deleted; see [[Evidence Master]]).
+- Researcher PDFs: `upload/SAIAAbateODReportFormatted.pdf` (23 pp, technical) and `upload/BehindTheDrTitleSAIAAbateStoryReport.pdf` (9 pp, story) — ingested in full into this folder by `scripts/chunk_pdfs.py` (pdftotext → chunk per section, nothing deleted; see [[Evidence Master]]).
 
 ## 7. Limits (stated plainly)
 - saiac.ch serves a SiteGround challenge to all automated access — its code layer is known via the researcher's captures in the PDFs, not our own fetches.
@@ -66,3 +66,22 @@ Swiss UID register (uid.admin.ch) for CHE-395.785.140 / CHE-315.025.246 / CHE-20
 
 ## 8. Reproduce it
 `scripts/js_analysis.py` (tracker/forms/meta extraction → `work/js_analysis.json`), `scripts/chunk_pdfs.py` (this folder), `scripts/extract_people.py` (91 people from the backups), `scripts/restructure_si.py`, `scripts/build_folder_ui_v3.py` (the viewer you are using). Run order and outputs are documented in each file header.
+
+## Connections — detective pass
+
+- [[19 - Forms Widgets and Tracker Fingerprints]] — the output table of the §2 grep: GetInteriorDesignCourseDetailsFB ×28, GetOptometryCourseDetails1 ×24, GetCourseDetailsCommonFB ×21, AGIApplicationForm ×7 — nine forms, one account
+- [[19 - JavaScript Forms and Tracker Analysis]] — Note 19 §7 states the limit this note repeats: Zoho publishes no account ownership
+- [[01 - Same Operator - Cross-Domain Evidence]] — E2's Python count: 96 embed occurrences on 81 pages; E4's live curl found the `saiaservices` DoctorofOptometry formperma `bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE…`
+- [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] — the dossier's account map this methodology tests: saiac.ch pages 7443/7831 under `shoneimportexportpvtlimited`, page 8044 under `saiaservices`
+- [[10 - Infrastructure and Domain Fingerprints]] — the merged RDAP/dig results: saiac.ch 2018-04-30 on SiteGround 35.213.184.30; Abate pair 2023-05-26 on DNS-PARKING; result.saiac.ch TEST file since ≥ 2024-08-15
+- [[18 - Registration and Legal Entities Map]] — §4's registry chain expanded: CHE-156.700.742 Lincoln School, BSE 531658, ISIN INE454E01013
+- [[17 - People Directory (OSINT)]] — the output of `scripts/extract_people.py` referenced in §8: 91 people from the 448-page corpus
+- [[05 - OD Degree - Who Actually Awards It]] — the saiaedu.co live fetch documented there: $14,000 OD fee + $100 application + $100 re-attempt + $200 re-registration
+- [[SAIA 07 - Linked Domains and Partners]] — the saiaedu.co pages curl reached: 13-URL sitemap, Zoho Sites template, SBI OBU account 02701857920001
+- [[SAIA 08 - SAIA and ABATE Connection]] — the BSE filing chain behind §4's share-swap line: Apr 2024 associate filing, Jan 2025 preferential issue, allotment 25 Feb 2025
+- [[PDF-A-35 - 15-Appendix-Reproduction-Commands]] — the researcher's own command appendix, the counterpart to §8 here
+- [[PDF-A-07 - 6-Domain-Infrastructure-Familiarity]] — §6.3's honest negative that §5's dig results confirm: no shared NS/IP/analytics between SiteGround and Hostinger
+- [[PDF-A-32 - 12-Verification-Ledger-Corrections-Dead-Ends]] — corrections and dead ends (open.cr timeout included) logged the same honest way
+- [[11 - Riseable Questions - Connected Dots]] — its question 4 asks who registered `virtualoffice10636`, the exact limit §7 states
+- [[Asset Report - saiac.ch]] — why the CAPTCHA-gated domain contributes zero captured code to the corpus
+- [[00 - START HERE - The Case in Ten Points]] — point 6 quotes this note's grep as "the single strongest technical fingerprint in this vault"

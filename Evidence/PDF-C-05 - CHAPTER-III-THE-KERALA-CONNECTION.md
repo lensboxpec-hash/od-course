@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER III • THE KERALA CONNECTION"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-05 - CHAPTER-III-THE-KERALA-CONNECTION — CHAPTER III • THE KERALA CONNECTION
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER III           •   THE KERALA CONNECTION
 
@@ -98,7 +96,7 @@ filings, “Shone” is a recurring family brand:
 
    Shone Softech LLP ( LLPIN AAC-0797 ): Incorporated 12 February 2014 (ROC Ernakulam), linked to the
    Palakkad Road, Perinthalmanna address via a TRAI DLT commercial-sender registry (“SHONE SOFTECH LIMITED
-   LIABILITY, 3428 PALAKKAD ROAD, PERINTH…”). Listed verbatim as one of the seven LLPs in Chairman
+   LIABILITY, 3428 PALAKKAD ROAD, PERINTH…”). Listed in full as one of the seven LLPs in Chairman
    Samsudeen’s official Abate board bio.
    Shone Easymart (Bahrain, 2017): Abate’s own about.php timeline boasts: “Started Shone easymart department
    stores at Bahrain in 2017 and now has got 3 branches in Manama.” The exact same family, the exact same Gulf city
@@ -120,3 +118,9 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
 ## Cross-check with our live verification (2026-12-18)
 
 People bridge independently confirmed in our notes: [[02 - Founder Location and Identity]] (Gataby, Dubai domicile), [[06 - The Middlemen - Shone and Mentegoz]] (Shone Softech LLP AAC-0797, partners Samsudeen DIN 01812828 + Asharaf DIN 02770432; Shibili = WP user 14, author of all 25 saiac.ch pages; Mentegoz credited in Abate's own article 407), [[07 - Cross Mentions and Public Endorsements]] (convocation officers incl. Muhammed Kunhi K).
+
+## Connections — detective pass
+
+- [[06 - The Middlemen - Shone and Mentegoz]] — the Zoho slug shoneimportexportpvtlimited maps to Shone's company.
+- [[PDF-A-18 - 7-Why-was-SAIA-s-named-collaborator-Shone-Gl]] — SAIA's named collaborator.
+- [[18 - Registration and Legal Entities Map]] — CIN U51900KL2010PTC025488, Perinthalmanna 679322.

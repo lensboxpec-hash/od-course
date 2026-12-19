@@ -9,7 +9,7 @@ updated: 2026-12-18
 
 # 10 — Infrastructure and Domain Fingerprints
 
-> [!info] Scope and source markers. This note merges the researcher's technical dossier (PDF-A-07/08/09, verbatim chunks in this vault) with this project's independent probes and captures (RDAP/DNS live 2026-12-18; JS/HTML extraction `work/js_analysis.json`, analysed in [[Search Information/abate/19 - JavaScript Forms and Tracker Analysis|Note 19]]). Markers: **[PDF]** = dossier claim; **[live 2026-12-18]** = independently verified by this project; **[D]** = first-pass, not re-verified (dossier's own grading). archive.org is unreachable from this sandbox (verified 2026-12-18), so the Wayback status of every URL below is unknown unless the PDF itself reports a capture.
+> [!info] Scope and source markers. This note merges the researcher's technical dossier (PDF-A-07/08/09, in full chunks in this vault) with this project's independent probes and captures (RDAP/DNS live 2026-12-18; JS/HTML extraction `work/js_analysis.json`, analysed in [[Search Information/abate/19 - JavaScript Forms and Tracker Analysis|Note 19]]). Markers: **[PDF]** = dossier claim; **[live 2026-12-18]** = independently verified by this project; **[D]** = first-pass, not re-verified (dossier's own grading). archive.org is unreachable from this sandbox (verified 2026-12-18), so the Wayback status of every URL below is unknown unless the PDF itself reports a capture.
 
 ## 1. Hostname map (merged: dossier + live probes)
 
@@ -90,3 +90,14 @@ Compensating controls are solely the SiteGround WAF (403/52 B blocks on license.
 **Proves (captured data):** (1) one Zoho Forms account, `virtualoffice10636`, collected both SAIA-OD and Abate admission intakes simultaneously, cross-wiring programmes and campuses across both brands [PDF-A-06 §5.2, corroborated by 81 captured Abate pages]; (2) one SalesIQ tenant runs live chat for both Abate domains (identical 36-char org prefix) [Note 19 §3]; (3) the Bahrain front's `saiaservices` org self-identifies by slug with SAIA Educational Support Services W.L.L (CR 143046-1), the 45% associate of BSE-listed Abate AS [live fetch + Note 18]; (4) the Shone-named form account on saiac.ch is consistent with Shone Softech LLP, whose partners are Abate's founder and the Al Salama Eye Hospital director [PDF-A-04/05]; (5) both brands outsource web ops to the same Kozhikode vendor cluster (Mentegoz marks abateas.com; Shone Softech maintains SAIA's web presence) [Note 19 §6, SAIA 09].
 
 **Does not prove:** no shared server, IP, nameserver or analytics exists between the SAIA and Abate properties — the link is at the SaaS-tenant and people level, not hosting level (dossier's honest negative, §2 above); who registered `virtualoffice10636` or `saiaservices` — Zoho publishes no ownership, and that specific link is supplied instead by the Shone account name and people overlaps [PDF-A-06 §5.2]; saiac.ch's client-side form/tracker layer — zero retrievable HTML in this vault, so the "virtual office" string seen by the vault owner remains user-reported (Evidence 01 #14); Wayback status of any URL — archive.org is unreachable from this sandbox (verified 2026-12-18); the only archive evidence available is what the dossier reports (e.g. home text matching the 2022-02-09 Wayback snapshot, difflib ratio 1.0 [PDF-A-08 §7.2]).
+
+## Connections — detective pass
+
+- [[PDF-A-07 - 6-Domain-Infrastructure-Familiarity]] — the familiarity-in-names conclusion this note underpins.
+- [[PDF-A-08 - 7-Technical-Fingerprint-saiac-ch]] — the saiac.ch stack details (WP 5.6, SiteGround).
+- [[PDF-A-09 - 8-Technical-Fingerprint-abateinstitutions-co]] — the Abate-side stack and tracker ids.
+- [[08 - Methodology - How We Found It]] — the RDAP/dig commands that produced this note's rows.
+- [[SAIA 07 - Linked Domains and Partners]] — the linked-domain inventory from the sai·ac side.
+- [[19 - Forms Widgets and Tracker Fingerprints]] — the widget/tracker inventory incl. the b53d029d SalesIQ prefix.
+- [[PDF-C-12 - CHAPTER-X-INFRASTRUCTURE-FORENSICS]] — the researcher's own infrastructure forensics mirrors these probes.
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — the registration/migration dates (2018-04-30, 2023-05-26) on the master timeline.

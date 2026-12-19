@@ -1,8 +1,8 @@
 ---
 title: "3. The Parties — Entity Map & Registry Record"
 source: "SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate]
 created: 2026-12-18
 updated: 2026-12-18
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-18
 
 # PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record — 3. The Parties — Entity Map & Registry Record
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)**, uploaded by the researcher on 2026-12-18. Preserved as-is — nothing deleted or reworded (page headers/footers stripped). ≈ PDF pages 5–10.
 
 3. The Parties — Entity Map & Registry Record
 3.1 One-Page Entity Map
@@ -133,7 +131,7 @@ engineering-and-management , /offline-bank-transfer — all HTTP 200. [A]
    widget. [A]
 3.6 The Middleman — Shone Global / Shone Import & Exports Pvt Ltd
 SAIA page 7753 ( business-collaborative-partner , created 16.01.2019, modified 22.04.2019),
-verbatim:
+in full:
    “SAIA has collaborated with Shone Global to enable the best form of marketing of the SAIA program
    across the global platform. Shone Global is a prestigious group of entrepreneurs who works around the
    map in order to consult and admit aspirants to an SAIA approved study center, hence offering the
@@ -230,3 +228,24 @@ The live Swiss UID register (uid.admin.ch, checked 2026-12-18) confirms the PDF'
 ## Cross-check with our live verification (2026-12-18)
 
 Shone Softech LLP: LLPIN **AAC-0797**, incorporated 12 Feb 2014, Perinthalmanna (Malappuram, Kerala); partners per registry snippets + Abate's own bio page: Dr Adv. Arikuzhiyan Samsudeen (Abate founder) and Kizhisseri Mohamed Asharaf (also director of Al Salama Eye Hospital). The `shoneimportexportpvtlimited` Zoho form account named in this PDF is consistent with that ownership — see [[Evidence/06 - The Middlemen - Shone and Mentegoz]].
+
+## Connections — detective pass
+
+- [[02 - Founder Location and Identity]] — "Gataby Fauz, d'Aarwangen, à Dubai, ARE" across all four proprietorships; his LinkedIn says he leads École Hôtelière Helvétique (EHH) in Dubai.
+- [[03 - The Address That Does Not Exist]] — Cofidest SA identity: CHE-112.235.852, capital CHF 100,000, registered 17.02.2005, seat rue de l'Athénée 24 — SAIA's registered address.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — side-by-side table of SAIA vs SEC: both sole proprietorships, same owner, HR 30.07.2025, c/o Edgar Cotting.
+- [[SAIA 09 - People Directory]] — Gataby's four-venture map, Shibili's Shone→SAIA→Bahrain timeline, Samsudeen DIN 01812828, Asharaf DIN 02770432, Edgar Cotting, Valeriya Krupenya.
+- [[17 - People Directory (OSINT)]] — Abate-side board: Samsudeen DIN 01812828, Mini Samsudeen and Rishin Rasheed co-directors of Salamath, Gataby keynote row, BSE promoter data.
+- [[18 - Registration and Legal Entities Map]] — CR 143046-1 listed as Abate AS associate (45%), École Hôtelière CHE-315.025.246 at rue Marignac 6, saiac.ch RDAP 2018-04-30.
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shone Softech LLP AAC-0797; Abate's own bio page "he is a partner in … Shone Softech LLP"; Shibili spanning Shone → SAIA → Bahrain WLL → Al Salama.
+- [[07 - Cross Mentions and Public Endorsements]] — BSE filings name SAIA Educational Support Services WLL Bahrain 45% associate (1 Apr 2024, 12 Feb 2026, 31 Mar 2026 filings).
+- [[SAIA 08 - SAIA and ABATE Connection]] — the share swap: 7.38 crore shares at ₹22.28 brought SAIA Bahrain into the listed group; consolidated audit reports naming SAIA on abateas.com.
+- [[SAIA 07 - Linked Domains and Partners]] — saiaedu.co footer identity: CR 143046-1, Office 235, Building 479, Road 329, Block 302, Manama, +973 3773 3916.
+- [[05 - OD Degree - Who Actually Awards It]] — the fee collector behind the WLL: SBI OBU Bahrain account 02701857920001 (SWIFT SBINBHBMFCB).
+- [[01 - Same Operator - Cross-Domain Evidence]] — E6/E16: the same CR 143046-1 self-published on saiaedu.co/contact (tel 0097337733916).
+- [[13 - Student Life Alumni and Reviews]] — §3.7's 2026 convocation officers recorded there: Mohammed Sirajudheen K (Chief Academic Officer), Muhammed Kunhi (former Principal, now Oman MOH), venue Khayaal Palace, Mankada.
+- [[00 - START HERE - The Case in Ten Points]] — point 3: saiaedu.co mirrors copy/fees and since Feb 2025 is the vehicle for SAIA's ~45% of BSE-listed Abate AS Industries.
+- [[PDF-A-13 - 2-Why-is-the-owner-s-civil-domicile-Dubai-wh]] — open question 2 on the Dubai-domiciled owner behind the Geneva fiduciary address.
+- [[PDF-A-14 - 3-Why-do-two-sole-proprietorships-with-near]] — open question 3 on SAIA vs SEC near-identical names in two cantons.
+- [[PDF-C-04 - CHAPTER-II-SWITZERLANDON-PA-PER]] — chapter reprints the same FOSC history: CHE-395.785.140, Marignac 9 → Athénée 24 via Cofidest SA.
+- [[PDF-C-06 - CHAPTER-IV-THE-HUMAN-NETWORK]] — human-network chapter following the same cast: Samsudheen, Muhammad Kutty, Gataby, Kunhi, Santanu Samanta, Abhijith SN.

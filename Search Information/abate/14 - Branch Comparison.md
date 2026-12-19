@@ -51,3 +51,20 @@ Full addresses: [[06 - Branches and Contact]]
 **Next section:** [[15 - Search Sources and Updates]]  
 **Previous section:** [[13 - Student Life Alumni and Reviews]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[11 - Affiliation and Certification]] — Alagappa (Kerala trio) vs KUHS vs Swiss American International Academy (Chennai/Coimbatore) claims and the 4yr/4+1/3+1 duration conflicts are detailed there
+- [[10 - Fees Salary and Placements]] — the ₹15,000–₹35,000 fresher salary originates in the same Coimbatore FAQ; fees unpublished for every branch (checked across all 448 backup pages)
+- [[06 - Branches and Contact]] — full addresses for the five campuses (Perinthalmanna head office, Chennai Royapettah 600014, etc.)
+- [[08 - Abate Eye Hospital and Group]] — hospital branches Perinthalmanna/Calicut/Kannur/Chennai and the Coimbatore registered office (SF No. 348/1, Ettimadai) map onto this campus table
+- [[07 - History Timeline]] — 2005 "first optometry college of Kerala" and 2018 "optometry college at Coimbatore" rows supply the branch history
+- [[09 - Questions to Confirm Before Applying]] — the checklist's first items (exact university affiliation, branch fees, hostel, 2026–2027 seats) target this table's unpublished gaps
+- [[13 - Student Life Alumni and Reviews]] — Priyadarshini's Abu Dhabi testimonial appears on the Chennai/Coimbatore branch pages compared here
+- [[SAIA 02 - Optometry and Eye Care Programs]] — SAIA's own OD has no campus at all (examination-based, Manama office), while Abate's branch pages claim the SAIA certificate for the taught 4+1 route
+- [[SAIA 08 - SAIA and ABATE Connection]] — quotes the branch-page certificate line "Swiss American International Academy (Indian Embassy Attested -Switzerland)" for Chennai and Coimbatore
+- [[PDF-A-17 - 6-Why-does-Abate-s-AGIApplicationForm-2-837]] — the AGIApplicationForm centres are exactly this table's five: Perinthalmanna, Calicut, Kannur, Coimbatore, Chennai, incl. "Integrated Optometry (BSc + OD)"
+- [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] — SAIA's own OnlineApplicationFormOD (saiac.ch, org `virtualoffice10636`) lists preferred campuses Perinthalmanna, Calicut, Kannur, Coimbatore
+- [[PDF-A-16 - 5-Why-does-SAIA-s-OD-application-offer-Abate]] — SAIA's OD application offers Abate's campuses and non-optometry courses (Interior Design, B.Arch, B.Com+ACCA, BBA+BEM)
+- [[16 - Web Backup and Sources]] — claim blocks for `08-perinthalmanna.html`, `11-coimbatore.html` and `12-chennai.html` are rendered from the backup
+- [[12 - Government Jobs and Higher Studies]] — the "verify recognition for Indian govt jobs" caveat ties to the Kerala PSC qualification rules there

@@ -92,3 +92,22 @@ D:\OD COURSE\                          ← vault root
 **Previous section:** [[15 - Search Sources and Updates]]  
 **Master page:** [[Search Info Master]]  
 **Web Index:** [[Master Web Backup]]
+
+## Connections — detective pass
+
+- [[Master Web Backup]] — the index this note summarises: 448 HTML pages ≈43.2 MB (180/146/122), with rows 04 (KUHS), 08 (perinthalmanna FAQ) and 27 (govt-jobs) feeding the claim-block table
+- [[15 - Search Sources and Updates]] — the search log this backup made permanent; its "next number after 16" rule produced notes 17–20
+- [[20 - Web Backup Rendering Audit]] — computed over this same `Web backup file/` tree: 887 missing relative refs on abateinstitutions.com and the single saiac.ch CAPTCHA capture
+- [[Domain Index - abateinstitutions.com]] — the 186-row inventory cited in the backup summary for the institutions domain
+- [[Domain Index - abatehospital.com]] — the 146-row inventory for the hospital domain (folder #25 + 201–345)
+- [[Domain Index - abateas.com]] — the 122-row inventory for the listed-company domain (folder #26 + 401–521)
+- [[Asset Report - abateas.com]] — records the 403-blocked convocation-2026 images (`abate-convocation-2026-for-abateas-*.jpg`) among that domain's assets
+- [[DOMAIN-SETUP]] — the same three Abate domains' RDAP facts: GoDaddy registrar with client locks, dns-parking.com NS = Hostinger, abateas.com on Cloudflare
+- [[11 - Affiliation and Certification]] — claim blocks: Alagappa (`08-perinthalmanna.html`), KUHS 80% (`04-bsc-optometry-kuhs.html`), Chennai Swiss certificate (`12-chennai.html`)
+- [[12 - Government Jobs and Higher Studies]] — Kerala PSC Grade II + No NEET claim block backed by `27-govt-jobs-after-bsc.html` + `11-coimbatore.html`
+- [[10 - Fees Salary and Placements]] — the ₹15,000–₹35,000 salary claim (`11-coimbatore.html`) and the fees-not-published check across all 448 files
+- [[07 - Cross Mentions and Public Endorsements]] — grep sweep over this backup: `virtualoffice10636` ×96 in 81 files, `gataby` ×5 in 4 files, "swiss american" ×10 in 7 files
+- [[08 - Methodology - How We Found It]] — scripts/js_analysis.py extracted trackers/forms/meta from this backup into work/js_analysis.json
+- [[10 - Infrastructure and Domain Fingerprints]] — widgetcodes (shared prefix `b53d029d…`) and GA IDs (G-DSFTVWCW5B / G-C49FMFWT28) mined from these HTML files
+- [[19 - JavaScript Forms and Tracker Analysis]] — analyses the same capture set this note organises; the folder layout section points at it
+- [[01 - Same Operator - Cross-Domain Evidence]] — grades its evidence by citing these backup files by path (16-contact.html, 202-about.html, 201-book-now.html)

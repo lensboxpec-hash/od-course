@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER II • SWITZERLANDON PA PER"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-04 - CHAPTER-II-SWITZERLANDON-PA-PER — CHAPTER II • SWITZERLANDON PA PER
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER II          •   S W I T Z E R L A N D O N PA P E R
 
@@ -126,3 +124,9 @@ Independent Optometry Investigation · Public Records & Primary Captures (Dec 20
 
 T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I O N   JANARTHAN VEERAMANI
 
+## Connections — detective pass
+
+- [[03 - The Address That Does Not Exist]] — Marignac 9 and Athénée 24, both c/o Cofidest.
+- [[02 - Founder Location and Identity]] — Fauz Gataby, Dubai-domiciled sole proprietor.
+- [[SAIA 05 - Third Party Profiles and Reputation]] — Cofidest SA CHE-112.235.852 fiduciary evidence.
+- [[PDF-A-13 - 2-Why-is-the-owner-s-civil-domicile-Dubai-wh]] — the Dubai-domicile question.

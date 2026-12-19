@@ -1,8 +1,8 @@
 ---
 title: "4. The Relationship — The Evidence in Layers"
 source: "SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate]
 created: 2026-12-18
 updated: 2026-12-18
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-18
 
 # PDF-A-05 - 4-The-Relationship-The-Evidence-in-Layers — 4. The Relationship — The Evidence in Layers
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)**, uploaded by the researcher on 2026-12-18. Preserved as-is — nothing deleted or reworded (page headers/footers stripped). ≈ PDF pages 10–11.
 
 4. The Relationship — The Evidence in Layers
 Each layer below is independently verifiable:
@@ -90,3 +88,22 @@ The live Swiss UID register (uid.admin.ch, checked 2026-12-18) confirms the PDF'
 ## Cross-check with our live verification (2026-12-18)
 
 Shone Softech LLP: LLPIN **AAC-0797**, incorporated 12 Feb 2014, Perinthalmanna (Malappuram, Kerala); partners per registry snippets + Abate's own bio page: Dr Adv. Arikuzhiyan Samsudeen (Abate founder) and Kizhisseri Mohamed Asharaf (also director of Al Salama Eye Hospital). The `shoneimportexportpvtlimited` Zoho form account named in this PDF is consistent with that ownership — see [[Evidence/06 - The Middlemen - Shone and Mentegoz]].
+
+## Connections — detective pass
+
+- [[01 - Same Operator - Cross-Domain Evidence]] — Layer 3 corroborated: E2 nine Abate forms under virtualoffice10636 (81 pages), E4 Bahrain saiaservices iframe, E14 user-reported "virtual office" string on saiac.ch.
+- [[06 - The Middlemen - Shone and Mentegoz]] — Layer 4: Shone Softech LLP AAC-0797 partners Samsudeen + Asharaf; BSE filings pay Shone Softech as a related party ("Services Received").
+- [[07 - Cross Mentions and Public Endorsements]] — Layer 6: the Gataby keynote sentence on abateas.com 405/497/521; Layer 5: the Santanu Samanta profile overlap.
+- [[SAIA 06 - Recognition and Credibility]] — Layer 5 [C]: LinkedIn co-listings of SAIA OD + Al Salama (Abhijith SN, Sanju Upadhyaya, Santanu Samanta); no formal MOU found.
+- [[SAIA 08 - SAIA and ABATE Connection]] — Layer 6/7 bridge: BSE-confirmed associate status and Abate course pages naming the SAIA-issued certificate.
+- [[11 - Affiliation and Certification]] — Layer 7: Abate campus quote "4 Years B.Sc + 1 Year Doctor of Optometry. Certificate: Swiss American International Academy (Indian Embassy Attested -Switzerland)".
+- [[SAIA 09 - People Directory]] — Layer 5: Shibili "IT Consultant @ SAIA 2018-2024" ex-Shone Softech; Samsudeen DIN 01812828; Muhammad Kutty's presidential address at the 2026 convocation.
+- [[18 - Registration and Legal Entities Map]] — figure-2 entities: CR 143046-1 (45% associate per FY26), École Hôtelière CHE-315.025.246, saiac.ch RDAP 2018-04-30.
+- [[00 - START HERE - The Case in Ten Points]] — points 3, 6, 7 mirror Layers 1–4: the saiaedu.co mirror, the virtualoffice10636 fingerprint, the Shone bridge.
+- [[10 - Infrastructure and Domain Fingerprints]] — the 96-embed count behind Layer 3 plus GA4 G-DSFTVWCW5B / GTM TSZKLC92 tracker rows.
+- [[11 - Riseable Questions - Connected Dots]] — question 4 asks why ONE Zoho Forms account (virtualoffice10636) serves both SAIA and Abate intakes.
+- [[PDF-A-16 - 5-Why-does-SAIA-s-OD-application-offer-Abate]] — Layer 3 cross-listing detail (BBA+BEM, B.Com+ACCA on the OD form).
+- [[PDF-A-18 - 7-Why-was-SAIA-s-named-collaborator-Shone-Gl]] — Layer 4 as open question.
+- [[PDF-A-23 - 12-What-does-Indian-Embassy-Attested-Certifi]] — Layer 7's "Indian Embassy Attested Certificate from Switzerland" as open question.
+- [[PDF-C-05 - CHAPTER-III-THE-KERALA-CONNECTION]] — Kerala chapter prints the shoneimportexportpvtlimited CourseApplicationForm embed and Shone Softech AAC-0797 inc. 12 Feb 2014.
+- [[PDF-C-07 - CHAPTER-V-SHARED-PLUMBING]] — shared-plumbing chapter on the same tenant: virtualoffice10636, widgetcode b53d029d…, the Shone/Salamath row, Shibili.

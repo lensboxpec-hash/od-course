@@ -101,3 +101,14 @@ Currency is not stated in the snippet (site is Swiss, CHF plausible but unverifi
 6. Who are the "partners in industry" / business collaborative partners — no names anywhere in the index?
 7. Is /account a WooCommerce account or a student portal / LMS login?
 8. Accreditation: nothing in the index names any Swiss (or other) education authority recognizing SAIA's degrees.
+
+## Connections — detective pass
+
+- [[SAIA 04 - Activity Channels and Social Media]] — same shop products in GBP (Product Course 1 £3,200, Graduate of Higher Secondary £3,000, Keychains £9) and the same /results exam sessions 2019–2023.
+- [[Web Index - saiac.ch]] — the 17-URL inventory matches this note's catalogue (Shop, Results, Events Archive, Apply Now, portfolio items) with the same GBP prices.
+- [[10 - Infrastructure and Domain Fingerprints]] — the stack behind the shop/portfolio: WordPress 5.6, WooCommerce 4.8.0, Eduma 3.5.2, Contact Form 7 form 7335 on SiteGround.
+- [[PDF-A-28 - 17-Why-has-saiac-ch-been-frozen-on-WP-5-6-Wo]] — the WP 5.6 / Woo 4.8.0 / Eduma 3.5.2 freeze explains the demo-looking shop and Events Archive sample data ("event-3").
+- [[00 - START HERE - The Case in Ten Points]] — point 9: results pipeline never worked (examresults.app NXDOMAIN, result.saiac.ch TEST file, page 8072 placeholder) — the gap behind this note's empty /results context.
+- [[SAIA 02 - Optometry and Eye Care Programs]] — BSM also sells on saiaedu.co as "Bachelor in Software Engineering and Management" at $5,000.
+- [[05 - OD Degree - Who Actually Awards It]] — saiaedu.co /courses lists "BACHELOR OF SOFTWARE MANAGEMENT" alongside OD/MS Ophthalmology/BEM.
+- [[Asset Report - saiac.ch]] — this note's snippet-only method matches the zero-asset HTTP 202 sg-captcha capture of every saiac.ch URL.

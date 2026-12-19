@@ -78,13 +78,31 @@ Queries run 2026-12-18 via z-ai web_search: (1) "Swiss American International Ac
 3. Does any DataFlow-style verification of a SAIA O.D. exist for a UAE/Qatar license application — i.e., has any regulator ever accepted it in practice?
 4. Does the "Swiss Education Council" (CHE-203.529.203) appear in any newer saiac.ch or saiaedu.co material not indexed today?
 
-*All "snippet via" items are search-engine snippets, not full-page reads. saiac.ch was not fetched directly (project constraint). saiaedu.co pages were fetched live 2026-12-18; quotes are verbatim from the extracted page text.*
+*All "snippet via" items are search-engine snippets, not full-page reads. saiac.ch was not fetched directly (project constraint). saiaedu.co pages were fetched live 2026-12-18; quotes are in full from the extracted page text.*
 
-## Cross-links to the verbatim PDF chunks
+## Cross-links to the in full PDF chunks
 
-- §1 (live saiaedu.co awarding claim, entry requirements, fee schedule) ↔ [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]] §2.1–2.3 — the report preserves the same OD copy verbatim from saiac.ch page 7443, with the identical fee items ($14,000 examination / $100 re-attempt / $200 re-registration / $100 application), the three-part exam structure, and the FAQ autonomy/recognition claims that §4 and §7 test.
+- §1 (live saiaedu.co awarding claim, entry requirements, fee schedule) ↔ [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]] §2.1–2.3 — the report preserves the same OD copy in full from saiac.ch page 7443, with the identical fee items ($14,000 examination / $100 re-attempt / $200 re-registration / $100 application), the three-part exam structure, and the FAQ autonomy/recognition claims that §4 and §7 test.
 - §3 (Swiss legal frame; no accreditation found) ↔ [[PDF-A-12 - 1-Why-is-a-regulatory-body-a-one-person-sole]] — the report's question ("why is a 'regulatory body' a one-person sole proprietorship?") and its settled-by list (SERI/SBFI/EHAA decision, federal accreditation list entry, or statute reference — "None appears") state the same documented absence §3 records.
 - §2/§7 (award chain; claims vs documents) ↔ [[PDF-A-16 - 5-Why-does-SAIA-s-OD-application-offer-Abate]] — the report documents SAIA's own OD application offering Abate's campuses and non-optometry courses (Interior Design, B.Arch, B.Com+ACCA, BBA+BEM), extending §2's "no externally published centre list" gap with form-level cross-wiring evidence.
-- §4 (regulated-title angle) ↔ [[PDF-A-26 - 15-Why-does-SAIA-s-FAQ-list-25-countries-whe]] — the FAQ's 25-country "recognized and regulated" list (quoted verbatim in [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]]) is the claim the India/UAE/Qatar regulator documents cited in §4 do not corroborate.
+- §4 (regulated-title angle) ↔ [[PDF-A-26 - 15-Why-does-SAIA-s-FAQ-list-25-countries-whe]] — the FAQ's 25-country "recognized and regulated" list (quoted in full in [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]]) is the claim the India/UAE/Qatar regulator documents cited in §4 do not corroborate.
 - §5 (attestation / equivalency trail) ↔ [[PDF-A-23 - 12-What-does-Indian-Embassy-Attested-Certifi]] ("what does the attestation actually attest … no Swiss registry record mentions it") and [[PDF-A-24 - 13-Why-does-Abate-s-brochure-say-ODs-may-pre]] (Abate's "eligible to prescribe medicines" brochure line vs SAIA's FAQ "do not prescribe medicine" — the scope-of-practice gap behind §4).
 - §8 open questions 1 and 3 ↔ [[PDF-A-27 - 16-Why-has-the-exam-results-pipeline-never-w]] (examresults.app NXDOMAIN, result.saiac.ch TEST file, page 8072 placeholder) and [[PDF-A-29 - 18-Why-are-2026-OD-BEM-degrees-conferred-at]] (2026 OD/BEM degrees conferred at Abate's convocation with SAIA's "Director" present, yet no SAIA-side graduate list) — both bear on whose certificates exist and whether any external verifier ever processed one.
+
+## Connections — detective pass
+
+- [[00 - START HERE - The Case in Ten Points]] — point 1's "$9,000 rising to ~$14,000" OD pathway and point 5's Bahrain vehicle are this file's fee and collector findings.
+- [[01 - Same Operator - Cross-Domain Evidence]] — E4 records the same saiaservices OD form bFmDNQEw… embedded on saiaedu.co/doctor-of-optometry.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — the CHE-203.529.203 council is absent from all live saiaedu.co pages (§1 negative grep).
+- [[07 - Cross Mentions and Public Endorsements]] — Abate's "Indian Embassy Attested" certificate line and the 45% BSE filings naming the Bahrain fee collector.
+- [[10 - Infrastructure and Domain Fingerprints]] — examresults.app NXDOMAIN row and the saiaservices formperma bFmDNQEwqPsc2ZgEL3nO3xWSDjvGNh1dE inventory row.
+- [[Search Information/saiac/SAIA 02 - Optometry and Eye Care Programs]] — same fee table: OD $14,000 + $100 application, 3 attempts, $200 re-registration; CR 143046-1 footer.
+- [[Search Information/saiac/SAIA 07 - Linked Domains and Partners]] — records the SBI OBU account 02701857920001, SWIFT SBINBHBMFCB, at saiaedu.co/offline-bank-transfer.
+- [[Search Information/abate/18 - Registration and Legal Entities Map]] — SAIA Educational Support Services W.L.L row, CR 143046-1, Office 235, Building 479, Road 329, Manama.
+- [[Search Information/abate/11 - Affiliation and Certification]] — "Certificate claimed: Swiss American International Academy (Indian Embassy attested – Switzerland)".
+- [[Search Information/saiac/SAIA 09 - People Directory]] — SAIA 09 also logs the AAUP 8 Feb 2020 Palestinian MOHE equivalence snippet.
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — money chapter prints the same bank line: SBI OBU Bahrain, account 02701857920001, SWIFT SBINBHBMFCB.
+- [[PDF-C-13 - CHAPTER-XI-HUMANIM-PA-CT]] — human-impact chapter repeats the Bahrain 02701857920001 transfers and the fee schedule.
+- [[PDF-C-15 - CHAPTER-XIII-AUDIT-I-MDASH-SAIA]] — SAIA audit rows: "$14,000… Collector = Bahrain WLL (CR 143046-1)" and SWIFT SBINBHBMFCB.
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — the Manama CR 143046-1 front carrying identical OD/BEM copy and fees.
+- [[SAIA Search Info Master]] — program table: OD $14,000 exam fee and BEM $5,000 via saiaedu.co; Bahrain CR 143046-1.

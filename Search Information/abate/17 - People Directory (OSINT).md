@@ -94,3 +94,21 @@ From the doctors roster (`Web backup file/abatehospital.com/pages/203-doctors.ht
 6. Doctors were not externally verified (registration numbers, council listings) — a later pass could check Kerala Medical Council registrations.
 
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[SAIA 08 - SAIA and ABATE Connection]] — the associate chain behind §Registry: BSE filing 1 Apr 2024, share swap of 7,37,87,128 shares at ₹22.28, 45% snippet-only, plus the SAIA-credentialed ODs at ABATE AS (Riyas Tp, Dr. Subash V, Dr. Santanu Samanta, Dr. Abhijith SN)
+- [[SAIA 09 - People Directory]] — the SAIA-side counterpart directory: Fauz Gataby, Mohammed Shibili (Shone Softech 2015-2024 → SAIA IT consultant 2018-2024), Kizhisseri Mohamed Asharaf (DIN 02770432), Mini Samsudeen, Heena Rangari
+- [[18 - Registration and Legal Entities Map]] — the entity chain behind this board: BSE 531658, CIN L65990TZ1991PLC029162, subsidiaries Salamath/Prudential/Sky (Bahrain), associate SAIA Educational Support Services WLL (CR 143046-1), Shone Softech LLP AAC-0797
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shone Softech LLP partners = Samsudeen + Asharaf; Shone Import & Exports Pvt Ltd (CIN U51900KL2010PTC025488, inc. 11 Feb 2010, Palakkad Road Perinthalmanna) renamed Salamath; Kutty's DIN 02007636; Mini Samsudeen added 05.01.2012
+- [[01 - Same Operator - Cross-Domain Evidence]] — E6 (73,787,128-share swap, EGM 5 Feb 2025), E7 (Gataby keynote), E9 (Shone Softech partners named in Abate board bios 434/435/436/439/442)
+- [[02 - Founder Location and Identity]] — the Gataby dossier: CHE-395.785.140, "d'Aarwangen, à Dubai", the 2026 keynote row, and the "Dr." title with no academic source found
+- [[07 - Cross Mentions and Public Endorsements]] — BSE filing percentages "SAIA … 45% … Sky International Trading WLL Bahrain. 70%" (Apr 2024 + Mar 2026 PDFs) and the 405 convocation article presided by "Dr. Adv. Samsudheen"
+- [[00 - START HERE - The Case in Ten Points]] — since Feb 2025 SAIA Bahrain is "the vehicle through which SAIA holds ~45% of BSE-listed Abate AS Industries"
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — §3.6/3.7: Shone/Salamath registry record with Samsudeen + Kutty as founding directors and the 2026 convocation officers list naming Gataby
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — row 2025-09-22 "Rishin Rasheed appointed director of Shone/Salamath company" (row 15 of this board, DIN 09801238, w.e.f. 30 May 2025)
+- [[PDF-C-09 - CHAPTER-VII-REWRITINGHIS-TO-RY]] — Trijal Industries Ltd incorporated Coimbatore 26 Jun 1991, BSE-listed 08 May 1996, renamed Abate AS Industries Ltd 22 Oct 2021
+- [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] — audit claim 24 rates the "16 directors + CFO + Company Secretary" governance disclosure Disclosed (A/C)
+- [[10 - Infrastructure and Domain Fingerprints]] — item 4 of "what the infrastructure proves": Shone Softech LLP's partners are Abate's founder and the Al Salama Eye Hospital director
+- [[11 - Riseable Questions - Connected Dots]] — rows 21 (Salamath = Shone rename, same CIN) and 24 (Bahrain filings never state Sky's 70%) extend this note's open questions
+- [[Master Web Backup]] — every page cited here is backed up: abateas.com pages 405, 412, 421, 432–449 and abatehospital.com 203/228/241–248

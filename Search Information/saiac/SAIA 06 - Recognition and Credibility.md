@@ -73,3 +73,17 @@ updated: 2026-12-18
 4. Whether "Indian Embassy Attested" certificates refer to attestation by the Embassy of India in Berne/Geneva or a private attestation agent — no sample certificate sighted.
 
 *All "snippet via" items are search-engine snippets, not full-page reads. Direct saiac.ch fetching was excluded per project constraint (CAPTCHA).*
+
+## Connections — detective pass
+
+- [[05 - OD Degree - Who Actually Awards It]] — §3 reuses this note's §2 HEdA/Swiss frame and adds DHA/DOH/Qatar MoPH documents in which no SAIA entry was found.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — the self-accreditation loop (CHE-203.529.203, same owner) is the structural answer to the "approved by the Government of Switzerland" gap.
+- [[11 - Riseable Questions - Connected Dots]] — rows 1 (one-person "regulatory body"), 12 (Indian Embassy Attested) and 15 (FAQ 25 countries) point at this note's gaps.
+- [[PDF-A-26 - 15-Why-does-SAIA-s-FAQ-list-25-countries-whe]] — the FAQ's 25-country recognition claim is the assertion this note's evidence table finds no authority for.
+- [[PDF-A-12 - 1-Why-is-a-regulatory-body-a-one-person-sole]] — the report's question mirrors the sole-proprietorship finding (CHE-395.785.140, no authority reference).
+- [[PDF-A-23 - 12-What-does-Indian-Embassy-Attested-Certifi]] — the attestation question this note §3 explains (authenticity, not academic recognition).
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — preserves the FAQ wording "autonomous body… approved by the government of Switzerland… internationally attested and universally valid".
+- [[11 - Affiliation and Certification]] — ABATE records the same "Swiss American International Academy (Indian Embassy attested – Switzerland)" claim as needing document proof.
+- [[07 - Cross Mentions and Public Endorsements]] — the Quora "only institution to offer OD in India in partnership with Swiss American International Academy" snippet (Alagappa thread) is row 9 there.
+- [[SAIA 02 - Optometry and Eye Care Programs]] — same Quora thread, same attestation marketing, same Al Salama co-listing profiles (Abhijith SN, Sanju Upadhyaya, Santanu Samanta).
+- [[SAIA 05 - Third Party Profiles and Reputation]] — the same page-verified Quora question and the "no third-party verdict" finding.

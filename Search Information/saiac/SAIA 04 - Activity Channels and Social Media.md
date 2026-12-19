@@ -107,3 +107,16 @@ No SAIA company page surfaced in any query. All LinkedIn hits are personal profi
 4. Is the blog/news feed dormant since Jan 2019, or just unindexed? RSS /feed could be checked manually by a human with a browser.
 5. Who is "F. Gataby" (Kompass) and is 2014 the real establishment year?
 6. The convocation video (103 views, streamed ~4 years ago, on @starmediatheyyala661) — does SAIA intend to run its own YouTube presence, or does it rely on partner media channels?
+
+## Connections — detective pass
+
+- [[06 - The Middlemen - Shone and Mentegoz]] — the Shone Global collaboration quote here comes from saiac.ch page 7753 (created 16.01.2019, modified 22.04.2019); Shibili's CV chain Shone → SAIA → Bahrain WLL → Al Salama is mapped there.
+- [[07 - Cross Mentions and Public Endorsements]] — uses SAIA 04's full Shone Global wording and the same Shibili LinkedIn snippet (Feb 2018–Mar 2024) and Shahid Nihal Sky/SAIA BEM overlap.
+- [[PDF-A-21 - 10-Why-is-SAIA-s-sole-WP-author-mohammed-shi]] — WordPress user 14 "mohammed shibili" authored all 25 saiac.ch pages, corroborating the outsourced site/social operation.
+- [[SAIA 09 - People Directory]] — the same alumni roster with cohort years (Selhuvo Lohe 2023-2025, Santanu Samanta, Aravindh Srinivasan 2021-2023, Abhijith SN 2018-2020, Ashna Rose, Aparajita Chakraborty, Shahid Nihal BEM).
+- [[SAIA 06 - Recognition and Credibility]] — same Quora thread and the same Arab American University (Palestine) partner-post snippet.
+- [[SAIA 05 - Third Party Profiles and Reputation]] — same Facebook "Not yet rated (0 reviews)" and the same Kompass CH429925 / ZoomInfo 11-50-employees directory rows.
+- [[11 - Affiliation and Certification]] — the Instagram partner page "Abate College Of Optometry Chennai" certificate claim matches ABATE's recorded "Swiss American International Academy (Indian Embassy attested – Switzerland)".
+- [[02 - Founder Location and Identity]] — career timeline row "2018-2024 Shibili documented as IT Consultant @ Swiss American International Academy".
+- [[Web Index - saiac.ch]] — same GBP shop prices (£3,200/£3,000/£9) and /results sessions 2019–2023 in the 17-URL index.
+- [[Asset Report - saiac.ch]] — the RSS /feed status here matches the capture log: HTTP 202 sg-captcha on /feed too, no page ever fetched.

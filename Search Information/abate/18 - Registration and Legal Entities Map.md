@@ -83,3 +83,23 @@ Abate AS Industries Ltd (BSE 531658, Coimbatore — promoter group holds 32.42%,
 5. **Percentages 45% (SAIA associate) and 70% (Sky)** come from earlier project filings; the FY26 Director's Report lists roles but not %. Promoter 32.42% likewise not re-verified this session.
 6. **Bahrain CR 143046-1** rests on self-report (saiaedu.co/about-us) + earlier project context; open.cr timed out and Sijilat portal was not accessible — registry verification still pending.
 7. **Not found in search results**: Sky WLL CR number; Salamath & Prudential CINs; Abate Eye Hospital's own registration (trust/society); saiaedu.co registration date/registrar.
+
+## Connections — detective pass
+
+- [[17 - People Directory (OSINT)]] — the people behind these entities: Samsudeen DIN 01812828 (Trijal chairman ~2021), Swadique DIN 02933064 (Al Salama director since 10 Sep 2023), promoter holding 32.42%, Shahid Nihal (Sky International Business Head)
+- [[SAIA 08 - SAIA and ABATE Connection]] — the associate timeline for CR 143046-1: BSE filing 1 Apr 2024, share swap executed 25 Feb 2025 (vs 2026 conflict), 45% per StockScans
+- [[01 - Same Operator - Cross-Domain Evidence]] — E6/E16: the same CR 143046-1 self-published on saiaedu.co/contact (Office 235, Building 479, Road 329, Block 302, Manama, tel 0097337733916)
+- [[03 - The Address That Does Not Exist]] — the rue de l'Athénée 24 c/o Cofidest SA address history of CHE-395.785.140 (FOSC 08.12.2014 → 20.06.2016): never a self-held address
+- [[04 - Self Accreditation - The Council That Owns Itself]] — a fifth Gataby proprietorship not in the Swiss table here: Swiss Education Council - F. Gataby, CHE-203.529.203 (registered 30.07.2025, Villars-sur-Glâne, c/o Edgar Cotting)
+- [[05 - OD Degree - Who Actually Awards It]] — where the money lands: SAIA Educational Support Services W.L.L account 02701857920001, State Bank of India OBU Bahrain, SWIFT SBINBHBMFCB collects the $14,000 OD examination fee
+- [[10 - Infrastructure and Domain Fingerprints]] — the same domains table plus the honest negative: no shared hosting/IP/NS between saiac.ch (SiteGround, 35.213.184.30) and abateinstitutions.com (Hostinger)
+- [[DOMAIN-SETUP]] — independent RDAP pass over the three Abate domains: GoDaddy with client delete/renew/transfer locks, dns-parking.com (Hostinger) NS on both 2023-05-26 registrations, Cloudflare on abateas.com
+- [[SAIA 07 - Linked Domains and Partners]] — saiaedu.co DNS detail missing from §5: www CNAME zhs.zohosites.com → 136.143.189.12 (Zoho Sites), AWS Global Accelerator A records, no MX record
+- [[08 - Methodology - How We Found It]] — the registry sweep behind this note: uid.admin.ch UIDs, open.cr timeout, CIN L65990TZ1991PLC029162, LLPIN AAC-0797, the 73,787,128-share swap
+- [[09 - Sources and Archive URLs]] — preserves the RDAP/dig endpoints used here as researcher-PDF URLs (rdap.org/domain/saiac.ch, dns.google TXT)
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — §3.1–3.6 entity map: FOSC record for CHE-395.785.140 (Meyrin → Marignac 9 → Athénée 24), Shone Import & Exports CIN U51900KL2010PTC025488 (now Salamath), saiaedu.co "same OD/BEM copy & fees"
+- [[PDF-A-07 - 6-Domain-Infrastructure-Familiarity]] — §6.3 source of the honest negative: saiac.ch (SiteGround) and abateinstitutions.com (Hostinger) share no hosting, IP, analytics or nameservers
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — the researcher's open question on this table's Bahrain row: a Manama front, CR 143046-1, with no people named
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — fee trail $9,000 → $14,000 (Mar 2020, +55.6%) into SBI Bahrain OBU (SBINBHBMFCB); Sky International Trading WLL revenue ₹1,234.50M FY26; SAIA W.L.L at 45%
+- [[00 - START HERE - The Case in Ten Points]] — saiaedu.co/SAIA W.L.L mirrors the Swiss copy and fees and since Feb 2025 is the vehicle for SAIA's ~45% of BSE-listed Abate AS Industries
+- [[11 - Riseable Questions - Connected Dots]] — row 24 points at §2/§6 here: Bahrain filings never state Sky's 70% and Sijilat extracts are pending

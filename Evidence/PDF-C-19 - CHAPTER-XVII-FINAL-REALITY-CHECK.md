@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER XVII • FINAL REALITY CHECK"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-19 - CHAPTER-XVII-FINAL-REALITY-CHECK — CHAPTER XVII • FINAL REALITY CHECK
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER XVII            •   FINAL REALITY CHECK
 
@@ -189,7 +187,7 @@ https://abateas.com/ (convocation post 4074)
                                           C O L O P H O N & AT T R I B U T I O N
   The Huge Abate OD Files — Investigative Magazine Edition · Researched, written, and watermarked by
   Janarthan Veeramani.
-  Compiled December 2026 from public corporate registries, regulatory directories, and verbatim archived web
+  Compiled December 2026 from public corporate registries, regulatory directories, and in full archived web
   captures.
 
 
@@ -201,3 +199,11 @@ Independent Optometry Investigation · Public Records & Primary Captures (Dec 20
 ## Cross-check with our live verification (2026-12-18)
 
 People bridge independently confirmed in our notes: [[02 - Founder Location and Identity]] (Gataby, Dubai domicile), [[06 - The Middlemen - Shone and Mentegoz]] (Shone Softech LLP AAC-0797, partners Samsudeen DIN 01812828 + Asharaf DIN 02770432; Shibili = WP user 14, author of all 25 saiac.ch pages; Mentegoz credited in Abate's own article 407), [[07 - Cross Mentions and Public Endorsements]] (convocation officers incl. Muhammed Kunhi K).
+
+## Connections — detective pass
+
+- [[03 - The Address That Does Not Exist]] — Cofidest, rue de l'Athénée 24, in the reality check.
+- [[PDF-A-35 - 15-Appendix-Reproduction-Commands]] — the self-verification commands.
+- [[PDF-A-34 - 14-Evidence-Index-Primary-URLs]] — the public-records index.
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — the earlier question list.
+- [[Evidence Master]] — the hub.

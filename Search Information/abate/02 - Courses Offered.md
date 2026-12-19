@@ -80,3 +80,15 @@ Students run clubs and activities such as:
 **Next section:** [[03 - BSc Optometry Course Structure]]  
 **Previous section:** [[01 - Overview and About]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[03 - BSc Optometry Course Structure]] — the semester 1–8 subject list behind this 4-year flagship course.
+- [[14 - Branch Comparison]] — Coimbatore runs the Integrated Optometry (B.Sc. + Doctor of Optometry, 4+1) with a "Swiss American International Academy (Indian Embassy attested – Switzerland)" certificate claim.
+- [[11 - Affiliation and Certification]] — the B.Sc. certificate claims (Alagappa University vs KUHS route) sitting behind the course list.
+- [[19 - Forms Widgets and Tracker Fingerprints]] — Zoho org virtualoffice10636 embeds course-specific forms: GetOptometryCourseDetails1 ×24, GetIntegratedOptometryCourseDetailsChennai ×2, GetInteriorDesignCourseDetailsFB ×28, AGIApplicationForm ×7.
+- [[PDF-A-16 - 5-Why-does-SAIA-s-OD-application-offer-Abate]] — SAIA's OD application form offers Abate's campuses and non-optometry courses (Interior Design among them).
+- [[SAIA 07 - Linked Domains and Partners]] — saiaedu.co /b-sc-interior-design is copy-pasted from Al Salama Eye Research Foundation interior-design text.
+- [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]] — the 2026 Chennai brochure carries the OD product on top of this course list at $14,000.
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — the same Zoho account also lists SAIA's "Bachelor in Eye Care Management" (BEM), and the site advertises BBA+BEM combos.
+- [[Domain Index - abateinstitutions.com]] — backup page 143 is "Addmission - Al Salama College of Ophthalmology" served on abateinstitutions.com.

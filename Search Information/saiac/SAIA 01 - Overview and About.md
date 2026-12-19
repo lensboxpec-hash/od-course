@@ -59,7 +59,7 @@ updated: 2026-12-18
 
 ## People and legal form
 
-- [[Fauz Gataby]] — owner and founder (2014) per business-monitor; LinkedIn headline: "Education Entrepreneur | Hospitality & Tourism Consultant | Founder & Institutional Leader | International Partnerships", LinkedIn profile based in the AE region (snippet via https://ae.linkedin.com/in/fauz-gataby-03b89088 — page fetch blocked, HTTP 999). "F. Gataby" is also the listed Kompass contact and appears as a name on the site's contact listing.
+- [[02 - Founder Location and Identity]] — owner and founder (2014) per business-monitor; LinkedIn headline: "Education Entrepreneur | Hospitality & Tourism Consultant | Founder & Institutional Leader | International Partnerships", LinkedIn profile based in the AE region (snippet via https://ae.linkedin.com/in/fauz-gataby-03b89088 — page fetch blocked, HTTP 999). "F. Gataby" is also the listed Kompass contact and appears as a name on the site's contact listing.
 - He runs at least two other Geneva school ventures under the same sole-proprietorship model and address: "Ecole Hôtelière Helvétique F. Gataby" (sole proprietorship, founded 2016, sector "Other services in education" — snippets via https://business-monitor.ch/de/companies/643666-ecole-hoteliere-helvetique-f-gataby and https://www.moneyhouse.ch/en/company/ecole-hoteliere-helvetique-f-gataby-18751208241) and "Lincoln School of Management, Gataby" (sole proprietorship, founded 2021, UID CHE-156.700.742, "Rue de l'Athénée 24, 1206 Genève" — snippets via https://business-monitor.ch/fr/companies/1077123-lincoln-school-of-management-gataby, https://www.local.ch/fr/d/geneve/1206/lincoln-school-of-management-gataby-VbIJpZgEh-XrBQppVvPiJQ, https://b2bhint.com/en/company/ch/lincoln-school-of-management-gataby--CHE-156.700.742).
 - No other officers, faculty or board members of SAIA are named anywhere in the search results; an "autonomous regulatory body" claim sits oddly on top of a one-person Einzelfirma registered at a fiduciary address.
 
@@ -73,4 +73,19 @@ updated: 2026-12-18
 
 ## See also
 
-- [[SAIA 02 - Programs and Degrees]] · [[SAIA 03 - Software Engineering and Portfolio]]
+- [[SAIA 02 - Optometry and Eye Care Programs]] · [[SAIA 03 - Software Engineering and Portfolio]]
+
+## Connections — detective pass
+
+- [[SAIA Search Info Master]] — master quick-info repeats this note's registry core: UID CHE-395.785.140, register CH-660.3.297.014-9, phone +41 795210179, info@saiac.ch, rue de l'Athénée 24 c/o Cofidest SA.
+- [[SAIA 02 - Optometry and Eye Care Programs]] — the "additional professional qualification" O.D. wording quoted here from /doctor-of-optometry is the same claim saiaedu.co charges $14,000 for.
+- [[SAIA 05 - Third Party Profiles and Reputation]] — page-verified uid.admin.ch record for CHE-395.785.140 (Aktiv, c/o Cofidest SA, no VAT) upgrades this note's snippet-only registry table.
+- [[SAIA 09 - People Directory]] — Fauz Gataby ventures map carries the same moneyhouse/graph.swiss/business-monitor snippets and the 2014/2016/2021 founding years.
+- [[02 - Founder Location and Identity]] — FOSC line "Gataby Fauz, d'Aarwangen, à Dubai, ARE" for CHE-395.785.140; the owner sits in Dubai, not Geneva.
+- [[03 - The Address That Does Not Exist]] — same three-address FOSC sequence (Meyrin 03.12.2014 → rue Marignac 9 08.12.2014 → rue de l'Athénée 24 20.06.2016) and the Cofidest fiduciary reading.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — extends this note's Gataby venture list with "Swiss Education Council - F. Gataby" (CHE-203.529.203, 30.07.2025) carrying accreditation/certification purpose wording.
+- [[00 - START HERE - The Case in Ten Points]] — point 2 "The 'Swiss academy' is a one-person business" and point 3 "fiduciary mailbox" both rest on this note's CHE-395.785.140 and Cofidest facts.
+- [[18 - Registration and Legal Entities Map]] — Swiss entities table lists SAIA CHE-395.785.140 (no VAT) plus Cofidest SA CHE-112.235.852 as the fiduciary domicile provider.
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — FOSC record for CHE-395.785.140 quoted verbatim (Cointrin → Marignac 9 → Athénée 24) and the entity-map row "The 'awarding body'".
+- [[Asset Report - saiac.ch]] — this note's snippet-only method matches the zero-asset capture: HTTP 202 sg-captcha on every URL including /robots.txt and /feed.
+- [[Search Info Master]] — ABATE master tip calls SAIA the "Geneva professional body issuing the Doctor of Optometry certificate advertised on ABATE's Chennai/Coimbatore pages" and now an associate company of Abate AS Industries Ltd.

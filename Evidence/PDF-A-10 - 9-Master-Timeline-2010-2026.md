@@ -1,8 +1,8 @@
 ---
 title: "9. Master Timeline (2010–2026)"
 source: "SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate]
 created: 2026-12-18
 updated: 2026-12-18
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-18
 
 # PDF-A-10 - 9-Master-Timeline-2010-2026 — 9. Master Timeline (2010–2026)
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)**, uploaded by the researcher on 2026-12-18. Preserved as-is — nothing deleted or reworded (page headers/footers stripped). ≈ PDF pages 16–17.
 
 9. Master Timeline (2010–2026)
  Date               Event                                                                Grade
@@ -82,3 +80,21 @@ This chunk matches and extends our independent checks:
 ## Cross-check with our live verification (2026-12-18)
 
 Shone Softech LLP: LLPIN **AAC-0797**, incorporated 12 Feb 2014, Perinthalmanna (Malappuram, Kerala); partners per registry snippets + Abate's own bio page: Dr Adv. Arikuzhiyan Samsudeen (Abate founder) and Kizhisseri Mohamed Asharaf (also director of Al Salama Eye Hospital). The `shoneimportexportpvtlimited` Zoho form account named in this PDF is consistent with that ownership — see [[Evidence/06 - The Middlemen - Shone and Mentegoz]].
+
+## Connections — detective pass
+
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shone Import & Exports Pvt Ltd CIN U51900KL2010PTC025488 incorporated 2010-02-11 at IV/37/1 Palakkad Road, Perinthalmanna 679322; its §5 ties the shoneimportexportpvtlimited Zoho slug to the pre-rename Shone name.
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — the FOSC record for CHE-395.785.140 (Meyrin → rue Marignac 9 → rue de l'Athénée 24 c/o Cofidest SA) and the convocation article (9 May 2026, Khayaal Palace, Mankada, 1,500 attendees, Gataby keynote) behind the timeline rows.
+- [[02 - Founder Location and Identity]] — "Titulaire: Gataby Fauz, d'Aarwangen, à Dubai, ARE" repeated on all four registry entries (2014 SAIA, 2016 EHH, 2021 Lincoln, 2025 SEC), matching the 2014-12-03 row.
+- [[PDF-B-07 - Chapter-6-Claims-vs-Reality-Key-Timeline-201]] — the story edition's own "Key Timeline (2010–2026)" covering the same date spine.
+- [[PDF-C-09 - CHAPTER-VII-REWRITINGHIS-TO-RY]] — mirrors the timeline: PPKE docx + rue de l'Athénée move (Apr–Jun 2016), BEM launch 2019, Abate convocation 2026.
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — restates Dec 2014 registration, the Jul–Aug 2025 Swiss Education Council registration, and the 2018 Al Salama → 2020 $14,000 rewrite.
+- [[08 - Methodology - How We Found It]] — our MCA lookups for CIN U51900KL2010PTC025488 and LLPIN AAC-0797 reproduce the timeline's Indian registry rows.
+- [[PDF-A-15 - 4-Why-does-one-Zoho-Forms-account-virtualoff]] — the 2019-06-28 od-apply/apply-now row: virtualoffice10636 hosts both SAIA's and Abate's admission forms.
+- [[PDF-A-30 - 19-Why-does-the-Shone-form-return-404-while]] — the 2019-01-16/04-22 "Shone Global" page 7753 and the now-404 shoneimportexportpvtlimited form on page 7831.
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — the 2018-12-27 pages 7654/7652 ("Al Salama", $9,000) vs the 2020-03-18 rewrite to $14,000 with Al Salama dropped.
+- [[PDF-A-28 - 17-Why-has-saiac-ch-been-frozen-on-WP-5-6-Wo]] — the 2018-04-30 saiac.ch registration and 2015-10-19 earliest-WP-pages rows ground this note's frozen-stack question.
+- [[17 - People Directory (OSINT)]] — Rishin Rasheed is row 15 of the Abate AS board (DIN 09801238, Independent & Non-Executive Director w.e.f. 30 May 2025), matching the 2025-09-22 directorship row.
+- [[PDF-A-05 - 4-The-Relationship-The-Evidence-in-Layers]] — repeats the Rishin Rasheed appointment and the same UID-register cross-check paragraph (SAIA CHE-395.785.140, SEC CHE-203.529.203).
+- [[SAIA 08 - SAIA and ABATE Connection]] — the 2026-05-09/12 keynote row: "Dr. Fauz Gataby, Director of the Swiss American International Academy" keynoted Abate Group's convocation 2026 (200+ graduates).
+- [[18 - Registration and Legal Entities Map]] — the Swiss table behind the timeline's SAIA/EHH/SEC rows, and Salamath as an Abate AS subsidiary on the same CIN.

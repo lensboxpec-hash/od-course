@@ -54,3 +54,15 @@ updated: 2026-12-18
 **Next section:** [[10 - Fees Salary and Placements]]  
 **Previous section:** [[08 - Abate Eye Hospital and Group]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[15 - Search Sources and Updates]] — the "full search log with gaps": fees not published on any official page checked (2026-12-18).
+- [[11 - Affiliation and Certification]] — the affiliation question half-answered: Alagappa University claim vs a KUHS route (80% PCB, LBS).
+- [[12 - Government Jobs and Higher Studies]] — no-NEET answer (Coimbatore FAQ) and the Kerala PSC qualification route.
+- [[14 - Branch Comparison]] — branch-wise answers collected 2026-12-18 (contact, courses, certificate claims per campus).
+- [[PDF-C-13 - CHAPTER-XI-HUMANIM-PA-CT]] — chapter advice 2: confirm the primary B.Sc. university affiliation directly with the Alagappa University registrar.
+- [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] — audit answers two checklist items: "100% placement assistance" graded Unsupported; Alagappa-vs-KUHS graded Contradiction/unresolved.
+- [[PDF-A-31 - 11-Claim-vs-Record-Matrix]] — claim-vs-record matrix testing the same items ($9,000→$14,000 fees, CR 143046-1, Zoho formperma).
+- [[11 - Riseable Questions - Connected Dots]] — 18 riseable questions incl. why SAIA's OD application offers Abate campuses as placement options.
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — the public-source limits chapter: what registered records can and cannot show.

@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER XV • ACCOUN TA BILITY"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-17 - CHAPTER-XV-ACCOUN-TA-BILITY — CHAPTER XV • ACCOUN TA BILITY
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER XV            •   A C C O U N TA B I L I T Y
 
@@ -177,4 +175,14 @@ Our RDAP/dig probes match: saiac.ch reg 2018-04-30 via GoDaddy, SiteGround NS on
 
 ## Cross-check
 
-These 30 questions overlap and extend [[11 - Riseable Questions - Connected Dots]] (24 rows) — the merged view lives there; the full verbatim list is preserved in this chunk.
+These 30 questions overlap and extend [[11 - Riseable Questions - Connected Dots]] (24 rows) — the merged view lives there; the full in full list is preserved in this chunk.
+
+## Connections — detective pass
+
+- [[04 - Self Accreditation - The Council That Owns Itself]] — Q4: the CHE-203.529.203 same-owner council.
+- [[02 - Founder Location and Identity]] — the owner-domicile rows.
+- [[06 - The Middlemen - Shone and Mentegoz]] — the collaborator rows.
+- [[PDF-A-21 - 10-Why-is-SAIA-s-sole-WP-author-mohammed-shi]] — the sole-author question.
+- [[11 - Riseable Questions - Connected Dots]] — the merged question board (24 rows).
+- [[10 - Infrastructure and Domain Fingerprints]] — the hosting questions.
+- [[Evidence Master]] — the index hub.

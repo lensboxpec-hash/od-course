@@ -1,8 +1,8 @@
 ---
 title: "7. Technical Fingerprint — saiac.ch"
 source: "SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate]
 created: 2026-12-18
 updated: 2026-12-18
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-18
 
 # PDF-A-08 - 7-Technical-Fingerprint-saiac-ch — 7. Technical Fingerprint — saiac.ch
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **SAIA × Abate — OD Programme Deep Fingerprint · Consolidated Report v3.0 (technical PDF, 23 pp)**, uploaded by the researcher on 2026-12-18. Preserved as-is — nothing deleted or reworded (page headers/footers stripped). ≈ PDF pages 14–16.
 
 7. Technical Fingerprint — saiac.ch
 7.1 Stack & Versions (From Live HTML / Asset Evidence)
@@ -102,3 +100,21 @@ captcha.
 
 - Mohammed Shibili — our [[Search Information/saiac/SAIA 09 - People Directory]] independently documents him as "IT Consultant @ Swiss American International Academy 2018-2024" (LinkedIn), ex-Shone; the PDF's WP-author data (user 14, all 25 pages) corroborates.
 - Fauz Gataby's 2026 convocation keynote as "Director of the Swiss American International Academy" is preserved in our backup of abateas.com page 405 ([[Search Information/abate/17 - People Directory (OSINT)]], [[Search Information/saiac/SAIA 08 - SAIA and ABATE Connection]]).
+
+## Connections — detective pass
+
+- [[PDF-A-28 - 17-Why-has-saiac-ch-been-frozen-on-WP-5-6-Wo]] — asks why saiach has been frozen on WP 5.6 / Woo 4.8.0 / Eduma 3.5.2 since 2020 — the exact stack measured in this fingerprint.
+- [[PDF-A-21 - 10-Why-is-SAIA-s-sole-WP-author-mohammed-shi]] — this note's "every page author 14 mohammed-shibili" is that note's whole question.
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shibili: WordPress user id 14 authored all 25 saiac.ch pages; "IT Consultant @ Swiss American International Academy 2018–2024" (RocketReach), ex-Shone Softech LLP.
+- [[SAIA 09 - People Directory]] — independently documents Mohammed Shibili as "IT Consultant @ Swiss American International Academy 2018-2024", corroborating the WP user-14 data.
+- [[10 - Infrastructure and Domain Fingerprints]] — repeats the stack and the compensating controls: SiteGround WAF 403/52 B blocks plus 21-bit SHA-1 proof-of-work captcha; CF7 CVE-2020-35489 with form 7335 having no file-upload field.
+- [[PDF-C-10 - CHAPTER-VIII-TECHNICAL-FORENSICS]] — same forensic table (Slider Revolution 5.4.8, Contact Form 7 5.3.1, Eduma) and the PPKE .docx IDs 6093/6094 in the media library.
+- [[PDF-C-09 - CHAPTER-VII-REWRITINGHIS-TO-RY]] — dates the two unrelated Hungarian PPKE docx uploads to 20 APR–20 JUN 2016 (IDs 6093/6094) alongside the Athénée address move.
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — timeline rows 2016-04-20 (docx IDs 6093/6094), 2018-04-30 saiac.ch registration, 2025-03-11 page 8072 (the placeholder lookup URL) created.
+- [[PDF-A-07 - 6-Domain-Infrastructure-Familiarity]] — saiac.ch registered 2018-04-30 via GoDaddy with SiteGround NS on Google Cloud IP 35.213.184.30; earliest WP pages 2015-10 are Eduma demo content.
+- [[SAIA 03 - Software Engineering and Portfolio]] — same stack from live snippets: WordPress 5.6, WooCommerce 4.8.0, Eduma 3.5.2, Contact Form 7 form 7335 on SiteGround.
+- [[SAIA 04 - Activity Channels and Social Media]] — same WooCommerce products: "Product Course 1" £3,200, "Graduate of Higher Secondary" £3,000, "Keychains" £9.
+- [[PDF-A-27 - 16-Why-has-the-exam-results-pipeline-never-w]] — expands this note's dead pipeline: examresults.app NXDOMAIN, result.saiac.ch serving TEST since ≥2024-08-15.
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — quotes the same "Jane Nguyen" / "Ryze Faker" demo leftovers and result.saiac.ch serving one 4-letter word.
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — WP Hero (wphera) user id 3 = Eduma demo admin template leftover; Shibili as user id 14.
+- [[17 - People Directory (OSINT)]] — Gataby's 11–12 May 2026 convocation keynote (Khayaal Palace, Mankada; 200+ graduates incl. OD) referenced in this note's cross-check.

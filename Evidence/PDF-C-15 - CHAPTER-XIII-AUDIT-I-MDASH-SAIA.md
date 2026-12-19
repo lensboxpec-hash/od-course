@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER XIII • AUDIT I &MDASH; SAIA"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-15 - CHAPTER-XIII-AUDIT-I-MDASH-SAIA — CHAPTER XIII • AUDIT I &MDASH; SAIA
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER XIII           •   AUDIT I &MDASH; SAIA
 
@@ -166,3 +164,13 @@ T H E A B AT E O D F I L E S · S P E C I A L I N V E S T I G AT I V E E D I T I
 ## Cross-check
 
 Our verification independently corroborates the audited claims: fee path and identical OD copy in [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]]; the claim-vs-record matrix in [[PDF-A-31 - 11-Claim-vs-Record-Matrix]]; award-body analysis in [[05 - OD Degree - Who Actually Awards It]].
+
+## Connections — detective pass
+
+- [[PDF-A-22 - 11-Why-does-a-second-front-in-Manama-CR-1430]] — audit row: fees to SBI OBU Bahrain 02701857920001.
+- [[PDF-C-08 - CHAPTER-VI-FOLLOW-THE-MONEY]] — the money-trail chapter.
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shone named in the audit rows.
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — the dates the audit uses.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — the self-accreditation rows.
+- [[PDF-A-27 - 16-Why-has-the-exam-results-pipeline-never-w]] — the results-pipeline rows.
+- [[Evidence Master]] — the grading legend shared with this audit.

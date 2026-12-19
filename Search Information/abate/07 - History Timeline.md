@@ -54,3 +54,16 @@ Timeline as stated on the official Abate Institutions website:
 **Next section:** [[08 - Abate Eye Hospital and Group]]  
 **Previous section:** [[06 - Branches and Contact]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[01 - Same Operator - Cross-Domain Evidence]] — the 2017 milestone sentence "Started Shone easymart department stores at Bahrain… 3 branches in Manama" appears identically on both sites (13-about.html line 421; 202-about.html line 1663).
+- [[06 - The Middlemen - Shone and Mentegoz]] — Shone easymart Bahrain (3 branches Manama) is Abate's own timeline entry; Shone Softech LLP (AAC-0797, inc. 12 Feb 2014) partners include Samsudeen and Asharaf.
+- [[17 - People Directory (OSINT)]] — Samsudeen (DIN 01812828) is a Shone Softech LLP partner; Swadique (DIN 02933064) is a director of Al Salama Eye Hospital Ltd (U85110KL2001PLC015029, inc. 2001 — the timeline's foundation year).
+- [[18 - Registration and Legal Entities Map]] — Abate AS Industries Ltd is renamed Trijal Industries Ltd with a new certificate on 22 Oct 2021, the year the timeline claims "first listed company… Malappuram district".
+- [[PDF-A-19 - 8-Why-did-the-2018-OD-pages-name-Al-Salama-a]] — the 2018 OD pages named "Al Salama" at $9,000; the 2020 rewrite dropped the name and raised the fee to $14,000.
+- [[PDF-C-09 - CHAPTER-VII-REWRITINGHIS-TO-RY]] — history audit: the 2005 "first Optometry college of Kerala" claim is logged "(DUP. 2006)", and pages 7443/7766/7958/7972 were rewritten on 18 Mar 2020.
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — master timeline row 2018-12-27: pages 7654/7652 "6 Years BSc(India)+MSc(India)+OD(SAIA) … at Al Salama".
+- [[SAIA 08 - SAIA and ABATE Connection]] — parallel timeline: SAIA Geneva founded 2014 (CHE-395.785.140); Abate convocation 11–12 May 2026 with Gataby keynote.
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — adds registry dates: SAIA Dec 2014, saiac.ch Apr 2018, abateinstitutions.com May 2023.
+- [[07 - Cross Mentions and Public Endorsements]] — 96 Zoho embeds under one account include AlSalamaInstituteofArchitectureOnlineApplicationFo — the Al Salama-branded architecture school sits inside Abate's form infrastructure.

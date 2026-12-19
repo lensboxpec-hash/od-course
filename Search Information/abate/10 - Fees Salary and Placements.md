@@ -73,3 +73,16 @@ Full list: [[13 - Student Life Alumni and Reviews]]
 **Next section:** [[11 - Affiliation and Certification]]  
 **Previous section:** [[09 - Questions to Confirm Before Applying]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[15 - Search Sources and Updates]] — fees are not published on any official page checked (2026-12-18) — the gap this note records.
+- [[16 - Web Backup and Sources]] — the ₹15,000–₹35,000 salary claim sits in backup pages/11-coimbatore.html; fees absent across all 448 backed-up files.
+- [[14 - Branch Comparison]] — same Coimbatore ₹15,000–₹35,000 figure and the "100% placement assistance" claim repeated on all five branch pages.
+- [[13 - Student Life Alumni and Reviews]] — the full testimonial roster behind this summary (Sujith, Krishna, Reeja, Filba Banu, Priyadarshini, Qatar chapter).
+- [[12 - Government Jobs and Higher Studies]] — the Kerala PSC Optometrist Grade II route behind Krishna's "government job in India" outcome.
+- [[PDF-C-16 - CHAPTER-XIV-AUDITII-MDASH-AB-AT-E]] — audit grades "100% job placement assistance" Unsupported: no placement statistics, employer list or cohort report published.
+- [[PDF-A-03 - 2-The-Product-What-OD-Is-in-This-Complex]] — the fee that IS published: OD path $9,000 (2018, Al Salama-named) → $14,000 (2020 rewrite) in the 2026 Chennai brochure.
+- [[SAIA 02 - Optometry and Eye Care Programs]] — SAIA-side pricing: OD examination $14,000 + $100 application, up to 3 attempts, then $200 re-registration.
+- [[05 - OD Degree - Who Actually Awards It]] — $14,000 payable online into SAIA Educational Support Services W.L.L account 02701857920001 at SBI OBU Bahrain (SWIFT SBINBHBMFCB).
+- [[PDF-B-08 - Chapter-7-Unanswered-Questions-Public-Source]] — the Bahrain front carries identical OD $14k & BEM $5k copy; registered Jul/Aug 2025.

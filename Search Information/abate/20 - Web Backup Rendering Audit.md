@@ -27,3 +27,13 @@ Computed over `Web backup file/` on 2026-12-18 to answer "why do some backed-up 
 ## Recommendations kept on file
 - Re-crawl with `--page-requisites` (full asset pass) would zero the missing column.
 - For saiac.ch, no crawl is possible (challenge wall); its folder intentionally holds evidence notes + the CAPTCHA capture, not HTML.
+
+## Connections — detective pass
+
+- [[16 - Web Backup and Sources]] — describes the same backup tree and the abate-embed-viewer plugin whose rendering this audit explains
+- [[Master Web Backup]] — the 448-page index the audit's table is computed over (180/146/122 pages + 1 saiac.ch capture)
+- [[DOMAIN-SETUP]] — dns-parking.com = Hostinger parking NS on both 2023 Abate domains, matching the relative-asset layout quantified here
+- [[10 - Infrastructure and Domain Fingerprints]] — Hostinger origin 147.93.99.216 (hcdn) for the two Abate sites and the SiteGround sg-captcha wall that leaves saiac.ch at 1 HTML page with 13 vendor files
+- [[Asset Report - saiac.ch]] — the saiac.ch row's single HTML page is the SiteGround challenge capture (HTTP 202, `sg-captcha`), not site content; its report lists abateas.com/abateinstitutions.com only as sibling backup-tree domains
+- [[08 - Methodology - How We Found It]] — scripts/build_folder_ui_v3.py is the viewer ("UI v3") whose renderer fixes the markdown tables/wikilinks mentioned here
+- [[19 - JavaScript Forms and Tracker Analysis]] — analysed the identical 122/146/180-page capture set for trackers, forms and vendor JS versions

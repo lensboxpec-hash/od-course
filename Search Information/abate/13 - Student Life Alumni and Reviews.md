@@ -64,3 +64,17 @@ From the official optometry pages:
 **Next section:** [[14 - Branch Comparison]]  
 **Previous section:** [[12 - Government Jobs and Higher Studies]]  
 **Master page:** [[Search Info Master]]
+
+## Connections — detective pass
+
+- [[17 - People Directory (OSINT)]] — convocation 2026 staff named here: Optom. Mohammed Sirajudheen K (Chief Academic Officer), Optom. Muhammed Kunhi (former Principal, now Oman MOH) administered the optometry oath, Ms. Swapna the design oath
+- [[07 - Cross Mentions and Public Endorsements]] — page 405 (9 May 2026, Khayaal Palace, Mankada): "Dr. Fauz Gataby, Director of the Swiss American International Academy, delivered the keynote address" before 200+ graduates incl. OD
+- [[SAIA 08 - SAIA and ABATE Connection]] — timeline row 11–12 May 2026 records the same convocation keynote by SAIA's director and the OD graduate stream
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — row "2026-05-09 Abate Group Convocation 2026, Mankada: Gataby delivers keynote"
+- [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] — convocation record adds ~1,500 attendees and the officers list ("Fauz Gataby (Director of the Swiss American International Academy)", Hanansha brand icon/chief guest)
+- [[PDF-A-29 - 18-Why-are-2026-OD-BEM-degrees-conferred-at]] — asks why OD/BEM degrees are conferred at Abate's convocation while SAIA's site has no graduate list
+- [[SAIA 09 - People Directory]] — SAIA-badge holders tied to Abate: Safa M ("began my professional career at Abate") and Silsilathul Amal (surgery counsellor, ABATE AS Calicut; BEM 2019-2022 "from ABATE AS")
+- [[12 - Government Jobs and Higher Studies]] — Krishna's "optometry graduate to government job" story matches that note's Kerala PSC/Railways/AIIMS routes
+- [[10 - Fees Salary and Placements]] — same ABATE AS Alumni Qatar Chapter meet-up news and 100% placement-assistance claim
+- [[01 - Same Operator - Cross-Domain Evidence]] — E7 grades the Gataby keynote "strong" from `Web backup file/abateas.com/pages/405-…convocation-2026.html` (+497, +521)
+- [[16 - Web Backup and Sources]] — the student-life/alumni/convocation pages behind this note are among the 448 backed-up pages

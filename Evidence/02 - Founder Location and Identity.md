@@ -100,10 +100,24 @@ type: evidence
 5. Claimed IHTTI School of Hotel Management education (LinkedIn directory snippet) — unverified.
 6. Unreconciled school dates: 1983 GEMS CIS / 1985 Our Own / "Class of 1970" Adichunchanagiri (SAIA 09 §3, open question 3).
 
-## Cross-links to the verbatim PDF chunks
+## Cross-links to the in full PDF chunks
 
 - §1/§2 (d'Aarwangen origin, "à Dubai, ARE" domicile) ↔ [[PDF-A-13 - 2-Why-is-the-owner-s-civil-domicile-Dubai-wh]] — the report's question ("owner's civil domicile Dubai while the 'campus' is a Geneva fiduciary address") frames exactly the gap §1 and §6 document; its settled-by test (lease, campus licence, or Swiss premises beyond a mail address) is the standard §6 applies.
 - §1/§5 (Geneva fiduciary addresses; paper-only Swiss side) ↔ [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] §3.2–3.3 — the FOSC record for CHE-395.785.140 (Meyrin/Cointrin → rue Marignac 9 → rue de l'Athénée 24, c/o Cofidest SA) and the SEC entry (CHE-203.529.203, Villars-sur-Glâne, c/o Edgar Cotting, HR 30.07.2025) independently match §5's venture rows, including "Titulaire: Gataby Fauz" with no title.
-- §4 ("Dr." title — no academic source in any record) ↔ [[PDF-B-03 - Chapter-2-The-Swiss-Academy-That-Is-One-Pers]] — the story-edition chapter whose own title ("The 'Swiss Academy' That Is One Person — Geneva mailbox, Dubai owner & Bahrain front") restates the one-person/registry picture; heading-only verbatim chunk.
+- §4 ("Dr." title — no academic source in any record) ↔ [[PDF-B-03 - Chapter-2-The-Swiss-Academy-That-Is-One-Pers]] — the story-edition chapter whose own title ("The 'Swiss Academy' That Is One Person — Geneva mailbox, Dubai owner & Bahrain front") restates the one-person/registry picture; heading-only in full chunk.
 - §3 timeline 2026 row and §6 (delivery runs through India) ↔ [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] §3.7 (2026 convocation officers listing "Fauz Gataby ('Director of the Swiss American International Academy')") and [[PDF-B-04 - Chapter-3-Following-the-Trail-to-Kerala-Tami]] (story-edition chapter on the Kerala/Tamil Nadu trail).
 - §5 ventures map ↔ [[PDF-A-04 - 3-The-Parties-Entity-Map-Registry-Record]] §3.1 entity map — SAIA as "Swiss sole proprietorship … The 'awarding body'", the Bahrain WLL as the saiaedu.co operator, and the 2025 SEC entity as "Second 'council' vehicle, same owner"; the register "does not contain … a director other than the owner" (§3.2), consistent with §4's absence finding.
+
+## Connections — detective pass
+
+- [[00 - START HERE - The Case in Ten Points]] — point 4 "The founder sits in Dubai" cites the same "à Dubai, ARE" registry lines and the KHDA permit.
+- [[03 - The Address That Does Not Exist]] — rue de l'Athénée 24 c/o Cofidest SA is the fiduciary seat of the CHE-395.785.140 venture listed in §5.
+- [[04 - Self Accreditation - The Council That Owns Itself]] — CHE-203.529.203 registered 30.07.2025, Villars-sur-Glâne, c/o Edgar Cotting, same proprietor as §5's 2025 row.
+- [[05 - OD Degree - Who Actually Awards It]] — the awarding body named on live saiaedu.co is Gataby's own sole proprietorship CHE-395.785.140.
+- [[07 - Cross Mentions and Public Endorsements]] — the "Dr. Fauz Gataby, Director of the Swiss American International Academy" keynote sentence on abateas.com 405/497/521.
+- [[Search Information/saiac/SAIA 08 - SAIA and ABATE Connection]] — timeline row 11-12 May 2026 convocation keynote by Gataby as SAIA director; 45% Bahrain associate.
+- [[Search Information/abate/17 - People Directory (OSINT)]] — Gataby keynote at Abate convocation 2026 (Khayaal Palace, Mankada) alongside UID CHE-395.785.140 registry evidence.
+- [[PDF-C-04 - CHAPTER-II-SWITZERLANDON-PA-PER]] — chapter carries "Gataby Fauz, d'Aarwangen, à Dubaï, ARE" and the Marignac 9 / Athénée 24 c/o Cofidest domicile transfers.
+- [[PDF-A-10 - 9-Master-Timeline-2010-2026]] — timeline row 2014-12-03 SAIA Neueintragung in FOSC, owner Gataby Fauz, Dubai.
+- [[PDF-A-02 - 1-Executive-Summary]] — summary finding 3: second sole proprietorship CHE-203.529.203, Route de Villamont 5b, c/o Edgar Cotting, HR entry 30.07.2025.
+- [[01 - Same Operator - Cross-Domain Evidence]] — E7 keynote sentence and E6 45% share swap (73,787,128 shares, EGM 5 Feb 2025, allotment 25 Feb 2025) tie the founder to Abate AS.

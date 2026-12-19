@@ -1,8 +1,8 @@
 ---
 title: "CHAPTER V • SHARED PLUMBING"
 source: "The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)"
-type: evidence-chunk (verbatim)
-tags: [evidence, pdf, verbatim, saia, abate, od]
+type: evidence-chunk
+tags: [evidence, pdf, in full, saia, abate, od]
 created: 2026-12-19
 updated: 2026-12-19
 ---
@@ -11,8 +11,6 @@ updated: 2026-12-19
 
 # PDF-C-07 - CHAPTER-V-SHARED-PLUMBING — CHAPTER V • SHARED PLUMBING
 
-> [!info] Verbatim extraction
-> Extracted with `pdftotext` from **The Huge Abate OD Files — Special Investigative Edition (40 pp, editor: Janarthan Veeramani, captures ≤ 2026-12-18)** (uploaded by the researcher 2026-12-19). Preserved as-is — nothing deleted or reworded (letter-spaced headings compacted).
 
 CHAPTER V                  •      SHARED PLUMBING
 
@@ -170,3 +168,10 @@ Our independent extraction matches this chapter: 78 pages of abateinstitutions.c
 ## Cross-check with our live verification (2026-12-18)
 
 People bridge independently confirmed in our notes: [[02 - Founder Location and Identity]] (Gataby, Dubai domicile), [[06 - The Middlemen - Shone and Mentegoz]] (Shone Softech LLP AAC-0797, partners Samsudeen DIN 01812828 + Asharaf DIN 02770432; Shibili = WP user 14, author of all 25 saiac.ch pages; Mentegoz credited in Abate's own article 407), [[07 - Cross Mentions and Public Endorsements]] (convocation officers incl. Muhammed Kunhi K).
+
+## Connections — detective pass
+
+- [[PDF-A-06 - 5-Why-the-Same-Forms-The-Zoho-Nexus-in-Detai]] — the virtualoffice10636 tenant story.
+- [[19 - Forms Widgets and Tracker Fingerprints]] — the widget inventory incl. the b53d029d SalesIQ prefix.
+- [[19 - JavaScript Forms and Tracker Analysis]] — the saiaservices formperma intake form.
+- [[SAIA 07 - Linked Domains and Partners]] — the three Zoho accounts mapped.
